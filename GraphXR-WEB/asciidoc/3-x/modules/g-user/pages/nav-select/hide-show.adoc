@@ -23,6 +23,8 @@ The selected nodes (and any connected edges) are hidden. Hidden nodes and edges 
 
 . You can keep selecting and hiding nodes, adding to what's already hidden. 
 
+Hidden nodes stay hidden until you restore them. If you expand a node or run a query that returns a hidden node, the node stays hidden, and a message tells you how many returned nodes were left hidden. Adding a node to the graph from search is the exception: it shows that node again, and *_Undo_* hides it again.
+
 *To restore hidden nodes:*
 
 * Click the *_Show Hidden Nodes_* icon in the context toolbar, or choose *_Actions > Show Hidden_* in the right-click menu.
