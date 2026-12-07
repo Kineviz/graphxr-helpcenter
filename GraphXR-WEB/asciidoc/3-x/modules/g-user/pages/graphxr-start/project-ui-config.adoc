@@ -44,6 +44,8 @@ image::/v3/01_05_03_ProjectUIConfiguration.png[,540,480,role=text-left]
 +
 The changed configuration is applied immediately.
 
+NOTE: Set *_Tips_* to *_Off_* to remove the *_Tips_* panel (lightbulb icon) from the project. It no longer appears in the panel menu or in a panel's *_Open in Split_* list.
+
 == User-defined Workspaces 
 
 Different workflows or use cases may require heavy use of a limited set of Kineviz panels and tools. For example, when importing and remodeling data, switching between Query, Transform, Table, and DataStore panels can become tedious and confusing. 
