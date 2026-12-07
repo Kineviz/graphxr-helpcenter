@@ -38,6 +38,9 @@ NOTE: Additional panel menu icons are displayed when extensions such as the *_Ki
  
 * A *_Status Bar_* at the bottom edge, to monitor the connected database and its categories and relationships, see the number of nodes and edges on the canvas, open tables of nodes and edges, monitor Kineviz *_Agent_* status, and monitor data views. 
 
+* *_Tips_* (lightbulb icon) at the bottom of the left panel menu, just above *_Help_*, to open short demos of *Kineviz* features. A project owner can hide it in xref:graphxr-start/project-ui-config.adoc[UI Config].
+// TODO(docs): confirm — panel menu screenshots taken before 3.39 show Tips among the top panel icons
+
 * Kineviz *_Help_* menu (question icon) at the bottom of the left panel menu, to display information about the current *Kineviz* version. 
 
 * *User account* menu at the bottom left, to show *Kineviz* information, switch to another project, edit the project theme and language, open the administrator portal, or log out.  
