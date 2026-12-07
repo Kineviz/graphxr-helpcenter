@@ -1,22 +1,29 @@
 = Kineviz Administration
 
-Admin accounts can be provided for Kineviz multi-user installations. They are configured and registered during installation. However, admin privileges can be updated without requiring re-installation.
+Admin accounts are provided for Kineviz installations. Admin access is registered during installation and can be updated without requiring re-installation. Multi-user installations can include more than one admin user.
 
-Registered admin users see an *_Admin_* item on the *_Projects_* page's user menu. It opens the admin panel to: 
+An *_Admin_* item on the user account menu within a project and on the Projects home page opens the admin portal.
 
-* Manage users, roles, and security.
-* Track Kineviz usage.
-* Manage Neo4j datasets.
-* Review and respond to user email feedback.* Create and manage user Surveys.
+image::/v3/30_01_01_39_AdminOpen.png[,720,780,role=text-left] 
+
+You can:
+* Manage *_Users_*, including roles and security.
+* Review Kineviz *_Application_* and *_Project_* analytics.
+* Manage *_Demo databases_*.
+* Review and respond to user email *_Feedback_*.
 * Review and manage *_Extensions_*.
-* Review and respond to user email feedback.
-* Manage custom *_Icon_* sheets.
+* Manage custom *_Icon_* sets.
 * Create and manage project *_Templates_* that can be applied when creating or editing a project.
 * Create and manage *_Short URL_* lists for shared views or iFrames.
-* Manage LLM connection to Kineviz.
-+
-image::/v3/01_01_AdminOpen.png[,720,480,role=text-left] 
-+
+* Specify *_Sandboxes_* template and access details.
+* Set up Kineviz *_Marketplaces_*.
+* Specify *_Onboarding_* user interfaces seen when a user first opens a project.  
+* Set up and manage Kineviz *_Agent_* specifications, and monitor LLM usage.
+* Store and update named *_Secrets_* (API keys, tokens, passwords) encrypted at rest.
+* Set up outbound *_Webhooks_* that pass Kineviz system events to another system.
+* Specify *_Audience Sync_* details that push user details to the marketing or CRM system that owns the audience. 
+* Specify options for the *_Kineviz Desktop_* standalone desktop application.
+
 
 
 

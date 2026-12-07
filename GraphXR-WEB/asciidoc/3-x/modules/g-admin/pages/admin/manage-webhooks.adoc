@@ -1,0 +1,32 @@
+= Manage Webhooks
+
+Outbound webhooks can be set up that carry Kineviz system events to another system. A row is one destination with its own URL, credential and delivery health, and the channel decides what it carries. Nothing is shared between rows: one broken endpoint cannot stall the others.
+
+The config.js webhook and web-created webhooks all receive events. Config-managed rows are read-only here; loading an updated config (normally on restart) replaces their URL and token automatically.
+
+image::/v3/30_16_01_39_Webhooks.png[,720,420,role=text-left]
+
+You can:
+
+* Add a webhook, specifying events to be delivered for reliable auditing (if enabled).
+
++
+image::/v3/30_16_02_39_AddWebhook.png[,520,620,role=text-left]
++
+
+* Edit or delete a Webhook.
+* *_Send Test_* for a listed webhook.
+* *_Rotate secret_* for a listed webhook. 
+* Open the webhook *_Outbox_* to view event delivery and status.
+
++
+image::/v3/30_16_03_39_WebhookOutbox.png[,720,420,role=text-left]
++
+
+Tabs in the *_Outbox_* include:
+ 
+** *_Overview_* details (e.g. Endpoint, Channel, Events, Enabled status, Token/secret status, Health (delivery status and timestamp of last delivery), batch size, max attempts, date created and date last edited). 
+** *_What leaves this system_*: The exact field list and a sample of the signed request, resolved from the selected webhook's own configuration. This list is read-only. If something here should not leave, uncheck it on the webhook.
+** *_Deliveries_*: The delivery *_Event_* list (e.g. Pending, Failed, and Dead deliveries, time of next Attempt, number Queued, and date of Last Error).
+
+ 

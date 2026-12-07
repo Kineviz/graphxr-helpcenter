@@ -1,13 +1,34 @@
-= Add Custom Icon Sheets
+= Manage Custom Icon Sheets
 
-Use the *_Icons_* panel to upload and manage custom icon sheets for your Kineviz installation. You can:
+Use the *_Icons_* panel to upload and manage custom icon sheets for your Kineviz installation. 
 
-* *_Add Icon_* collections, named as you prefer.
+image::/v3/30_08_01_39_IconSheets.png[,720,480,role=text-left]
+
+You can:
+
+* Click *_Add Icon_* to add an icon sheet, named as you prefer.
+
 +
-image::/v3/07_01_IconSheets.png[,720,420,role=text-left]
-* *_Edit_* or *_Delete_* existing icon collections.
+image::/v3/30_08_02_39_AddIconSheet.png[,420,320,role=text-left]
 +
-image::/v3/07_02_EditIcon.png[,720,420,role=text-left]
-* *_Search_* for icons by name or date range.
+
+* Click *_Edit_* to upload an edited icon sheet
+
 +
-image::/v3/07_03_SearchIcon.png[,720,420,role=text-left]
+image::/v3/30_08_03_39_EditIcons.png[,420,320,role=text-left]
++
+* Click *_Download_* to download an icon sheet as a .zip file.
+* Click *_Delete_* to delete an existing icon sheet from your Kineviz installation.
+* Click a *_Name_* checkbox on the icons list, and click *_Auth Users_* to add or delete authorized users of the icon sheet.
+
++
+image::/v3/30_08_04_39_IconsAuthUsers.png[,420,320,role=text-left]
++
+
+* Click *_Preview_* in the icons list to preview and search the icons on the sheet.
+
++
+image::/v3/30_08_05_39_IconsPreview.png[,530,480,role=text-left]
++
+
+* *_Search_* for icons by name.

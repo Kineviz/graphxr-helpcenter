@@ -1,0 +1,26 @@
+= Manage Demo Databases
+
+The *_Demo DBs_* panel shows existing connections to external graph demo databases.
+
+image::/v3/30_05_01_39_DemoDBs.png[,720,420,role=text-left]
+
+Details for each database include:
+
+* *_Name_*: Name of the database.
+* *_Database Type_*: Database provider (_Neo4j_ or _GraphXR Database Proxy_)
+* *_Hostname_*: Host name of the demo database, and *_Type_* (public or private).
+* *_User_*: Users with *_readOnly_* or *_write_* authorization.
+* *_Auth Users Count_*: Number of authorized users for the database.
+* *_Created Time_*: Date-time stamp when the database was added to the list.
+
+To manage  demo databases, you can:
+
+* Click *_Import_* to import a demo database from your system.
+* Click *_Export_* to export all demo database details as a JSON file.
+* Click a database *_Name_* checkbox in the list and:
+** Click *_Manage access_* to update authorized user access.
+** Click *_Export Selected_* to export the selected demo database details as a JSON file.
+* In the *_Actions_* column for a demo database:
+** Click *_Edit_* to update database connection details.
+** Click the *_Set as Private / Set as Public_* toggle button.
+** Click *_Delete_* to delete a demo database. 

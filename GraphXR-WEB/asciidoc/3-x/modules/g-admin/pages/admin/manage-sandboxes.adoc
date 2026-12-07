@@ -1,0 +1,19 @@
+= Manage Sandbox Access
+
+Bundled sandbox templates ship with Kineviz and are owned by the deployment, so they have no per-project settings screen. Choose who can open them in the *_Sandboxes_* tab. The choice is applied to every installed template immediately, and to any template a future release adds.
+
+NOTE: Sandboxes that users create individually are not affected. Each keeps the visibility its owner chooses in the project's settings.
+
+image::/v3/30_11_01_39_BundledSandboxes.png[,720,480,role=text-left]
+
+*To set who can open a bundled sandbox template:*
+
+. In the *_Sandboxes_* panel, click to select a sandbox template from the list.
+. Choose one of the following from the dropdown menu:
+
++  
+* *_Public_*: Anyone with the link. The share link opens without signing in, and shows a preview when posted to chat or social media.
+* *_Signed in_*: Anyone on this server. Listed for everyone signed in to this server. The share link returns _Not Found_ for anyone else.
+* *_Restricted_*: Only people you share the sandbox with. Hidden from everyone except you and the people this project is shared with.
+ 
+ 

@@ -1,126 +1,157 @@
 = Manage Users
 
-The *_Users_* panel displays the list of current users and lets you review and manage their access to Kineviz and to the connected databases.
+The *_Users_* panel displays the list of current users and lets you review and manage their access to Kineviz and to the connected databases. 
 
-image::/v3/01_01_AdminOpen.png[,720,480,role=text-left] 
+Scroll down to see the user profile for the currently selected user, or click the display icon to show a side-by-side split view of the user list and the profile.
+
+image::/v3/30_02_01_39_UsersSplitView.png[,720,540,role=text-left] 
 
 You can:
 
 * *_Add_* a user.
-* *_Remove All Inactive Users_*
-* Edit a user profile to update user email, name, access, status, and type.
-* Search for one or more users:
-** Enter all or part of a user email.
-** Select a time period during which the users were active.
-** Select *_User Status_* or *_User Type_* from the dropdown menus.
-* Export information for one or more users as a .CSV file.
-* Modify the DB authorization for selected users.
+* Edit user details, including identity, password, user type and access details, API key provisioning, and agent usage.
+* *_Delete_* a user
+* Filter the user list by email or user name, product tier, signed on status, user type (manager or normal), access state, or a date range of account creation. 
+* Authorize access to demo databases available to the installation.    
+* *_Export_* selected user profiles as a .CSV file.
+* *_Remove all inactive users_*
 
 == Add a User
 
-When an email server has been configured, each Kineviz user must have a user account. A user who does not already have an account is prompted for a user name and password when logging in.
+When an email server has been configured, each Kineviz user must have a user account. A user is prompted for a user name and password when logging in.
 
-If no email server is configured, users only need a url to access Kineviz. This can provide shared use or a read-only account.
+NOTE: If no email server is configured, users only need a url to access Kineviz for shared use or a read-only account.
 
 *To add a user:*
 
-. Log in to your Admin account, and go to *https://localhost:8080/admin*
+. Log in and select *_Admin_* from the user account menu.
+
 +
-The Users tab opens with a list of all users currently registered in the system.
-+
-image::/v3/02_02_AddUserButton.png[,720,420,role=text-left]
+image::/v3/30_02_02_39_AdminAcctMenu.png[,240,280,role=text-left]
 + 
 
-. Click the *_Add User_* button at the top right, and enter the following information:
 +
-image::/v3/02_03_AddUserDialog.png[,720,420,role=text-left] 
+The admin portal's *_Users_* tab opens with a list of all currently registered users.
 +
 
++
+image::/v3/30_02_03_39_Users.png[,720,420,role=text-left]
++ 
+
+. Click the *_Add User_* button at the top right.
+
++
+image::/v3/30_02_04_39_AddUserDialog.png[,420,420,role=text-left] 
++
+
+. In the *_Add User_* dialog, enter:
+
++
 * *_Email_*: The email used to sign in to the account.
 * *_First Name_* and *_Last Name_*: The user's first and last name.
 * *_Password_*: A password you or the user selects. Upon signing in to Kineviz, a user can reset the password.
-* *_Force Change Password_* checkbox: Selected by default, so that the user is required to change their password at specific intervals. 
+* *_Require a new password at next login_* checkbox: Selected by default, so that the user is required to change their password at specific intervals. 
 * *_Tags_*: Enter a version tag to grant access to specific pre-release versions of Kineviz.
-* *_Plan Days_*: Indicates the number of days remaining on the user's subscription plan.
-* *_Access_*: Set to _Active_, _Inactive_, _Reset_, or _Freeze_.
-* *_UserType_*: Set as _Normal_ or _Admin_.
-
-+
-NOTE: When an account is set as _Admin_, *_Set as Manager_* appears for that user in the *_Users_* list. Clicking this label displays the *_Cancel Manager_* tab and changes the user back to _Normal_. More than one user can be given _Admin_ privileges.
+* *_Access_*: Set to _Active_, _Inactive_, _Reset_, or _Frozen_.
+* *_UserType_*: Set as _Normal_ or _Manager(admin)_.
+* *_API Access_*: Click  *_Disabled_* or *_Enabled_* to allow the user to authenticate API requests with their API key.
 +
 
-+
-* *_Connector API Auth_*: Click  *_Disable_* or *_Enable_* to grant access to the third party *_Connector_* applications in a Kineviz Enterprise installation.
-* *_API Key Access_*: Click  *_Disable_* or *_Enable_* to grant access to the Kineviz API via a key.
-+
+. Click *_Save_* to add the user. 
 
-. Click *_Submit_* to create the user profile, or *_Cancel_*.
-+
+== Update User Details
 
-NOTE: Clicking the *_X_* to close the window also cancels any changes.
-
-+
-A message at the top of the *_Add User_* dialog indicates that the user was successfully added. You can keep adding more users until you *_Cancel_* or close the dialog manually.
-
-== Update a User
+At any time, you can update user identity and access details.  
 
 *To update a user:*
 
-. In the *_Users_* list, click the *_Edit_* Button for the user.
-+
-The *_Edit User_* pop-up shows the full user profile.
-. Enter new information for the user, and change the *_Access_*, or the *_User Type_*.
-. Click *_Submit_* to create the user profile, or Click *_Cancel_*. Clicking the *_X_* to close the window also cancels any changes.
-
-== Search for Users
-
-In the search fields at the top of the page, you can search for registered users by *_Email_*, or by using the date selectors to set a *_Start Time_* and *_End Time_*.
-
-image::/v3/02_03_UserSearch.png[,720,420,role=text-left]
-
-*To search for a user:*
-
-. Enter your search criteria. Enter or select
+. In the *_Users_* list click to select a user.
+. Scroll down to see the full user profile, or click the *_Split view_* icon next to the *_Add User_* button to see the user profile in a split view. 
 
 +
-* The user's *_Email_*.
-* A *_Start Time_* and *_End Time_*.
-* The *_User Status_* or *_User Type_* from the dropdown menus.
+image::/v3/30_02_05_39_UpdateUserProfile.png[,720,420,role=text-left] 
 +
 
-. Click the *_Search_* button.
++
+In the profile, you can:
+
+* Change the *_Access_* and *_User Type_*.
+* Reset Agent token usage
+* Change the entitlement tier.
+* *_Provision_* or *_Revoke_* an API key.
++
+  
+. To edit a user name or password, or disable API access, click the *_Edit_* (pencil) icon to open the *_Edit User_* dialog. 
 
 +
-The bottom of the list shows a summary of your search results (or all users, if you did not enter a search). If the list of registered users has multiple pages, use the *_Next_* and *_Prev_* controls to navigate through them.
+image::/v3/30_02_06_39_EditUser.png[,420,420,role=text-left] 
++
 
+. Enter new information for the user and click *_Save_*.
+
+== Delete a User
+
+You can delete a user permanently at any time. 
+
+NOTE: You can also remove user access temporarily. In a user profile, use the *_Access_* menu to set a user as *_Inactive_*, *_Frozen_*, or *_Reset_* (which simply requires the user to create a new password). 
+
+*To delete a user:*
+
+ 
+== Filter and Search Users
+
+You can filter the list of registered users by *_Email_*, *_Signup Start Time_* and *_Signup End Time_*, and use dropdown menus to select current *_Status_*, *_Type_*, and *_Access_* state.  
+
+image::/v3/30_02_07_39_UserSearch.png[,720,320,role=text-left]
+
+== Authorize Demo DB access
+
+Access to demo databases available to the installation can be restricted to specific users.
+
+*To grant demo DB access:*
+
+. In the *_Users_* list, click *_User_* checkboxes to select users.
+. Click the 3-dot menu at the top of the *_Users_* list, and select *_DB Auth_*. The number in parentheses shows how many users are selected.
+
++
+image::/v3/30_02_08_39_DBAuthMenu.png[,720,280,role=text-left]
++
+
+. In the *_DB Auth_* dialog, locate one or more demo databases and click *_Add_*.
+
++
+image::/v3/30_02_09_39_DBAuthDialog.png[,420,280,role=text-left]
++
+
++
+The number of authorized users for each added database is updated in the admin portal's *_Demo DB_* tab.
+
+ 
 == Export user profiles
 
-You can *_Export_* the user profiles for all users, or selected users as a .CSV file.
+You can *_Export_* user profiles as a .CSV file.
 
 *To export user profiles:*
 
-. In the *_Users_* list, select users.
-+
-Or, to select all users, scroll to the bottom of the list and click the checkbox at the left.
+. In the *_Users_* list, click checkboxes at the far left to select users, or click the checkbox in the list heading to select all users.
 
-. Scroll to the bottom of the list and click *_Selected_* to export selected user profiles, or *_All_* to export all visible user profiles.
-+
-image::/v3/02_04_ExportProfiles.png[,720,480,role=text-left] 
-+
-A .CSV file is written. You can select and open it from the browser window.
+. Click the 3-dot menu at the top, and select *_Export CSV_*.
 
-== Modify database authorization
++
+image::/v3/30_02_10_39_ExportUserProfiles.png[,720,480,role=text-left] 
 
-*To modify user DB authorization:*
+== Remove all inactive users
 
-. In the *_Users_* list, select users.
+You can permanently delete every user whose access state is Inactive. These are accounts that registered but never verified their email.
+
+*To remove all inactive users:*
+
+. Click the 3-dot menu at the top of the *_Users_* list, and select *_Remove inactive users_*.
+
 +
-Or, to select all visible users, scroll to the bottom of the list and click the checkbox at the far left.
+image::/v3/30_02_11_39_RemoveInactiveUsers.png[,320,240,role=text-left]
 +
-. Click the *_DB Auth_* button at the bottom of the list to display its dialog.
-+
-image::/v3/02_05_DBAuth.png[,720,480,role=text-left]
-+ 
-. Enter the *_DB Host_* or *_Name_* to assign to the selected users, or use *_Search_* to locate the database name.
-. Click the *_Add_* label to authorize.
-. Click *_X_* to dismiss the dialog.
+
+. In the warning dialog, click *_Remove_* to permanently delete all inactive users.
+
+

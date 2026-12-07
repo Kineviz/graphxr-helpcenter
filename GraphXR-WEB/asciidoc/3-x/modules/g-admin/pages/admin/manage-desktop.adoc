@@ -1,0 +1,15 @@
+= Manage Kineviz Desktop 
+
+The *Kineviz Desktop* is a standalone application. However, you can manage some details of its use.  
+
+image::/v3/30_18_01_39_DesktopAdmin.png[,720,420,role=text-left]
+
+* Set the minimum required Kineviz Desktop version. With no minimum set, all Desktop versions have full access. With a minimum set. Kineviz Desktop clients older than the entered version are forced into read-only mode: they can log in, view, and export their graphs and read existing Agent chats, but cannot edit data or submit new Agent prompts until they update. 
+* Allow users to add their own models and connectors. These settings apply while a user is signed in to the current server on *Kineviz Deskto*, but not when *Desktop* is used offline. You can:
+** *_Allow own models_*: Allows users to add and chat with models that use their own API keys.
+** *_Allow own connectors_*: Allows users to add their own connector keys and MCP servers.
+
++ 
+NOTE: Each connector's Availability on the *_Agent > Connectors_* page also applies.
+
+
