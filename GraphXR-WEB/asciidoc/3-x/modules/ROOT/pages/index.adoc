@@ -2,7 +2,7 @@
 
 *Kineviz* (formerly *GraphXR*) is visual analytics platform for exploring the connections in _labeled property graphs_. Graph data defined as *_nodes_* and connected *_edges_* with their associated *_properties_* is rendered as a visual network that you can navigate, edit, analyze, and save within a *Kineviz* project. 
 
-image::/v3/00_01_00_ProjectPropertyGraph.png[,720,340,role=text-left]
+image::/v3/00_01_00_40_ProjectPropertyGraph.png[,720,340,role=text-left]
 
 The *Kineviz* platform is available as either:      
 
@@ -16,7 +16,7 @@ Each *Kineviz* project is a workspace where you can import, model and transform 
 
 Since exploring a property graph quickly sparks new questions, the workflow is highly iterative. You will most likely want to simplify or transform the graph, edit or add to the data already in the graph, focus on specific subgraphs, and save and communicate key views of the graph as you go. 
 
-image::/v3/00_01_03_IterativeWorkflow.png[,420,380,role=text-center]
+image::/v3/00_01_03_40_IterativeWorkflow.png[,420,380,role=text-center]
 
 === Basic Graph Workflow
 
@@ -46,10 +46,12 @@ _via xref:g-user:data-import/query-graphdb.adoc[*Database Query*] or xref:g-user
 
 *Kineviz* also includes a built-in AI *_Agent_* designed for graph modeling and exploration through AI chat.  
 
-image::/v3/00_01_02_KinevizAgentProject.png[,720,340,role=text-left]
+image::/v3/00_01_02_40_KinevizAgentProject.png[,720,340,role=text-left]
 
 
 == Learning Resources
+
+* In a Kineviz project, open *_Tips_* on the left menu for a list of in-app hands-on demos.
 
 * Use cases and workflows for visual graph modeling and analytics
 

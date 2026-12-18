@@ -2,7 +2,7 @@
 
 The *Kineviz* project workspace is designed to enable users to work seamlessly with the visualized graph and its connected database. It provides a virtual 3D or 2D canvas for visual display, navigation, and layout of the graph, and a configurable set of features and tools for data management and exploratory analytics. 
 
-image::/v3/01_04_01_ProjectOverviewLabeled.png[,720,450,role=text-center]
+image::/v3/01_04_01_40_ProjectOverviewLabeled.png[,720,450,role=text-center]
  
 Functions and tools are organized in panels, a legend, a toolbar, dropdown menus, and a live status bar, as follows:
 
@@ -14,29 +14,31 @@ Functions and tools are organized in panels, a legend, a toolbar, dropdown menus
 ** *Project* menu, to create, open, and manage projects within any open project.  
 ** *Views* menu, to create and manage the project's data views without opening its *_Views_* panel.
 
-* *_Saved Workspaces_* menu and toggles at the top right of the browser window, to save and apply user-defined workspaces, and show or hide the panels of a workspace. 
+* *_Saved Workspaces_* menu and toggles at the top right of the browser window, to create  user-defined workspaces. 
 
-+
-NOTE: For specific workflows that focus or limit user access to tools and features, you can xref:g-user:graphxr-start/project-ui-config.adoc[*Configure User-defined Project Workspaces*] within an open project. Most *Kineviz* menus and tools can be shown or hidden, and one or more customized panel layouts can be configured and saved as named project workspaces.
-+
+* *_Peek_* icon, to the right of workspace icons, to show or hide open panels on the canvas.
+
+* *_Export_* menu, at the far right, to export the entire project or the current data view to your local system.
 
 * *_Legend_*, on the right of the canvas, to display, select, and style nodes by *_Category_*, *_Tag_*, or a category *_Property_* name and value, and edges by *_Relationship_* or a relationship property (*_RelProperty_*) name and value. 
  
-* *_Export_* menu, to the right of the legend, to export the entire project or the current data view to your local system.
-
-* *_Panel Menu_* on the left edge of the browser window. Kineviz functions are organized in *_Projects_*, *_Files_*, *_Dashboard_*, *_Query_*, *_Transform_*, *_Table_*, *_Layout_*, *_Filter_*, *_Algorithm_*, *_Agent_*, and *_Map_* panels. Click an item to open its panel.
+* *_Panel Menu_* on the left edge of the browser window. Kineviz functions are organized in *_Projects_*, *_Files_*, *_Dashboard_*, *_Query_*, *_Transform_*, *_Table_*, *_Layout_*, *_Filter_*, *_Algorithm_*, *_Agent_*, and *_Map_* panels. Click an item to open its panel. 
 
 +
-NOTE: Additional panel menu icons are displayed when extensions such as the *_Kineviz Notebook_* and any preconfigured sandboxes are activated.
+NOTE: Additional panel menu icons are displayed when extensions such as the *_Kineviz Notebook_* and any preconfigured sandboxes are activated. In addition, you can click and drag panel icons to re-order them as desired.
 +
+
+* Movable vertical *_Selection_* tool palette to the right of *_Panels_*, for tools to select elements on the graph, zoom to a selection, find the shortest path between 2 selected nodes, and add a node or edge. Roll over a tool icon for a description and basic instructions for use.
+
+* Horizontal *Navigation* icons along the bottom right vertical edge, including *_Reset_*, *_Rotate Right_* and *_Rotate Left_* (by 90 degrees), *_Zoom _* controls, *_Center To_*, *_Fly Out_*, and a live *_Minimap_* thumbnail view of the canvas that can be shown or dismissed. 
  
-* *_Toolbar_* near the bottom of the window, for the available tools to  *_Select_*, *_Edit_*, *_Arrange_*, and *_Display_* the graph, display *_Media_*, undo or redo *_History_* actions, or *_Remove_* data.
+* Configurable default *_Toolbar_* near the bottom of the window, for available tools to  *_Select_*, *_Edit_*, *_Arrange_*, and *_Display_* the graph, display *_Media_*, undo or redo *_History_* actions, or *_Remove_* data.
 
 * Configurable *_Right-click menu_* of tools and operations usable on your current data selection. Right-click anywhere on the canvas to perform many graph operations without going to the toolbar or opening a panel.
-
-* *Navigation* icons along the bottom right vertical edge, including *_Reset_*, *_Rotate Right_* and *_Rotate Left_* (by 90 degrees), *_Zoom _* controls, *_Center To_*, *_Fly Out_*, and a live *_Minimap_*  thumbnail view of the canvas. 
  
-* A *_Status Bar_* at the bottom edge, to monitor the connected database and its categories and relationships, see the number of nodes and edges on the canvas, open tables of nodes and edges, monitor Kineviz *_Agent_* status, and monitor data views. 
+* A *_Status Bar_* at the bottom edge, to monitor the connected database and its categories and relationships, see the number of nodes and edges on the canvas, open tables of nodes and edges, monitor Kineviz *_Agent_* status, monitor data views, and increase or decrease the size of the graph on the canvas. 
+
+* Kineviz *_Tips_* panel (lightbulb icon) at the bottom of the left panel menu for a set of short hands-on demos to jump-start work in a Kineviz project.
 
 * Kineviz *_Help_* menu (question icon) at the bottom of the left panel menu, to display information about the current *Kineviz* version. 
 
@@ -53,7 +55,7 @@ Use the *_Query_* bar (or enter *_Cmd + K_*) to
 
 Click in the *_Query_* bar (or enter *_Cmd + K_*) for a query dropdown menu to build and run a no-code visual query on the connected graph database.
 
-image::/v3/01_04_02_QueryBarQuery.png[,420,240,role=text-left]
+image::/v3/01_04_02_40_QueryBarQuery.png[,420,240,role=text-left]
 
 NOTE: Once you have data on the canvas, you can optionally use no-code *_Expand with Relationships_* from the toolbar icon or right-click menu to query for additional nodes connected through the defined relationships you select. 
 
@@ -65,7 +67,7 @@ The search bar at the top left also enables full-text search. You can either:
 * Search data already on the canvas.
 
 +
-image::/v3/01_04_03_SearchCanvasDB.png[,240,320,role=text-left]
+image::/v3/01_04_03_40_SearchCanvasDB.png[,240,320,role=text-left]
 +
 
 + 
@@ -80,13 +82,13 @@ Search results are listed by category below the search bar. Click a single node 
 
 == Project / View Menu
 
-Use the split *Project / View* menu at the top center of the canvas to manage projects and views from within an open project.
+Use the split *Project / View* menu at the top center of the canvas to create and manage projects and views from within an open project.
 
 === Project Menu
 
 With the canvas *Project* menu, you can create and manage projects without returning to the *Kineviz* home page. 
 
-image::/v3/01_04_05_CanvasProjectMenu.png[,420,380,role=text-left]
+image::/v3/01_04_04_40_CanvasProjectMenu.png[,420,380,role=text-left]
 
 You can:
 
@@ -97,9 +99,9 @@ You can:
 
 === View Menu
 
-With the canvas *View* menu, you can save and manage views in the current project without opening the *_Project > Views_* panel. 
+With the canvas *View* menu, you can create, save, and manage views in the current project without opening the *_Project > Views_* panel. 
 
-image::/v3/01_04_06_CanvasViewMenu.png[,420,380,role=text-left]
+image::/v3/01_04_05_40_CanvasViewMenu.png[,420,380,role=text-left]
 
 You can:
 
@@ -109,14 +111,30 @@ You can:
 * *_Share_* the view with another user.
 * *_Export_* the current view as a .graphxr file.
 * *_Delete_* the current view.
-* Load a saved view from the *_Views in the this project_* dropdown  menu.  .  
+* Load a saved view from the *_Views in the this project_* dropdown  menu. 
 
+== Workspace Controls
 
+Click the *_Saved Workspaces_* menu and toggles at the top right of the browser window, to save and apply user-defined workspaces, and show or hide the panels of a workspace. 
+
++
+NOTE: For specific workflows that focus or limit user access to tools and features, you can xref:g-user:graphxr-start/project-ui-config.adoc[*Configure User-defined Project Workspaces*] within an open project. Most *Kineviz* menus and tools can be shown or hidden, and one or more customized panel layouts can be configured and saved as named project workspaces.
+
+== Export Menu
+
+Use the *_Export_* menu to the right of the workspaces isons to download:
+
+* The entire project, including its internal database and data views, as a _.graphxrproject_ file.
+* Tthe current data view as a CSV or Excel archive, _.graphxr_ file, _.png_ screenshot, or _SVG_ file.
+
++
+image::/v3/01_04_06_40_ExportMenu.png[,240,180,role=text-left]
+ 
 == Legend
 
 The legend at the upper right corner of the canvas provides selectable lists of nodes or edges by *_Category_*, *_Relationship_*, *_Tag_*, *_Property_* (i.e. properties defined on Categories), or *_RelProperty_* (i.e. properties defined on Relationships).
 
-image::/v3/01_04_07_LegendCatRel.png[,240,380,role=text-left]
+image::/v3/01_04_07_40_LegendCatRel.png[,240,380,role=text-left]
 
 Each list bubble displays:
 
@@ -126,39 +144,28 @@ Each list bubble displays:
 
 Use the legend lists to:
 
+* Review the number of categories, tags, or relationships.  
 * Review the number of nodes of each category, tag, property (or edges of each relationship), and the number in the current selection.  
 * Click a list item to select all its nodes (or edges). 
+* Click the *_Hide_* icon at the far right to temporarily hide all the nodes (or edges) of that type. 
 
 +
-TIP: Use _ctrl-left click_ to select multiple items, and the mouse wheel or scroll gesture to scroll a long list.
+TIP: Use _ctrl-left click_ to select multiple items, and scroll bars scroll a long list.
 +
 
 * Click the colored dot next to a list item to style nodes and edges:
 ** For a category, you can set *_Color_*, an *_Icon_*, and select properties to be used for one or more *_Captions_*, an *_Avatar_* url, and relative node *_Size_* (based on a property value).
 +
-image::/v3/01_04_08_Style_Category.png[,240,320,role=text-left]
+image::/v3/01_04_08_40_StyleCategory.png[,240,320,role=text-left]
 +
 ** For a relationship, you can set the *_Color_*, and select properties for *_Captions_* and *_Bind Width_* (relative width of the edge based on a property value).
 
 +
-image::/v3/01_04_09_Style_Relationship.png[,240,240,role=text-left]
+image::/v3/01_04_09_40_StyleRelationship.png[,240,240,role=text-left]
 +
 
 +
 ** For a listed property value or tag, you can set a *_Color_* and *_Icon_*.
-
-
-== Export Menu
-
-Use the *_Export_* menu to the right of the legend to download:
-
-* The entire project, including its internal database and data views, as a _.graphxrproject_ file.
-* Tthe current data view as a CSV or Excel archive, _.graphxr_ file, _.png_ screenshot, or _SVG_ file.
-
-+
-image::/v3/01_04_10_ExportMenu.png[,240,180,role=text-left]
-
-
 
 == Panel menu
 
@@ -173,7 +180,7 @@ NOTE: The *Panel* menu is configurable. You can *click + drag* an icon to change
 
 *_Project_* opens sub-panels to manage a project's data views, review graph entities, set overall display preferences, manage the datastore, and access extensions:
 
-image::/v3/01_04_11_ProjectPanelView.png[,520,450,role=text-left]
+image::/v3/01_04_11_40_ProjectPanelView.png[,520,450,role=text-left]
 
 * *_Views_*, to display data views saved to the server, to save, update, select, and annotate views, and to load a data view to the project space. 
 * *_Category_* and *_Relationship_*, to review defined graph entities, pull specific types of nodes or edges from a connected database and set display options for entities and their properties.
@@ -187,36 +194,35 @@ image::/v3/01_04_11_ProjectPanelView.png[,520,450,role=text-left]
 
 *_Files_* opens a panel to manage *_Project Files_*, including those for *Kineviz* *_Agent_*, *_Grove_*, *_Reports_*, any imported files (CSV, JSON, Excel, .png, .md, etc.), and the database (if any).
 
-image::/v3/01_04_12_FilesPanelView.png[,520,280,role=text-left]
+image::/v3/01_04_12_40_FilesPanelView.png[,520,280,role=text-left]
 
 === Dashboard panel
 
 *_Dashboard_* opens the panel for creating and displaying Kineviz dashboards available to the project. 
 
-image::/v3/01_04_13_DashboardPanel.png[,520,280,role=text-left]
+image::/v3/01_04_13_40_DashboardPanel.png[,520,280,role=text-left]
 
 You can:
 
 * Create and *_Save_* a *_New_* dashboard.
 * *_Search_* existing dashboards by name and/or show only those marked as *_Favorites_*.
 * *_Import_* a dashboard .json file by drag and drop or by navigating to it on your system. 
-
  
 === Query panel
 
 *_Query_* opens sub-panels to enter and save a Cypher or GQL *_Query_* on a connected database, to query *_SQL_* databases (MySQL, MSSQL, PostgreSQL, or ElasticSearch), *_CSV/Excel_* files, and *_JSON_* files.
 
-image::/v3/01_04_14_QueryPanelQuery.png[,520,450,role=text-left]
+image::/v3/01_04_14_40_QueryPanelQuery.png[,520,450,role=text-left]
 
 The *_SQL_* and *_CSV_* tabs include the Kineviz *_Mapping Editor_* to map data in flat files or SQL tables to a graph model.
 
-image::/v3/01_04_15_QueryPanelCSV.png[,520,620,role=text-left]
+image::/v3/01_04_15_40_QueryPanelCSV.png[,520,620,role=text-left]
 
 === Transform panel
 
 *_Transform_* opens sub-panels for operations to transform graph data directly in GraphXR.
 
-image::/v3/01_04_16_TransformPanelShortcut.png[,520,450,role=text-left]
+image::/v3/01_04_16_40_TransformPanelShortcut.png[,520,450,role=text-left]
 
 Transform sub-panels include:
 
@@ -232,50 +238,51 @@ Transform sub-panels include:
 
 *_Table_* open live searchable tables of nodes and edges by *_Category_* or *_Relationship_*. You can rename categories and relationships on the fly, select, sort, edit, and reformat data, select (mark) data in the graph on the canvas, and export data as a CSV or Excel archive.
 
-image::/v3/01_04_17_TablePanelCat.png[,520,450,role=text-left]
+image::/v3/01_04_17_40_TablePanelCat.png[,520,450,role=text-left]
 
 === Layout panel
  
 *_Layout_* opens *_Force_*, *_Parametric_*, *_Geometric_* , and *_Gizmo_* sub-panels for applying detailed layouts to all or part of the data on the canvas. Most layout options are also available from the *_Quick layout_* toolbar or right-click menu. 
 
-image::/v3/01_04_18_LayoutPanelGeom.png[,540,620,role=text-left]
+image::/v3/01_04_18_40_LayoutPanelGeom.png[,540,620,role=text-left]
 
 NOTE: The *_Gizmo_* is a tool to rotate and scale all or part of the graph directly on the canvas. Its tab in the *_Layout_* panel lets you specify the rotation axes that appear, or enter and apply numerical values to move, rotate, and scale a selection (similar to those you can enter in the *_Layout_* panel).
 
-image::/v3/01_04_19_LayoutPanelGizmo.png[,420,520,role=text-left]
+image::/v3/01_04_19_40_LayoutPanelGizmo.png[,420,520,role=text-left]
 
 
 === Filter panel
 
 *_Filter_* opens a panel to filter and select data by multiple _Node_ or _Edge_ property values. You can filter on numerical property values including date-time and latitude/longitude, as well as categorical(text string) property values.
 
-image::/v3/01_04_20_FilterPanel.png[,520,520,role=text-left]
+image::/v3/01_04_20_40_FilterPanel.png[,520,520,role=text-left]
 
 === Agent panel
 
 *_Agent_* opens a panel to engage with and manage the *Kineviz Agent*, a built-in AI assistant for working with graph data in a *Kineviz* project. 
 
-image::/v3/01_04_21_AgentPanelView.png[,520,450,role=text-left]
+image::/v3/01_04_21_40_AgentPanelView.png[,520,450,role=text-left]
 
 
 === Algorithm panel
 
 *_Algorithm_* opens GraphXR's *_Path Finding_*, *_Centrality_*, *_Community Detection_*, and *_SNA_* (Social Network Analysis) graph algorithm library. *_Centrality_*, *_Community Detection_*, and some *_SNA_* results are added to nodes as a property value.
 
-image::/v3/01_04_22_AlgoPanelSNA.png[,520,450,role=text-left]
+image::/v3/01_04_22_40_AlgoPanelSNA.png[,520,450,role=text-left]
 
 === Map panel
 
 *_Map_* opens a panel to drop nodes with latitude and longitude coordinates on a world map. Map controls and settings are provided to search map locations, set map boundaries and orientation, and choose a map server (default choices are MapBox, Open Street Maps, and Google Maps).  
 
-image::/v3/01_04_23_MapPanel.png[,520,450,role=text-left]
-
+image::/v3/01_04_23_40_MapPanel.png[,520,450,role=text-left]
 
 == Toolbar
 
-The *_Toolbar_* near the bottom of the window displays available one-click tools to *_Select_*, *_Edit_*, *_Arrange_*, and *_Display_* graph nodes and edges, undo or redo *_History_* actions, display *_Media_*, or *_Remove_* data. As you narrow the browser window, toolbar sections are responsively arranged in two (or more) rows.
+The *_Toolbar_* near the bottom of the window displays available one-click tools to *_Select_*, *_Edit_*, *_Arrange_*, and *_Display_* graph nodes and edges, undo or redo *_History_* actions, display *_Media_*, or *_Remove_* data. In addition, a *_High Contrast Cursor_* is available for use in presentations. 
 
-image::/v3/01_04_24_ToolbarLabeled.png[,720,160,role=text-left]
+As you narrow the browser window, toolbar sections are responsively arranged in two (or more) rows.
+
+image::/v3/01_04_24_40_ToolbarLabeled.png[,720,160,role=text-left]
 
 NOTE: A *_Media_* section appears in the toolbar only when a selected node includes an image web link.
 
@@ -283,7 +290,7 @@ NOTE: A *_Media_* section appears in the toolbar only when a selected node inclu
 
 In the *_Remove_* toolbar section:
 
-image::/v3/01_04_25_ToolbarRemove.png[,720,120,role=text-left]
+image::/v3/01_04_25_40_ToolbarRemove.png[,720,120,role=text-left]
 
 * *_Clear_*. Removes all data from the canvas.
 * *_Delete_*. Deletes selected nodes and edges.
@@ -292,7 +299,7 @@ image::/v3/01_04_25_ToolbarRemove.png[,720,120,role=text-left]
 
 In the *_History_* toolbar section:
 
-image::/v3/01_04_26_ToolbarHistory.png[,720,120,role=text-left]
+image::/v3/01_04_26_40_ToolbarHistory.png[,720,120,role=text-left]
 
 * *_Undo_* and *_Redo_*. Reverts or restores recent actions.
 
@@ -302,7 +309,7 @@ NOTE: For a list of actions that can be undone, enter *_Ctrl+Shift+H_* to open t
 
 In the *_Display_* toolbar section:
 
-image::/v3/01_04_27_ToolbarDisplay.png[,720,120,role=text-left]
+image::/v3/01_04_27_40_ToolbarDisplay.png[,720,120,role=text-left]
 
 * *_3D/2D_*. Toggles between a 2- and 3- dimensional rendering of data on the canvas.
 * *_Quick Info_*. Toggles between turning on and off *_Quick Info_* rollovers for nodes and edges.
@@ -310,7 +317,7 @@ image::/v3/01_04_27_ToolbarDisplay.png[,720,120,role=text-left]
 * *_Annotate_*. Opens the dockable *_Annotate_* pane, and toggles it between *_Editing_* and *_Navigating_* states.
 
 +
-image::/v3/01_04_28_ToolbarAnnotate.png[,520,240,role=text-left]
+image::/v3/01_04_28_40_ToolbarAnnotate.png[,520,240,role=text-left]
 +
 
 * *_Hide Selection_*. Hides selected nodes and edges temporarily. 
@@ -324,14 +331,14 @@ NOTE: When all nodes or edges of a category or relationship are hidden, the info
 * *_Explain my canvas_*. Summarizes the current view using the Kineviz *Agent*: the node  labels, number of nodes and edges, and a *_Takeaway_* summary. You can *_Copy_* the text, take a *_Screenshot with explanation_*, and/or click *_Continue in Agent_* to open the thread in the *_Agent_* panel. 
 
 +
-image::/v3/01_04_29_ToolbarExplain.png[,420,280,role=text-left]
+image::/v3/01_04_29_40_ToolbarExplain.png[,420,280,role=text-left]
 
 
 === Arrange
 
 In the *_Arrange_* toolbar section:
 
-image::/v3/01_04_30_ToolbarArrange.png[,720,160,role=text-left]
+image::/v3/01_04_30_40_ToolbarArrange.png[,720,160,role=text-left]
 
 
 * *_Quick Layout_*. Displays a menu to lay out selected data in  *_Line_*, *_Grid_*, *_Cube_*, *_Circle_*, *_Sphere_*, *_Spiral_*, or *_Spring_* layouts, or to create a hierarchical *_Tree_* or *_Ring_* layout around selected nodes. Additional layout options include:
@@ -340,7 +347,7 @@ image::/v3/01_04_30_ToolbarArrange.png[,720,160,role=text-left]
 ** *_Sort By_* menu, to sort the nodes in a layout by a property value.
 
 +
-image::/v3/01_04_31_ToolbarQuickLayout.png[,320,4200,role=text-left]
+image::/v3/01_04_31_40_ToolbarQuickLayout.png[,320,420,role=text-left]
 +
 
 * *_Force Layout_*. Toggles between turning on and off a force-directed physics layout.
@@ -348,7 +355,7 @@ image::/v3/01_04_31_ToolbarQuickLayout.png[,320,4200,role=text-left]
 * *_Gizmo_*. Displays a tool to rotate any selection of nodes in x-, y- , or z- direction, and to expand or contract the scale independently along x-, y-, or z axes. 
 
 +
-image::/v3/01_04_32_ToolbarGizmo.png[,280,280,role=text-left]
+image::/v3/01_04_32_40_ToolbarGizmo.png[,280,280,role=text-left]
 +
 
 * *_Gizmo settings_*. Opens the *_Layout > Gizmo_* tab to enter settings and numerical values for rotation and scaling.   
@@ -359,7 +366,7 @@ image::/v3/01_04_32_ToolbarGizmo.png[,280,280,role=text-left]
 
 In the *_Edit_* toolbar section:
 
-image::/v3/01_04_33_ToolbarEdit.png[,720,160,role=text-left]
+image::/v3/01_04_33_40_ToolbarEdit.png[,720,160,role=text-left]
 
 * *_Tag_*. Opens the *_Create Tag_* dialog to add a user-defined to tag any set of selected nodes.
 * *_Expand_*. Opens the *_Advanced Expansion_* dialog to query the connected database for  additional nodes connected to the selected nodes through specified relationships.
@@ -370,7 +377,7 @@ image::/v3/01_04_33_ToolbarEdit.png[,720,160,role=text-left]
 
 The *_Media_* toolbar section includes one tool: 
 
-image::/v3/01_04_34_ToolbarMedia.png[,720,120,role=text-left]
+image::/v3/01_04_34_40_ToolbarMedia.png[,720,120,role=text-left]
 
 * *_Link_*. If a url is attached to a node, click to open an in-app *_Browser_* window displaying the source image and its url. You can edit and update the url, and open the window in a new browser tab.
 
@@ -382,12 +389,12 @@ NOTE: The *_Media_* section appears only when a single node with an attached url
 
 In the *_Select_* toolbar section:
 
-image::/v3/01_04_35_ToolbarSelect.png[,720,160,role=text-left]
+image::/v3/01_04_35_40_ToolbarSelect.png[,720,160,role=text-left]
 
 * *_Information_*. Opens a floating information pane for any selection of nodes and edges.
 
 +
-image::/v3/01_04_36_ToolbarInfoBoth.png[,520,380,role=text-left]
+image::/v3/01_04_36_40_ToolbarInfoBoth.png[,520,380,role=text-left]
 +
 
 ** For the *entire selection*, the total number of items, and the number of nodes and edges is displayed.
@@ -403,14 +410,14 @@ image::/v3/01_04_36_ToolbarInfoBoth.png[,520,380,role=text-left]
 * *_Trace Neighbor_*. Displays a slider above the toolbar to highlight nodes connected through a path of the number of steps and direction you choose. Once highlighted, click *_Select Traced_* to select the nodes.
 
 +
-image::/v3/01_04_38_ToolbarTraceNeighbor.png[,320,160,role=text-left]
+image::/v3/01_04_37_40_ToolbarTraceNeighbor.png[,320,160,role=text-left]
 +
 
 
 * *_Query Selection_*. Opens the *_Query_* bar to build a no-code query based on selected nodes. 
 
 +
-image::/v3/01_04_39_ToolbarQuerySelection.png[,480,160,role=text-left]
+image::/v3/01_04_38_40_ToolbarQuerySelection.png[,480,160,role=text-left]
 + 
 
 * *_Inverse_*. Selects all nodes not currently selected. The badge at the upper right of the icon shows the number of currently selected nodes.
@@ -424,7 +431,7 @@ A customizable floating context menu of the tools available for your current sel
 
 The default right-click menu includes often-used options at the top level: *_Information_*, *_Expand_*, *_Find Path_*, and *_Delete_*. 
 
-image::/v3/01_04_40_RCSelectActionsLayout.png[,720,520,role=text-center]
+image::/v3/01_04_39_40_RCSelectActionsLayout.png[,720,520,role=text-center]
 
 The *_Select_*, *_Actions_*, and *_Layout_* submenus organize related options:
 
@@ -491,24 +498,41 @@ WARNING: *_Actions>Change Category_* and *_Actions>Merge_* cannot be undone with
 
 == Navigation Icons
 
-One-click navigation icons are displayed along the lower right vertical margin of the canvas.
+One-click navigation icons are displayed along the lower left margin of the canvas.
 
-image::/v3/01_04_41_NavTools.png[,320,280,role=text-left]
+image::/v3/01_04_40_40_NavTools.png[,320,280,role=text-left]
 
 * *_Reset_* the view to the center point of the data (similar to *_Center To_*).
 * *_Rotate Left_* or *_Rotate Right_*.
 * Zoom *_In_* or *_Out_*, or open the slider controlling zoom percent.
 * *_Center To_*, to zoom in on the center of the graph if no nodes are selected, or the center of a group of selected nodes, or a single selected node.
 * *_Fly Out_*, to zoom out, automatically fit, and center the entire graph on the visible canvas. 
-* *_Minimap_*, to display a live thumbnail view of the entire graph. *_Click + drag_*  on the image to reposition the entire graph (usually faster than navigating on the canvas). You cannot rotate the thumbnail image. 
+* *_Navigator_*, to display a live thumbnail view of the entire graph. *_Click + drag_*  on the image to reposition the entire graph (usually faster than navigating on the canvas). You cannot rotate the thumbnail image. 
 +
 NOTE: The dockable *_Canvas picture-in-picture_* available on the *_Save Workspaces_* menu  is a larger thumbnail which simply shows the graph on the canvas. You cannot manipulate it directly.
+
+== Selection Tool Palette
+
+Tools for selecting graph elements are arranged in a vertical palette along the edge of   the left panel menu (or its open panels).  Roll over a tool icon for a description and basic instructions for use.   
+
+image::/v3/01_04_41_40_SelectionToolkit.png[,320,280,role=text-left]
+
+Tools include:
+
+* *_Pointer_* to pan, zoom, and click and drag a node or edge.
+* *_Hand_* to drag the entire graph without rearranging its nodes or edges.
+* *_Zoom_* to a box set by click and drag.
+* *_Marquee Select_* nodes (but not edges).
+* *_Lasso Select_* nodes (but not edges). 
+* *_Shortest Path_* selects the path (nodes and edges) after you click two nodes. 
+* *_Add Node_* opens the *_Add Node_* dialog to add a single node to the graph. 
+* *_Add Edge_* adds an edge when you click and drag from one node to another, or adds a new node and an edge when you click on a node and drag to empty space. 
 
 == Project Status Bar
 
 The *status bar* at the bottom of the project browser window includes status information and icons to open relevant panels or the *_Query_* bar:
 
-image::/v3/01_04_42_ProjectStatusBar.png[,720,220,role=text-left]
+image::/v3/01_04_42_40_ProjectStatusBar.png[,720,80,role=text-left]
 
 * *Flask* icon, if the project is a sandbox.
 * *Database* icon and type of database connected to the project (e.g. *KoreDB*, *AlloyDB*, etc.). Click to open the *_DataStore_* panel to review and manage the connected database. 
@@ -519,13 +543,21 @@ image::/v3/01_04_42_ProjectStatusBar.png[,720,220,role=text-left]
 * *Agent* icon, with the number of *_Agent_* chat threads currently running. Click to open the *_Agent_* panel. 
 * *Views (total number of views)*. Click to open the *_Views_* panel.
 * A *_Saved_* or *_Unsaved_* status flag for data currently on the canvas. 
+* A *Zoom slider* to zoom the entire graph in or out by a specific percent. 
+
+
+== Tips panel
+
+*_Tip_* opens a panel with brief workflow-focused live demos to help you get up to speed quickly on *Kineviz* features and capabilities.  
+
+image::/v3/01_04_43_40_TipsPanel.png[,520,450,role=text-left]
 
 
 == About Kineviz
 
 The *_Help_* (question mark) icon on the left menu displays *Kineviz* version and release information, and provides links to the *Kineviz* *_Help Center_*, *_Terms of Service_*, and *_Experimental Features_* available in the release. 
 
-image::/v3/01_04_43_About.png[,320,320,role=text-left]
+image::/v3/01_04_44_40_About.png[,320,320,role=text-left]
  
 NOTE: *_About_* on the user account menu display the same information.
 
@@ -533,7 +565,7 @@ NOTE: *_About_* on the user account menu display the same information.
 
 The user account (person) icon displays a menu to show information, switch to another project, edit the project theme and language, open the administrator portal, or log out.
 
-image::/v3/01_04_44_UserMenu.png[,420,380,role=text-left]
+image::/v3/01_04_45_40_UserMenu.png[,420,380,role=text-left]
 
 * *_Home_*. Return to the *_Projects_* home page.
 * *_Recent Projects_*. Switch to another existing project, or *_Create New Project_*. 

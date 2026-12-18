@@ -5,11 +5,11 @@ The *_Projects_* (or *_Home_*) page is your portal to:
 * Create or import *Kineviz* projects, and optionally connect to an external or internal database.
 * Review and edit existing projects, including shared projects, sandboxes and demos.
 
-image::/v3/01_03_01_ProjectHome.png[,720,340,role=text-left]
+image::/v3/01_03_01_40_ProjectHome.png[,720,340,role=text-left]
 
 Project *_Cards_* display project details and editing options. The *_Table_* icon at the top right lets you display a more compact project list.  
 
-image::/v3/01_03_02_ProjectsTable.png[,720,520,role=text-left]
+image::/v3/01_03_02_40_ProjectsTable.png[,720,520,role=text-left]
 
 
 == Create a Project
@@ -28,30 +28,35 @@ When you create a project, you can optionally connect it to an internal KoreDB d
 *To create a new project:*
 
 . Click *_New Project_*, at the top right of the *_Projects_* page.
+
 +
-image::/v3/01_03_05_ProjectsCreateButton.png[,720,180,role=text-left]
+image::/v3/01_03_03_40_ProjectsCreateButton.png[,720,180,role=text-left]
 +
 
-. In the *_New Project_* dialog: 
+. In the project creation dialog, enter a project name (or accept the suggested name). 
 
-.. Select the optional database connection (or skip connection):
-
-+   
-* Click *Empty Graph* to automatically create an internal *_KoreDB_*. 
-* Click *Your database* to select an existing external database. The databases Kineviz supports are listed in the dropdown menu in *_Cypher_*, *_Gremlin_*, *_GQL/PGQL_*, or *_Other_* sections. To more easily locate the desired database, select the menu's *_Grid_* view and either enter a search in the search bar, or click to display only the list for a section. Then click to select the database you want.
-* Click *_Skip database_* below the *Your database* menu to create a project with no connected database. Without a database connection, you can import and model data in formats such as CSV, SQL and JSON, and import graph data via GXRF files, Snapshot archives, and more. Simply drag and drop files directly, or use the *Kineviz* xref:data-import/import-via-mapping.adoc[*Mapping Editor*] for initial graph modeling.
 +
+image::/v3/01_03_04_40_ProjectsCreateDialog.png[,720,180,role=text-left]
++
+
+. Choose the project's data sources. The options are:
 
 + 
-If you select an external database, additional details needed to confirm connection to your database are displayed.
+* *_A Sandbox_* to clone an existing sandbox, including its data, views, and template. 
+* *Your Data*, and then either:
+
+** *_Files_* to select specific external files to import, including CSV, SQL, JSON, GraphML, and Kineviz _graphxr_ files.  
+** *_Databases_* to establish connection to one or more existing databases. The databases Kineviz supports are listed in the dropdown menu in *_Cypher_*, *_Gremlin_*, *_GQL/PGQL_*, or *_Other_* sections. To more easily locate a database, select the menu's *_Grid_* view and either enter a search in the search bar, or click to display only the list for a section. A tooltip rollover summarizes version support and other special considerations for each database.   
 +
 
 +
-image::/v3/01_03_06_CreatePostgreSQLProject.png[,420,480,role=text-left]
+image::/v3/01_03_05_40_AzureTooltip.png[,720,480,role=text-left]
 +
 
+. If you select an external database, enter the details needed to confirm connection.
+
 +
-NOTE: You may also need to verify that your external database is running before trying to connect to it. 
+image::/v3/01_03_06_40_CreateAzureGremlin.png[,720,480,role=text-left]
 +
 
 +
@@ -64,33 +69,50 @@ NOTE: You may also need to verify that your external database is running before 
  ** Password
  ** Database Name 
 +
+
++
+NOTE: You may also need to verify your external database is running before trying to connect to it. 
++
  
 +  
 * For GCP Spanner and Big Query property graphs, when you select the database type and click *_Confirm_*, a connection wizard guides you through a detailed secure deployment process which ends by opening the project.
 +
 
 +
-image::/v3/01_03_07_CreateBigQueryWizard.png[,520,480,role=text-left]
+image::/v3/01_03_07_40_BigQueryWizard.png[,520,480,role=text-left]
 +
 
 +
-* The *Kineviz* Database Proxy which securely connects *Kineviz* to various backend databases requires an API url.
-+
-
-.. In *_Apply Template_*, either leave the default *_None_*, or select a template from the menu. Templates specify colors, icons and other UI configuration settings for easy re-use.
-.. Enter a descriptive *_Project Name_* in the text box. A name is automatically suggested; you will likely want to change it.
-.. Enter an optional project *_Description_*. You can add or edit this later if desired.
-.. Enter or select optional *_Tags_* that indicate the general topic or audience for the project.
-.. In *_Slug_*, enter an optional short name to be used in the project's share link instead of its id. Use a name unique to the server of 3–64 characters with lowercase letters, numbers and hyphens only. 
-+
-image::/v3/01_03_08_ProjectNameDesc.png[,720,480,role=text-left]
+* For the *Kineviz* Database Proxy which securely connects *Kineviz* to various backend databases, an API url is required.
 +
 
 +
-The project card that will be displayed on the *_Projects_* page is updated as you enter details. Click *_Upload image_* to upload an optional thumbnail image to display on the card, or you can do it later.
+NOTE: A built-in *_KoreDB_* database that enables you to persist the data you bring into a project is created automatically when the project is created.
 +
+
+. Optionally, you can scroll down and connect another database to the project. This lets you to switch databases, querying for data from either source.   
+
+. In the *_Apply Template_* dropdown menu, optionally select a template.A template copies the colors, icons and other UI configuration settings defined in another project to the new project.
+
+. Under *_Details_*, click the arrow to enter optional details that appear on the project card. You can also add or update these details after the project is created. 
+
++
+image::/v3/01_03_08_40_ProjectDescOptions.png[,720,480,role=text-left]
++
+
++
+Details are updated as you enter them. They include:
+
+* *_Description_*: A short text description of the project 
+* *_Tags_*: A dropdown menu to select the general topic or audience for the project.
+* *_Slug_*: An short name to be used in the project's share link instead of its id. Use a name unique to the server of 3–64 characters with lowercase letters, numbers and hyphens only. 
+* Click *_Upload image_* to upload an optional thumbnail image to display on the card. 
++
+
+. Optionally, click the *_Ask the Agent to get started_* checkbox. When the project opens, the Kineviz *_Agent_* reads your project specifications and proposes a graph.
 
 . Click *_Create and Open_* to create the new project and open it, *_Create only_* to create the project and return to the *_Projects_* page, or *_Cancel_* to return to the *_Projects_* page without creating a project. 
+
 
 === Create a Project from a Prompt
 
@@ -101,15 +123,14 @@ You can use the Kineviz *_Agent_* to create a project, locate and import data, a
 . On the projects home page, click the *_Start a project_* text box.
 
 +
-image::/v3/01_03_09_ProjectPromptTextBox.png[,720,280,role=text-left]
+image::/v3/01_03_09_40_ProjectPromptTextBox.png[,720,280,role=text-left]
 +
  
 . Under *_Start a project with a prompt_* enter a project name and any details about what you want the project to accomplish. 
 
 +
-image::/v3/01_03_10_ProjectPromptCreate.png[,720,280,role=text-left]
+image::/v3/01_03_10_40_ProjectPromptCreate.png[,720,280,role=text-left]
 +
-
 
 +
 TIP: For hints about how to start, click the *_See some examples_* link below the prompt window. 
@@ -122,12 +143,12 @@ The project opens, starting a chat in the *_Agent_* panel where you can specify 
 +
 
 +
-image::/v3/01_03_11_ProjectPromptOpenAgent.png[,720,280,role=text-left]
+image::/v3/01_03_11_40_ProjectPromptOpenAgent.png[,720,280,role=text-left]
  
 
 === Create a Project from a Sandbox
 
-A sandbox is a pre-configured project that can include a database connection, data views, styling templates, and any Kineviz extensions it uses. A project created from a sandbox is cloned and automatically opened. 
+A sandbox is a pre-configured project that can include a database connection, data views, styling templates, and the Kineviz extensions it uses. A project created from a sandbox is cloned and automatically opened. 
 
 NOTE: You can flag any of your existing projects as collaborative sandboxes for your specific use cases. For example, Kineviz provides in-app tutorials as *_Sandbox_* projects showing how to create and explore graph data, and communicate useful results.  
  
@@ -135,13 +156,13 @@ NOTE: You can flag any of your existing projects as collaborative sandboxes for 
 
 . On the projects home page, in the *start a project* area near the top, click *_From a sandbox_*.
 +
-image::/v3/01_03_12_ProjectsStartSandbox.png[,720,280,role=text-left]
+image::/v3/01_03_12_40_ProjectsStartSandbox.png[,720,280,role=text-left]
 +
 
 . In the *_Start from a Sandbox_* dropdown, locate the sandbox. You can click the link at the bottom of the short list to display all the sandboxes available to your account.
 
 +
-image::/v3/01_03_13_ProjectsSandboxChoose.png[,420,280,role=text-left]
+image::/v3/01_03_13_40_ProjectsSandboxChoose.png[,420,280,role=text-left]
 +
  
 . Click the card for the sandbox you want to copy (or click the Kineviz logo at the top to return to the *_Projects_* page without creating a new project.)
@@ -151,7 +172,7 @@ The new project is created and opened, named  _Sandbox Name (n)_ (for example _B
 +
 
 +
-image::/v3/01_03_14_SandboxCreated.png[,540,420,role=text-left]
+image::/v3/01_03_14_40_SandboxCreated.png[,540,420,role=text-left]
 +
 
 +
@@ -190,7 +211,7 @@ NOTE: Project configuration can also be changed within an open project using the
 
 A project *_Card_* is created for each project available to your account. 
 
-image::/v3/01_03_15_ProjectsCardDisplay.png[,340,380,role=text-left]
+image::/v3/01_03_15_40_ProjectsCardDisplay.png[,340,380,role=text-left]
 
 A project card includes:
 
@@ -209,7 +230,7 @@ A project card includes:
 * A settings icon, for a contextual dropdown menu of options to edit, share, export, or delete the project:
 
 +
-image::/v3/01_03_16_ProjectsSettingsMenu.png[,420,580,role=text-left]
+image::/v3/01_03_16_40_ProjectsSettingsMenu.png[,420,580,role=text-left]
 +
 
 ** *_Add to Favorites_* / *_Remove from Favorites_*.
@@ -228,7 +249,7 @@ image::/v3/01_03_16_ProjectsSettingsMenu.png[,420,580,role=text-left]
 
 The *_Table_* display option is a more compact table or list. It includes most of the information and editing options available on the cards, as well as the same project search and filter options as in the *_Card_* display. 
  
-image::/v3/01_03_17_ProjectsTableList.png[,720,420,role=text-left]
+image::/v3/01_03_17_40_ProjectsTableList.png[,720,420,role=text-left]
 
 The *_Table_* display includes:
 
@@ -243,7 +264,7 @@ NOTE: Project image, tags, and description are only shown on the card or in the 
 
 To display only specific projects, you can use pre-defined sorting and filters, and/or the project search bar. 
 
-image::/v3/01_03_18_ProjectsSortSearchFilter.png[,720,420,role=text-left]
+image::/v3/01_03_18_40_ProjectsSortSearchFilter.png[,720,420,role=text-left]
 
 
 ==== Sort displayed projects
@@ -282,7 +303,7 @@ Pre-defined filters appear on the left menu bar.
 ** Projects with *_Deletion protection_*
 
 +
-image::/v3/01_03_19_ProjectsAddFilter.png[,420,520,role=text-left]
+image::/v3/01_03_19_40_ProjectsAddFilter.png[,420,520,role=text-left]
 
 
 === Open a Project
@@ -295,19 +316,14 @@ To open a recent project, you can either:
 * Click *_All Projects_* to display a *_Jump back in_* section with cards for the last four project you opened. The small cards show how long ago each project was last opened. Click a card to open the project.
 
 + 
-image::/v3/01_03_20_ProjectsJumpBackIn.png[,720,540,role=text-left]
+image::/v3/01_03_20_40_ProjectsJumpBackIn.png[,720,540,role=text-left]
 +
 +
 NOTE: Project sorting and filters do not apply to the *_Jump back in_* section. 
 +
 
 +
-When you first open a project, its canvas is empty. To import graph data onto the canvas, you can load a view from the list of recent data views already saved in a project (if any), import an external file by drag and drop, or query the connected database via a no-code query. 
-+ 
-
-+
-image::/v3/01_03_20a_ProjectOpenViews.png[,720,540,role=text-left]
-    
+When you first open a project, its canvas is empty. To import graph data onto the canvas, you can load a view from the list of recent data views already saved in a project (if any), import an external file by drag and drop, or query the connected database via a no-code query.    
 
 === Edit a Project 
 
@@ -316,14 +332,14 @@ The *_Edit Project_* dialog lets you change project details at any time. Open it
 * the settings menu on the project home page, or 
 * the split Project / View menu in any open project. 
 
-image::/v3/01_03_21_EditProjectMenu.png[,520,420,role=text-left]
+image::/v3/01_03_21_40_EditProjectMenu.png[,520,420,role=text-left]
 
 *To edit project details and configuration:*
 
 . In a project's settings dropdown menu, select *_Edit_*.
 
 +
-image::/v3/01_03_22_EditProjectDialog.png[,540,420,role=text-left]
+image::/v3/01_03_22_40_EditProjectDialog.png[,540,540,role=text-left]
 +
 
 . In the *_Edit Project_* dialog you can: 
@@ -331,13 +347,13 @@ image::/v3/01_03_22_EditProjectDialog.png[,540,420,role=text-left]
 +
 * Enter a new *_Project Name_*, optional *_Description_*, and *_Slug_* (short name used in a project's share link)
 * Click to select different *_Tags_* to be displayed on the project card. 
-* Enter different database connection details.
+* Connect a different or additional database.
 * Apply or reapply a styling template.
 * Flag a project as a sandbox, and specify who it can be shared with. You can flag any existing project as a sandbox, which adds it to *_My Sandboxes_* and makes it available for other users to copy and extend. In the *_Who can open this sandbox_* dropdown, the default is *_Signed in - anyone on this server_*. The other options are *_Public - anyone with the link_*, or *_Restricted - only people you share it with_*
 +
 
 +
-image::/v3/01_03_23_SandboxCheckbox.png[,540,420,role=text-left]
+image::/v3/01_03_23_40_SandboxCheckbox.png[,540,420,role=text-left]
 +
 
 . Click *_Confirm_*. 
@@ -345,7 +361,7 @@ image::/v3/01_03_23_SandboxCheckbox.png[,540,420,role=text-left]
 +
 Changes take effect immediately on the project page and in the open project:
 
-* A changed project name and configuration details are immediately updated 
+* A changed project name and configuration details are immediately updated. 
 * When you flag the project as a sandbox:
 ** A blue _flask_ icon appears on the project card or list.
 ** The count in *_My Sandboxes_* in the project navigation menu is updated.
@@ -384,20 +400,20 @@ Any project exported as a _.gxrproject_ file can be imported into your account. 
 . In the *_Projects_* home page, click the *_New Project_* dropdown arrow, and select *_Import Project_*.
 
 +
-image::/v3/01_03_24_ImportProjectMenu.png[,720,240,role=text-left]
+image::/v3/01_03_24_40_ImportProjectMenu.png[,720,240,role=text-left]
 +
 
 . In the *_Import project_* dialog, click to locate and select the  _.gxrproject_ file (or drag and drop the file).
 
 +
-image::/v3/01_03_25_ImportProjectFind.png[,420,340,role=text-left]
+image::/v3/01_03_25_40_ImportProjectFind.png[,420,340,role=text-left]
 +
 
 . Click *_Import_*. 
 . When the project is imported successfully, either click *_Open_* to open it, or *_Cancel_* to return to the *_Projects_* home page. 
 
 +
-image::/v3/01_03_26_ImportProjectDone.png[,320,180,role=text-left]
+image::/v3/01_03_26_40_ImportProjectDone.png[,320,180,role=text-left]
 +
 
 +
@@ -415,21 +431,20 @@ NOTE: To collaborate with those who don't have a *Kineviz* account, you can shar
 . In the project's settings dropdown menu, select *_Enable Share_* 
 
 +
-image::/v3/01_03_27_ShareEnable.png[,720,280,role=text-left]
+image::/v3/01_03_27_40_ShareEnable.png[,720,280,role=text-left]
 +
 
 . Now select *_Share Project_*
 
 +
-image::/v3/01_03_28_ShareProject.png[,240,320,role=text-left]
+image::/v3/01_03_28_40_ShareProject.png[,240,320,role=text-left]
 +
 
 . Select a sharing user from the dropdown menu, and click *_Invite_*.
 
 +
-image::/v3/01_03_29_ShareInvite.png[,420,240,role=text-left]
+image::/v3/01_03_29_40_ShareInvite.png[,420,240,role=text-left]
  
-
 
 === Share Project Views
 
@@ -441,7 +456,7 @@ You can select project views and generate iframe code that you can share in an e
 . Now select *_Open Views_* to see the list of project views.
 
 +
-image::/v3/01_03_30_OpenViewsList.png[,520,320,role=text-left]
+image::/v3/01_03_30_40_OpenViewsList.png[,520,320,role=text-left]
 +
 
 . In the list of project views, either click:
@@ -460,14 +475,14 @@ You can transfer ownership of a project to another *Kineviz* user, and choose wh
 . In the project's settings dropdown menu, select *_Transfer ownership_*.
 
 +
-image::/v3/01_03_31_TransferMenu.png[,240,180,role=text-left]
+image::/v3/01_03_31_40_TransferMenu.png[,240,180,role=text-left]
 +
 
 
 . In the dialog, choose the user from the dropdown menu.
 
 +
-image::/v3/01_03_32_TransferProject.png[,420,280,role=text-left]
+image::/v3/01_03_32_40_TransferProject.png[,420,280,role=text-left]
 +
 
 . Optionally de-select the *_Keep me as a collaborator_* checkbox (which is selected by default). 
@@ -482,11 +497,45 @@ You can delete a project from your account. If it is protected from deletion, a 
 . If the project is protected, in the project's settings dropdown menu, select *_Allow deletion_*.
 
 +
-image::/v3/01_03_33_AllowDeletion.png[,720,380,role=text-left]
+image::/v3/01_03_33_40_AllowDeletion.png[,720,380,role=text-left]
 +
 
 . Once the update occurs, select *_Delete Project_*.
 
 +
-image::/v3/01_03_34_DeleteProject.png[,240,180,role=text-left]
+image::/v3/01_03_34_40_DeleteProject.png[,240,180,role=text-left]
 
+== Create and Manage Project Teams
+
+A project *_Team_* lets you bring collaborators together to focus on a specific set of shared projects. 
+
+On the *Projects* page, a team and the number of its shared projects appear on the left selector menu. Click a team name to display its projects. 
+
+image::/v3/01_03_35_40_DataModelTeam.png[,720,580,role=text-left]
+
+*To create a team:*
+
+. On the *Projects* page, under the *_Teams_* section of the left menu, click *_Create a Team_*.
+
++
+image::/v3/01_03_36_40_ProjectsCreateTeam.png[,720,580,role=text-left]
++
+
+. In the *_Teams_* dialog, click *_Create Team_*.
+. Enter a team name in the dialog, and click *_Create Team_*.
+
++
+The team is created.
++
++
+image::/v3/01_03_37_40_TeamSetup.png[,720,580,role=text-left]
++ 
+As its owner, you can now:
+
+* Invite team collaborators by email at any time.
+* Share specific projects, granting either *_Read_* or *_Write_* access to each team member. Shared projects are available to all current and future members of a team until   sharing is removed.   
+* Remove team members, which revokes access to team projects. Personal shares still apply.
+* Delete a team.
+ 
+
+ 

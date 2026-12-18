@@ -1,18 +1,22 @@
 = Import a Project
 
 An entire project can be exported, which is useful for delivering demonstrations or  tutorial projects to another user, or simply to save a project offline for future use. 
-  
-Once downloaded to your system as a _.graphxrproject_ file, the project can be imported into any *Kineviz* or *Kineviz Desktop* account at any time. 
+
+The imported project includes its UI configuration, styling template, managed files, views, and internal datastore. Once downloaded to your system as a _.graphxrproject_ file, the project can be imported into any *Kineviz* or *Kineviz Desktop* account at any time. 
 
 *To import an exported project:*
 
 . Go to the *_Projects_* home page and click *_Import Project_*.
++
+image::/v3/02_05_01_40_ImportProject.png[,720,120,role=text-left]
++
 . Navigate to the _.graphxrproject_ file on your system, and click *_Open_*.
 
 +
-The project is imported with  _(imported)_ appended to its original name, and is automatically opened. You can edit the project name as follows if desired.
+The project is imported with  _(imported)_ appended to its original name, and is automatically opened.
 +
 
+. Optionally, edit the project name as follows: 
 .. Go to the *_Projects_* home page.
 .. Click the project's settings menu, and select *_Edit_*.
 .. In the *_Edit Project_* dialog, enter a new name, and click *_Confirm_*. 
