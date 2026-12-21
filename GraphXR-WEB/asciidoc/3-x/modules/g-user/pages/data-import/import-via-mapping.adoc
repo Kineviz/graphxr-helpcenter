@@ -1,4 +1,4 @@
-= Map a Table to a Graph with the Mapping Editor
+= Map Tables to a Graph with the Mapping Editor
 
 With the *Kineviz* *_Mapping Editor_* you specify a schema to convert the data from one or more CSV or Excel files or tables of SQL query results to a property graph. You specify categories, key values, properties, and connecting relationships, and the mapping builds a graph from just the information that you want.
 

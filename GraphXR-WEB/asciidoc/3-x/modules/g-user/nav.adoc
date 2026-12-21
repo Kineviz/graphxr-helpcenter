@@ -12,7 +12,7 @@
 *** xref:data-import/import-by-drag-and-drop.adoc[Drag and Drop]
 *** xref:data-import/query-graphdb.adoc[Query a Graph Database]
 *** xref:data-import/query-sql.adoc[Import by SQL Query]
-*** xref:data-import/import-via-mapping.adoc[Map a Table to a Graph]
+*** xref:data-import/import-via-mapping.adoc[Map Tables to a Graph]
 *** xref:data-import/load-a-saved-view.adoc[Load a Saved View]
 *** xref:data-import/import-a-project.adoc[Import a Project]
 
