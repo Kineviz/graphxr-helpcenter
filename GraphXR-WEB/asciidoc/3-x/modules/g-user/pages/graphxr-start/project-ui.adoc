@@ -120,6 +120,32 @@ Click the *_Saved Workspaces_* menu and toggles at the top right of the browser 
 +
 NOTE: For specific workflows that focus or limit user access to tools and features, you can xref:g-user:graphxr-start/project-ui-config.adoc[*Configure User-defined Project Workspaces*] within an open project. Most *Kineviz* menus and tools can be shown or hidden, and one or more customized panel layouts can be configured and saved as named project workspaces.
 
+== Canvas and Workspace Tabs
+
+You can open saved views and project files in tabs beside the canvas, to look at several at once without changing the graph you are working on.
+
+// TODO(docs): screenshot needed -- the tab strip with the pinned Canvas tab, a view tab, and a file tab
+
+The tabs appear along the top of the canvas once you open the first one:
+
+* The *_Canvas_* tab is the main project canvas. It is pinned and can't be closed. When a saved view is loaded, the tab also shows the view name.
+* A view tab shows a saved view on its own canvas. You can move around the graph, drag nodes, and click a node to see its properties. Zoom in to see node captions.
+* A file tab shows a project file, with the same preview and editor as the *_Files_* panel.
+
+*To open a tab:*
+
+* For a saved view, open the *_Project > Views_* panel and click the *_Open in new tab_* icon on the view, or select *_Open in new tab_* from its *_View actions_* menu.
+* For a file, open the *_Files_* panel and select *_Open in new tab_* from the file's menu.
+* For an empty canvas, click *+* (*_New canvas tab_*) at the end of the tabs.
+
+*To close tabs:*
+
+* Click the *x* on a tab, or right-click it and select *_Close_*, *_Close others_*, or *_Close all_*. If a file has unsaved changes, you are asked to confirm.
+
+NOTE: Changes you make in a view tab are not saved to the view. To edit a view, click its card to load it to the *_Canvas_* tab.
+
+Open tabs are still there when you reload the project. The *_Canvas_* tab comes to the front whenever you load a view, run a query, or import data.
+
 == Export Menu
 
 Use the *_Export_* menu to the right of the workspaces isons to download:

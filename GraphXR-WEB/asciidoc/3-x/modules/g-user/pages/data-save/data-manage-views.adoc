@@ -7,6 +7,7 @@ image::/v3/02_10_01_ProjectViewPanelIntro.png[,720,240,role=text-left]
 Once a view is saved you can: 
 
 * xref:data-import/load-a-saved-view.adoc[*_Load a saved view_*] to the canvas by clicking on its card or list item. 
+* xref:graphxr-start/project-ui.adoc#_canvas_and_workspace_tabs[*_Open a view in a new tab_*] beside the canvas, without changing the graph on the canvas.
 * xref:./data-save.adoc[*_Save_*] any further changes to the view currently on the canvas, or save it as a new view. 
 
 * Find and review saved views
