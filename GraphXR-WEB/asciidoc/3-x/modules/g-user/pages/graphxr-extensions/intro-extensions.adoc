@@ -8,6 +8,11 @@ Kineviz includes the following extensions by default:
 * xref:./file-manager.adoc[*_Files_*] for visibility into *Agent* system prompt and skills files, *Grove* notebooks, and internal KoreDB database files.
 * xref:./text-editor.adoc[*_Text Editor_*] to edit markdown and other files managed within a *Kineviz* project. For convenience, the *_Text Editor_* can be opened directly within the *_Files_* manager panel.  
 
+An administrator can also install the *_kineviz.gl Examples_* extension, a gallery of interactive graph, map, and globe examples. Search or filter the gallery, then click *_Add to project_* to open an example in its own tab and keep it in the project. Click *_Remove_* to take it out again. The gallery needs internet access.
+
+// TODO(docs): confirm -- how will administrators get the kineviz.gl Examples zip? It is not included with Kineviz.
+// TODO(docs): screenshot needed -- the kineviz.gl Examples gallery with one example open in a tab
+
 For Enterprise subscriptions, additional extensions are available, including:
 
 * *SeekerXR*, a one-stop platform for rapid, cost-effective crime and risk investigation. It is designed by investigators and for investigators, in partnership with Harod Associates. 

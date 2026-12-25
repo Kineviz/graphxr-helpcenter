@@ -45,6 +45,10 @@ The new file opens in a floating *_Text Editor_* panel.
 image::/v3/21_01_03_NewTextFile.png[420,380,role=text-left]
 
  
+== Open a file in a tab
+
+To view or edit a file beside the canvas, open the file's menu in the *_Files_* panel and select *_Open in new tab_*. See xref:graphxr-start/project-ui.adoc#_canvas_and_workspace_tabs[Canvas and Workspace Tabs].
+
 == Edit text files 
 
 You can edit a text file present in the file manager at any time, including those you import or create.
