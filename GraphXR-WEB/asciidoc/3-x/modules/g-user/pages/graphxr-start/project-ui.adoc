@@ -40,6 +40,9 @@ NOTE: Additional panel menu icons are displayed when extensions such as the *_Ki
 
 * Kineviz *_Tips_* panel (lightbulb icon) at the bottom of the left panel menu for a set of short hands-on demos to jump-start work in a Kineviz project.
 
+* *_Tips_* (lightbulb icon) at the bottom of the left panel menu, just above *_Help_*, to open short demos of *Kineviz* features. A project owner can hide it in xref:graphxr-start/project-ui-config.adoc[UI Config].
+// TODO(docs): confirm — panel menu screenshots taken before 3.39 show Tips among the top panel icons
+
 * Kineviz *_Help_* menu (question icon) at the bottom of the left panel menu, to display information about the current *Kineviz* version. 
 
 * *User account* menu at the bottom left, to show *Kineviz* information, switch to another project, edit the project theme and language, open the administrator portal, or log out.  
