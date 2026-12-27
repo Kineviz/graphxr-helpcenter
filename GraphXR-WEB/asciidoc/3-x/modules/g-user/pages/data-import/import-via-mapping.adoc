@@ -275,6 +275,30 @@ In the *_Mapping Editor_* window, the auto mapping replaces any existing mapping
 * Click the *X* at the top right to close the *_Mapping Editor_* without saving or applying the auto mapping.  
 
 
+== Connect a category to itself
+
+Some relationships connect nodes of the same category, such as an account that transfers money to another account, or a person who manages another person. You map these as a relationship that starts and ends on one category.
+
+*To map a relationship from a category to itself:*
+
+. In the *_Mapping Editor_*, click *_Add Edge_*.
+. Click the category icon, then click the same icon again. A looped line appears, representing the relationship.
++
+NOTE: To cancel after the first click, click *_Add Edge_* again.
++
+
+. Click the looped line to select the relationship, and edit its *_Relationship Name_* (e.g. _TRANSFER_).
+. Under *_Join Columns_*, choose the columns that identify the node at each end:
+
++
+* If the category and the relationship come from the same table, set *_To_* to the column that names the other node. For example, in a table of people with the key _id_, set *_To_* to _managerId_. You can leave *_From_* empty.
+* If a separate table lists the pairs, select that table as the relationship's source table, then set both ends. For example, in a table of transfers, set *_From_* to _from_account_ and *_To_* to _to_account_.
++
+
+// TODO(docs): screenshot needed - a category with a looped relationship selected, and its From and To join columns set
+
+NOTE: If the category and relationship share a table and no join columns are set, the *_Mapping Editor_* reports a problem, because the mapping would not create any edges.
+
 == Apply a saved mapping
 
 You can apply a saved mapping to any CSV or SQL table that has the column headings and properties set in the mapping.
