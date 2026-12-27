@@ -46,6 +46,27 @@ The changed configuration is applied immediately.
 
 NOTE: Set *_Tips_* to *_Off_* to remove the *_Tips_* panel (lightbulb icon) from the project. It no longer appears in the panel menu or in a panel's *_Open in Split_* list.
 
+== Notifications
+
+Messages such as _Workspace saved_ or a query's progress appear as notifications at the top center of the window, just under the header. They are separate from the *_Tips_* panel.
+
+By default, notifications form one stack: the newest is in front, and older ones peek out behind it, smaller and fainter. Up to four notifications show at a time.
+
+* Roll over the stack (or move keyboard focus into it) to fan it out and read each notification in full. While the stack is fanned out, notifications do not close on their own.
+* Move the pointer away to collapse the stack again.
+
+// TODO(docs): screenshot needed — three notifications stacked under the header, and the same stack fanned out on rollover
+
+*To show notifications as a list instead of a stack:*
+
+. Go to the *_Project > Settings_* panel.
+. Click the *_Appearance_* section.
+. Clear *_Stack Notifications_*.
+
++
+The setting applies to the project, including notifications already on screen. Changing it does not mark the current view as unsaved.
++
+
 == User-defined Workspaces 
 
 Different workflows or use cases may require heavy use of a limited set of Kineviz panels and tools. For example, when importing and remodeling data, switching between Query, Transform, Table, and DataStore panels can become tedious and confusing. 
@@ -53,6 +74,8 @@ Different workflows or use cases may require heavy use of a limited set of Kinev
 To solve this, you can configure workspaces in which multiple panels are open at once, and the toolset limited to those you actually need. Within a project's overall UI configuration, you can rearrange items on the panel menu, set the position of split, floating, and docked panels and tools, limit UI tools further, and save the layout as a named project workspace. 
 
 The *_Saved Workspaces_* menu lets you switch between workspaces, rename or delete a workspace, set the default workspace that appears when the project opens, and re-arrange any open workspace on the fly. Since workspace panels can overlay much of the browser window, a set of one-click *peek* controls is provided to dismiss panels temporarily, showing just the canvas and its visual graph. 
+
+NOTE: A project can also carry ready-made workspaces as layout files in its project files. They appear in the same menu when the project's mods are on. See xref:g-user:graphxr-start/project-mods.adoc[*Project Mods, Layouts & Themes*].
 
 === Configure a Workspace
 

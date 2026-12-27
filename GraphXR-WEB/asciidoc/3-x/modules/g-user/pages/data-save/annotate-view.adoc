@@ -23,7 +23,7 @@ Optionally, you can save your preferred docked position in a named workspace tha
 
 *To position _Annotate_ in a workspace:*
 
-. In the *_Display_* toolbar section, click *_Annotate_*.
+. In the *_Edit_* toolbar group, click *_Annotate_*.
 . In the *_Annotate_* pane, click the dock icon at the top right, and choose a *_Dock To_* position (e.g *_Right Panel_*)
 
 +
@@ -85,7 +85,7 @@ Styling options include:
 
 *To add an annotation:*  
 
-. In the *_Display_* toolbar section, click the *_Annotate_* tool.
+. In the *_Edit_* toolbar group, click the *_Annotate_* tool.
 
 +
 The *_Annotate_* pane opens in *editing* mode.

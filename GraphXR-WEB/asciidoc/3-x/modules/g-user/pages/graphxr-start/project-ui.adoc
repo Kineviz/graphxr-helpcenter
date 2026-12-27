@@ -32,7 +32,7 @@ NOTE: Additional panel menu icons are displayed when extensions such as the *_Ki
 
 * Horizontal *Navigation* icons along the bottom right vertical edge, including *_Reset_*, *_Rotate Right_* and *_Rotate Left_* (by 90 degrees), *_Zoom _* controls, *_Center To_*, *_Fly Out_*, and a live *_Minimap_* thumbnail view of the canvas that can be shown or dismissed. 
  
-* Configurable default *_Toolbar_* near the bottom of the window, for available tools to  *_Select_*, *_Edit_*, *_Arrange_*, and *_Display_* the graph, display *_Media_*, undo or redo *_History_* actions, or *_Remove_* data.
+* Configurable default *_Toolbar_* near the bottom of the window, for available tools to *_Select_*, *_Edit_*, *_Layout_*, and *_View_* the graph, display *_Media_*, and undo or redo *_History_* actions. You can show its tool groups as icons or as labelled menus.
 
 * Configurable *_Right-click menu_* of tools and operations usable on your current data selection. Right-click anywhere on the canvas to perform many graph operations without going to the toolbar or opening a panel.
  
@@ -278,69 +278,89 @@ image::/v3/01_04_23_40_MapPanel.png[,520,450,role=text-left]
 
 == Toolbar
 
-The *_Toolbar_* near the bottom of the window displays available one-click tools to *_Select_*, *_Edit_*, *_Arrange_*, and *_Display_* graph nodes and edges, undo or redo *_History_* actions, display *_Media_*, or *_Remove_* data. In addition, a *_High Contrast Cursor_* is available for use in presentations. 
+The *_Toolbar_* near the bottom of the window groups its one-click tools under *_Select_*, *_Media_*, *_Edit_*, *_Layout_*, and *_View_*. *_Undo_*, *_Redo_*, and *_History_* sit at the end of the toolbar, without a group label. A *_Presentation cursor_* for use in presentations closes the *_View_* group.
 
-As you narrow the browser window, toolbar sections are responsively arranged in two (or more) rows.
+As you narrow the browser window, toolbar groups are responsively arranged in two (or more) rows.
 
 image::/v3/01_04_24_40_ToolbarLabeled.png[,720,160,role=text-left]
+// TODO(docs): screenshot stale — toolbar groups are now Select, Media, Edit, Layout, View, then Undo, Redo, History and the Show as menus button; Arrange, Display and Remove are gone
 
-NOTE: A *_Media_* section appears in the toolbar only when a selected node includes an image web link.
+NOTE: A *_Media_* group appears in the toolbar only when a selected node includes an image web link.
 
-=== Remove
+=== Show the Toolbar as Menus
 
-In the *_Remove_* toolbar section:
+You can show each toolbar group as a labelled menu instead of a row of icons, so every tool is listed by name.
 
-image::/v3/01_04_25_40_ToolbarRemove.png[,720,120,role=text-left]
+*To switch between icons and menus:*
 
-* *_Clear_*. Removes all data from the canvas.
-* *_Delete_*. Deletes selected nodes and edges.
+* Click *_Show as menus_*, the last button on the toolbar. Each group becomes a button with its name (*_Select_*, *_Media_*, *_Edit_*, *_Layout_*, *_View_*). Click a group to open its menu, then click a tool.
+* Click *_Show toolbar icons_*, the last button in menu mode, to return to the icon rows.
 
-=== History
+// TODO(docs): screenshot needed — toolbar in menu mode with the Edit menu open, showing Undo, Redo, History and Show toolbar icons beside the group buttons
 
-In the *_History_* toolbar section:
+*_Undo_*, *_Redo_*, and *_History_* stay as icons beside the menus. A menu with no tool that applies to the current selection is dimmed, but still opens. Your choice is kept in this browser and applies to every project you open in it.
 
-image::/v3/01_04_26_40_ToolbarHistory.png[,720,120,role=text-left]
+In an open menu, use the *Up* and *Down* arrow keys to move between tools, and *Home* or *End* to jump to the first or last tool.
 
-* *_Undo_* and *_Redo_*. Reverts or restores recent actions.
+=== Select
 
-NOTE: For a list of actions that can be undone, enter *_Ctrl+Shift+H_* to open the  *_History_* window.  
+In the *_Select_* toolbar group:
 
-=== Display
+image::/v3/01_04_35_40_ToolbarSelect.png[,720,160,role=text-left]
+// TODO(docs): screenshot stale — Select now holds only Query Selection, Inverse and Select Visible Nodes; Information and Trace Neighbor moved to View
 
-In the *_Display_* toolbar section:
+* *_Query Selection_*. Opens the *_Query_* bar to build a no-code query based on selected nodes. 
 
-image::/v3/01_04_27_40_ToolbarDisplay.png[,720,120,role=text-left]
++
+image::/v3/01_04_38_40_ToolbarQuerySelection.png[,480,160,role=text-left]
++ 
 
-* *_3D/2D_*. Toggles between a 2- and 3- dimensional rendering of data on the canvas.
-* *_Quick Info_*. Toggles between turning on and off *_Quick Info_* rollovers for nodes and edges.
-* *_Enlarge Avatar_*. Enlarges the avatar image (if any) displayed on nodes. 
+* *_Inverse_*. Selects all nodes not currently selected. The badge at the upper right of the icon shows the number of currently selected nodes.
+
+* *_Select Visible Nodes_*. Selects all nodes currently visible in the canvas (those not hidden using *_Hide Selection_* or by de-selecting the *_Visible_* checkbox for a category or relationship in the *Project* panel or the *_Hide_* icon in the legend).
+
+=== Media
+
+The *_Media_* toolbar group includes one tool: 
+
+image::/v3/01_04_34_40_ToolbarMedia.png[,720,120,role=text-left]
+
+* *_Link_*. If a url is attached to a node, click to open an in-app *_Browser_* window displaying the source image and its url. You can edit and update the url, and open the window in a new browser tab.
+
++
+NOTE: The *_Media_* group appears only when a single node with an attached url is selected. 
+
+ 
+=== Edit
+
+In the *_Edit_* toolbar group:
+
+image::/v3/01_04_33_40_ToolbarEdit.png[,720,160,role=text-left]
+// TODO(docs): screenshot stale — Edit now also holds Annotate, Collect Nodes, Explode Collections, Delete and Clear
+
+* *_Tag_*. Opens the *_Create Tag_* dialog to add a user-defined to tag any set of selected nodes.
+* *_Expand_*. Opens the *_Advanced Expansion_* dialog to query the connected database for  additional nodes connected to the selected nodes through specified relationships.
+* *_Add Node_*. Displays a dialog to define and add a single node.
+* *_Add Edge_*. Displays a dialog to add edges between selected nodes, either with an existing relationship or by creating a new one.
 * *_Annotate_*. Opens the dockable *_Annotate_* pane, and toggles it between *_Editing_* and *_Navigating_* states.
 
 +
 image::/v3/01_04_28_40_ToolbarAnnotate.png[,520,240,role=text-left]
 +
 
-* *_Hide Selection_*. Hides selected nodes and edges temporarily. 
-* *_Un-Hide Selection_*. Restores all hidden nodes and edges to the canvas and de-selects them.
+* *_Collect Nodes._* Collects nodes connected to selected nodes by only one edge, and places them in special _collection nodes_. The information panel for a collection lists the included nodes, and enables you to remove or add back nodes.
+* *_Explode Collections._* Deletes selected collection nodes and restores the collected nodes to the canvas.
+* *_Delete_*. Deletes selected nodes and edges.
+* *_Clear_*. Removes all data from the canvas.
 
-+
-NOTE: When all nodes or edges of a category or relationship are hidden, the information bubble in the legend is faded out and a line drawn through the label.
-+ 
+=== Layout
 
-* *_Take Screenshot_*. Downloads a .png screenshot of the canvas, without panels or the toolbar.
-* *_Explain my canvas_*. Summarizes the current view using the Kineviz *Agent*: the node  labels, number of nodes and edges, and a *_Takeaway_* summary. You can *_Copy_* the text, take a *_Screenshot with explanation_*, and/or click *_Continue in Agent_* to open the thread in the *_Agent_* panel. 
-
-+
-image::/v3/01_04_29_40_ToolbarExplain.png[,420,280,role=text-left]
-
-
-=== Arrange
-
-In the *_Arrange_* toolbar section:
+In the *_Layout_* toolbar group (formerly *_Arrange_*):
 
 image::/v3/01_04_30_40_ToolbarArrange.png[,720,160,role=text-left]
+// TODO(docs): screenshot stale — the group is now labelled Layout, starts with 3D/2D, and no longer holds Collect Nodes or Explode Collections
 
-
+* *_3D/2D_*. Toggles between a 2- and 3- dimensional rendering of data on the canvas.
 * *_Quick Layout_*. Displays a menu to lay out selected data in  *_Line_*, *_Grid_*, *_Cube_*, *_Circle_*, *_Sphere_*, *_Spiral_*, or *_Spring_* layouts, or to create a hierarchical *_Tree_* or *_Ring_* layout around selected nodes. Additional layout options include:
 ** *_Scale_*, for a slider control to expand or contract the layout
 ** *_Untangle_*, to apply curved edges and reduce crossed edges in the layout.
@@ -358,38 +378,14 @@ image::/v3/01_04_31_40_ToolbarQuickLayout.png[,320,420,role=text-left]
 image::/v3/01_04_32_40_ToolbarGizmo.png[,280,280,role=text-left]
 +
 
-* *_Gizmo settings_*. Opens the *_Layout > Gizmo_* tab to enter settings and numerical values for rotation and scaling.   
-* *_Collect Nodes._* Collects nodes connected to selected nodes by only one edge, and places them in special _collection nodes_. The information panel for a collection lists the included nodes, and enables you to remove or add back nodes.
-* *_Explode Collections._* Deletes selected collection nodes and restores the collected nodes to the canvas.
+* *_Gizmo settings_*. Opens the *_Layout > Gizmo_* tab to enter settings and numerical values for rotation and scaling.
 
-=== Edit
+=== View
 
-In the *_Edit_* toolbar section:
+In the *_View_* toolbar group (formerly *_Display_*):
 
-image::/v3/01_04_33_40_ToolbarEdit.png[,720,160,role=text-left]
-
-* *_Tag_*. Opens the *_Create Tag_* dialog to add a user-defined to tag any set of selected nodes.
-* *_Expand_*. Opens the *_Advanced Expansion_* dialog to query the connected database for  additional nodes connected to the selected nodes through specified relationships.
-* *_Add Node_*. Displays a dialog to define and add a single node.
-* *_Add Edge_*. Displays a dialog to add edges between selected nodes, either with an existing relationship or by creating a new one.
-
-=== Media
-
-The *_Media_* toolbar section includes one tool: 
-
-image::/v3/01_04_34_40_ToolbarMedia.png[,720,120,role=text-left]
-
-* *_Link_*. If a url is attached to a node, click to open an in-app *_Browser_* window displaying the source image and its url. You can edit and update the url, and open the window in a new browser tab.
-
-+
-NOTE: The *_Media_* section appears only when a single node with an attached url is selected. 
-
- 
-=== Select
-
-In the *_Select_* toolbar section:
-
-image::/v3/01_04_35_40_ToolbarSelect.png[,720,160,role=text-left]
+image::/v3/01_04_27_40_ToolbarDisplay.png[,720,120,role=text-left]
+// TODO(docs): screenshot stale — the group is now labelled View; it gained Information and Trace Neighbor, lost 3D/2D and Annotate, and ends with the Presentation cursor
 
 * *_Information_*. Opens a floating information pane for any selection of nodes and edges.
 
@@ -414,16 +410,32 @@ image::/v3/01_04_37_40_ToolbarTraceNeighbor.png[,320,160,role=text-left]
 +
 
 
-* *_Query Selection_*. Opens the *_Query_* bar to build a no-code query based on selected nodes. 
+* *_Quick Info_*. Toggles between turning on and off *_Quick Info_* rollovers for nodes and edges.
+* *_Enlarge Avatar_*. Enlarges the avatar image (if any) displayed on nodes. 
+* *_Hide Selection_*. Hides selected nodes and edges temporarily. 
+* *_Show Hidden Nodes_*. Restores all hidden nodes and edges to the canvas and de-selects them.
 
 +
-image::/v3/01_04_38_40_ToolbarQuerySelection.png[,480,160,role=text-left]
+NOTE: When all nodes or edges of a category or relationship are hidden, the information bubble in the legend is faded out and a line drawn through the label.
 + 
 
-* *_Inverse_*. Selects all nodes not currently selected. The badge at the upper right of the icon shows the number of currently selected nodes.
+* *_Take Screenshot_*. Downloads a .png screenshot of the canvas, without panels or the toolbar.
+* *_Explain my canvas_*. Summarizes the current view using the Kineviz *Agent*: the node  labels, number of nodes and edges, and a *_Takeaway_* summary. You can *_Copy_* the text, take a *_Screenshot with explanation_*, and/or click *_Continue in Agent_* to open the thread in the *_Agent_* panel. 
 
- * *_Select Visible Nodes_*. Selects all nodes currently visible in the canvas (those not hidden using *_Hide Selection_* or by de-selecting the *_Visible_* checkbox for a category or relationship in the *Project* panel or the *_Hide_* icon in the legend).
- 
++
+image::/v3/01_04_29_40_ToolbarExplain.png[,420,280,role=text-left]
+
+* *_Presentation cursor_*. Shows a high-contrast cursor and highlights clicks and drags, for presenting. Press *Escape* to turn it off.
+
+=== History
+
+At the end of the toolbar, before *_Show as menus_*:
+
+image::/v3/01_04_26_40_ToolbarHistory.png[,720,120,role=text-left]
+
+* *_Undo_* and *_Redo_*. Reverts or restores recent actions.
+
+NOTE: For a list of actions that can be undone, enter *_Ctrl+Shift+H_* to open the  *_History_* window.
 
 == Right-click Context Menu
 

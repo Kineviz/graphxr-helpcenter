@@ -1,0 +1,65 @@
+= Procurement and Financial Kits
+
+A *kit* is a project set up for one kind of data. You drop in a file, check with an assistant what each column means, and load it as a checked graph. The kit then opens an *_Analyze_* workspace with a dashboard built for that data.
+
+Two kits are available:
+
+* *Procurement Kit*, for auditors who check city contracts. Load a contract-awards file, check it, and review vendors, departments, and approvers for risky awards.
+* *Financial Kit*, for analysts who get a bank, wallet, or money-transfer statement. Load the statement, check it, and trace who paid whom on a graph with a transactions dashboard.
+
+Each kit is a set of xref:g-user:graphxr-start/project-mods.adoc[project mods, layouts, and a theme] stored in the project's own files. Nothing needs to be installed.
+
+== Start a Project from a Kit
+
+Each kit is offered as a sandbox. The *Procurement Kit* comes in three more looks besides its default one, each its own sandbox:
+
+* *_Procurement Kit · Showcase_*, a marketing-demo look.
+* *_Procurement Kit · Signal Room_*, a command-centre look.
+* *_Procurement Kit · Signal Room Nodes_*, the Signal Room look, plus a mod that draws vendors, departments, and approvers as console badges instead of spheres.
+
+// TODO(docs): confirm — how the kit sandboxes reach a server (an administrator imports the .gxrproject files from the GraphXR repository?), and whether they are offered on Kineviz Cloud
+
+*To start a project from a kit:*
+
+. On the projects home page, click *_From a sandbox_*.
+. Click the card for the kit. Each card shows a cover image, a description, and tags (for example *_Procurement_* and *_Signal Room look_*) to tell the kits apart.
+
++
+The new project opens in the kit's *_Import_* workspace.
++
+// TODO(docs): screenshot needed — the sandbox picker with the Financial Kit and the four Procurement Kit cards, showing covers, descriptions and tags
+
+NOTE: The kit runs only while the project's mods are on. If the project opens without the kit's page, a project editor must turn them on in *_Project > Settings > Mods_*. A kit project imported from a _.gxrproject_ file always arrives with its mods off. See xref:g-user:graphxr-start/project-mods.adoc[*Project Mods, Layouts & Themes*].
+
+== Import Your Data
+
+The *_Import_* workspace is one page of numbered steps, with an assistant that reviews your data and suggests fixes. Use the *_Import_* / *_Analyze_* switcher in the header to move between the two workspaces.
+
+// TODO(docs): screenshot needed — the Procurement Kit Import workspace on the Understand step, with the header Import / Analyze switcher
+
+The *Procurement Kit* has three steps:
+
+. *_File_*. Choose or drop a CSV file of contract awards.
+. *_Understand_*. Review *_What each column is_*, say whether the day or the month comes first in the dates, and answer the assistant's questions, such as whether two vendor names are the same company. You can *_Ask about this file_*, and tell the assistant what you are looking for and where the data comes from.
+. *_Model and load_*. Review *_Checks on your data_* and *_What will be created_*, then click *_Load into the project_*. When the load is done and matches the file, the step says _Loaded, and it matches the file._
+
+The *Financial Kit* has three steps:
+
+. *_Load_*. Choose or drop a transactions CSV file.
+. *_Prep_*. Confirm each column's role and apply the suggested fixes, such as converting dates, merging spellings that differ only by case or spacing, and removing duplicate rows. The assistant suggests fixes; nothing changes until you click one.
+. *_Model and load_*. Choose how transactions, parties, and countries become nodes and edges, review the checks, and load. The kit compares the money in and out of the loaded graph with the file's totals.
+
+NOTE: If the project's database already holds data from an earlier load, the kit offers *_Replace and load_*, which replaces the earlier tables. The files of earlier runs stay in the project.
+
+// TODO(docs): confirm — the Financial Kit's own button labels in Prep and Model and load, and what it shows when the totals check passes
+
+== Analyze
+
+When the data is loaded, the canvas shows an overview of the loaded graph. Switch to *_Analyze_* to see it with the kit's dashboard in the left dock.
+
+* In the *Procurement Kit*, the dashboard shows the kit's findings: vendors that win most of their work from one department, approvers who keep signing for the same vendor, and contracts just under the $50,000 limit. The left dock also lists *_Vendors_*, *_Departments_*, *_Approvers_*, and *_Contracts_* to search, filter, and sort, and the project's findings. This workspace hides most other *Kineviz* panels and the toolbar. Click a node or a list row to open its record in the right dock, with its numbers, flags, and findings. Click *_Show on graph_* to draw a list or a contract on the canvas.
+* In the *Financial Kit*, the rest of *Kineviz* stays available. The *_Tx Dashboard_* shows money in and out, counterparties, money by month, top payees, money out by country, and the largest payments. The sandbox also includes a report notebook and a *_Queries_* notebook of ready-made queries.
+
+// TODO(docs): screenshot needed — the Procurement Kit Analyze workspace with the dashboard in the left dock and a Vendor record in the right dock
+
+NOTE: In the *Procurement Kit*, a finding is what a person concluded; a flag is only what the kit computed. Findings are saved as project files, so *_Replace and load_* does not remove them, and a copy of the project keeps them.

@@ -19,4 +19,6 @@ The project is imported with  _(imported)_ appended to its original name, and is
 . Optionally, edit the project name as follows: 
 .. Go to the *_Projects_* home page.
 .. Click the project's settings menu, and select *_Edit_*.
-.. In the *_Edit Project_* dialog, enter a new name, and click *_Confirm_*. 
+.. In the *_Edit Project_* dialog, enter a new name, and click *_Confirm_*.
+
+NOTE: If the project carries xref:g-user:graphxr-start/project-mods.adoc[project mods, layouts, or themes], they are imported with its files but stay off, because a mod runs code for everyone who opens the project. A project editor can turn them on in *_Project > Settings > Mods_*. 

@@ -165,7 +165,7 @@ image::/v3/01_03_12_40_ProjectsStartSandbox.png[,720,280,role=text-left]
 image::/v3/01_03_13_40_ProjectsSandboxChoose.png[,420,280,role=text-left]
 +
  
-. Click the card for the sandbox you want to copy (or click the Kineviz logo at the top to return to the *_Projects_* page without creating a new project.)
+. Click the card for the sandbox you want to copy (or click the Kineviz logo at the top to return to the *_Projects_* page without creating a new project.) Each card can show a cover image, the sandbox's name (wrapped to two lines when it is long; roll over it to read all of it), a description, and tags.
 
 +
 The new project is created and opened, named  _Sandbox Name (n)_ (for example _Books Sandbox (1)_.
@@ -181,6 +181,10 @@ NOTE: To re-name the project, choose *_Edit_* in the project split view menu at 
 
 +
 A project created from a sandbox  includes the database connection (if any), saved data views, UI configuration, and workspace configuration, *Kineviz Notebooks*, and *Agent* setup present in the sandbox. It is not itself a sandbox, so its project card or list does not display the blue flask icon. 
++
+
++
+NOTE: A sandbox can carry its own panels, workspaces, and colors as xref:g-user:graphxr-start/project-mods.adoc[project mods]. A project created from it keeps the sandbox's mods setting. For the *Procurement Kit* and *Financial Kit* sandboxes, see xref:g-user:graphxr-extensions/kits.adoc[*Procurement and Financial Kits*].
 
  
 == Work with Existing Projects  
@@ -418,6 +422,8 @@ image::/v3/01_03_26_40_ImportProjectDone.png[,320,180,role=text-left]
 
 +
 The imported project is named as _Project name (imported)_. To re-name the project, choose *_Edit_* either on the project card or list or in the project split view menu. In the *_Edit Project_* dialog, enter the new name and click *_Confirm_* 
+
+NOTE: If the project carries xref:g-user:graphxr-start/project-mods.adoc[project mods, layouts, or themes], they are imported with its files but stay off, because a mod runs code for everyone who opens the project. A project editor can turn them on in *_Project > Settings > Mods_*.
 
 
 === Share a Project
