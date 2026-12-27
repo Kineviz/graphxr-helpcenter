@@ -15,7 +15,7 @@ WARNING: Before you load a saved view be sure to save your current view. You can
 +
  
 +
-image::/v3/02_11_01_LoadViewMenu.png[,540,520,role=text-left]
+image::/v3/02_04_01_40_LoadViewMenu.png[,540,520,role=text-left]
 + 
 
 +
@@ -23,7 +23,7 @@ image::/v3/02_11_01_LoadViewMenu.png[,540,520,role=text-left]
 +
 
 +
-image::/v3/02_11_02_LoadViewPanel.png[,720,520,role=text-left]
+image::/v3/02_04_02_40_LoadViewPanel.png[,720,520,role=text-left]
 + 
 
 +
@@ -33,4 +33,4 @@ TIP: To locate a view quickly, you can search for it by *_Name_* using the view 
 . Click the card or list item to load the view to the project canvas. 
 
 +
-image::/v3/02_11_03_LoadViewDone.png[,720,420,role=text-left] 
+image::/v3/02_04_03_40_LoadViewDone.png[,720,420,role=text-left] 

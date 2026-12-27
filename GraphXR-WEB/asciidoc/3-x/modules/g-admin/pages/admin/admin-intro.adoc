@@ -7,6 +7,7 @@ An *_Admin_* item on the user account menu within a project and on the Projects 
 image::/v3/30_01_01_39_AdminOpen.png[,720,780,role=text-left] 
 
 You can:
+
 * Manage *_Users_*, including roles and security.
 * Review Kineviz *_Application_* and *_Project_* analytics.
 * Manage *_Demo databases_*.

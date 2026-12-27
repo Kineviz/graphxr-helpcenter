@@ -3,90 +3,94 @@
 When you first open a *Kineviz* project, the canvas is empty. If the project is connected to a graph database (an external one, or the internal data store), you must query to import its data to the project canvas.
 
 * No-code queries are available using the project *_Query / Search_* bar, the *_Expand with Relationships_* tool, and the *_Pull_* button for samples of data by Category or Relationship.
-* Those comfortable with a graph query language can open the *_Query_* panel to enter, run, and save Cypher or GQL queries. 
+* Those comfortable with a graph query language can open the *_Query_* panel to enter, run, and save Cypher or GQL queries, or load a JSON graph file. 
 
 NOTE: If views have been saved in the project, you can load one of them, then query the database to add data to the view, if desired.  
  
 == No-code Query in the Query bar
 
-For a project connected to a graph database, you can use the project *_Query /Search_* bar to build and run a no-code visual query for the data matching a specific graph pattern.
+For a project connected to a graph database, use the project *_Query /Search_* bar to build and run a no-code visual query for the data matching a specific graph pattern.
 
 You can 
 * Query for a category of nodes.  
-* Query for any pattern based on the categories and their relationships defined in the database
-* Optionally, add a property filter to category or relationship elements to further limit the returned pattern.   
+* Query for any pattern based on the categories and relationships defined in the database.
+* Optionally, add a property filter to category or relationship elements to further specify the data to be returned.   
 
 *To build a no-code visual query:*
 
 . In the project *_Query / Search_* bar, click to show the query dropdown menu.
 . Select categories and relationships (and optionally specify property values) to build the query pattern. 
 +
-At each step the available relationships or categories appear in the dropdown menu. The example query below returns patterns where *_VMInstance_* nodes are connected  through *_ASSIGNED_ROLE_* edges to *_Role_* nodes connected through *_ALLOWS _ACCESS_TO_*  edges to *_Resource_* nodes.   
+At each step the available relationships or categories appear in the dropdown menu. The example query below returns patterns where *_Company_* nodes are connected through *_COMPETES_WITH_* edges to *_Competitor_* nodes connected through *_IN_REGION_* edges to  any other nodes.   
 + 
 
 +
-image::/v3/02_03_01_QueryBarPuppyGraph.png[,420,180,role=text-left]
+image::/v3/02_03_01_40_QueryBar.png[,420,180,role=text-left]
 +
 
-. Click the run arrow on the far right end of the Query bar. 
+. Click the run arrow on the far right end of the query bar to return the specified graph patterns to the canvas. 
 
 +
-image::/v3/02_03_02_QueryRun.png[,520,280,role=text-left]
+image::/v3/02_03_02_40_QueryRun.png[,720,380,role=text-left]
 
  
 == No-code query with *_Expand_*
 
-Once data have been returned to the canvas you can select nodes, and use no-code *_Expand_* to query for additional nodes in the database which are connected to the selected nodes through any of the database's defined relationships. 
+With data on the canvas, you can select nodes and use no-code *_Expand_* to query for additional nodes in the database which are connected to the selected nodes through any of the database's defined relationships. 
 
-=== Basic *_Expand_* 
+=== Expand through one relationship 
 
-*To query using right-click *_Expand_* *:
+*To _Expand_:*
 
 . Select one or more nodes on the canvas using any method.
 . Right-click and choose *_Expand_* to see the list of relationships (and their directions) connected to the selected nodes. 
 +
-image::/v3/02_03_03_ExpandBooks.png[,340,400,role=text-left]
+image::/v3/02_03_03_40_ExpandMarkets.png[,720,340,role=text-left]
 +
 
-. Select a relationship, or select *_All_*, to expand on all the possible relationships and return up to 1000 nodes and their connecting edges.
+. Select a relationship.
 
 +
-If more than 1000 items match the query, an *_Expand Next Page_* dialog indicates the number of items that have been returned so far.
-+
-
-. Click *_Expand More_* to return the next 1000 connected nodes, or *_Cancel_* (or the *X* at the upper right) to close the dialog without returning all the results. 
-
-+
-image::/v3/02_03_04_ExpandMore.png[,360,220,role=text-left]
+The first 1000 nodes attached through the selected relationship are added to the graph.      
 +
 
 +
-When there are no more nodes to return, a message indicates that all relationships have been expanded. 
-
-=== Advanced no-code *_Expand_*
-
-More specific expansion options are available either through the right-click *_Advanced Expansion_* dialog or through the *_Expand_* toolbar's  *_Expand with Relationships_* dialog.
-
-* Use either dialog to select more than one specific relationship to expand on, and to edit the limit of the number of edges expanded upon.
+image::/v3/02_03_04_40_ExpandDone.png[,720,340,role=text-left]
 +
-image::/v3/02_03_05_RCAdvancedExpand.png[,340,400,role=text-left]
+
 +
-* Use the *_Expand_* toolbar's *_Expand with Relationships_* dialog if you also want to specify the direction of the relationships or the number of repeated expand queries to perform. 
-+
-image::/v3/02_03_06_ExpandDialog.png[,340,400,role=text-left]
+NOTE: If more than 1000 nodes are involved, a dialog appears where you either continue to add nodes, or *_Cancel_* to close the dialog without returning all the results. When there are no more nodes to return, a message indicates that all relationships have been expanded. 
+
+=== Advanced Expansion
+
+With *_Advanced Expansion_*, available either from the right-click menu or toolbar *_Expand_*, you can:
+
+* Expand through more than one relationship at a time.
+* Specify the number of hops to expand on.
+* Increase or decrease the limit of the number of nodes to return.
+* Specify expansion only between selected nodes.
+
+*To use _Advanced Expansion_:*
  
- 
-*To run an advanced *_Expand_* query:*
- 
-. Click *_Expand_* in the toolbar to display the full *_Expand with relationships_* dialog.  
-. Click the checkbox next to a relationship name to expand on that relationship (or click *_All_* to expand on all available relationships).
-. Set additional options for the query:
+. Right-click and choose *_Advanced Expansion_*, or click the *_Expand_* tool in the toolbar.
 +
-* In the *_Limit_* textbox, edit the limit for the number of edges expanded upon in each query.
-* Click the *_Only among selected nodes_* checkbox to expand relationships only for the selected nodes.
-* Set *_Directional_* relationships using the dropdown menu. You can choose *_All_* directions, only nodes connected by relationships *_From_* the selected nodes or *_To_* the selected nodes.
-* Increase *_Repeat relationship times_*, which repeatedly expands on the specified edge *_Limit_*.
- 
+image::/v3/02_03_05_40_RCAdvancedExpand.png[,340,400,role=text-left]
++
+. Click the checkbox next to a relationship name to expand on that relationship (or click *_All_* to expand on all available relationships). If defined in the schema, icons allow you to choose a relationship direction.
+
++
+image::/v3/02_03_06_40_ExpandDialog.png[,340,400,role=text-left]
++
+
+. Optionally, set the following:
+
++
+* *_Limit_* of connected nodes returned at a time.
+* Number of *_Hops_* away to expand on.  
+* *_Only expand between selected nodes_* checkbox.
++
+
+. Click the *_Expand_*  button in the dialog to run the query. 
 
 == Pull data by Category or Relationship
 
@@ -94,44 +98,33 @@ You can pull a sample of 25 nodes, or edges with their attached nodes, from any 
 
 NOTE: While *_Pull_* is useful for initial exploration, a no-code query (or keyword search) combined with *_Expand with Relationships_* will usually yield more focused results.
 
-*To pull data by Category:*
+*To pull data by Category or Relationship:*
 
-. Open the *_Project > Category_* subpanel.
-. Click one of the *_Category_* items to select it.
+. In the legend, click the *_Database Schema_* toggle to show the *_Pull_* icons.
 +
-image::/v3/02_03_07_PullBank.png[,520,280,role=text-left]
+image::/v3/02_03_07_40_LegendDBSchema.png[,280,320,role=text-left]
 +
-. Click *_Pull_* to pull 25 nodes of that category.
+
+. Click a *_Pull_* icon to pull 25 nodes of a category, or 25 edges and their connected nodes of a relationship.
 +
-image::/v3/02_03_08_PullBankDone.png[,720,380,role=text-left]
+image::/v3/02_03_08_40_PullMarket.png[,280,320,role=text-left]
 +
+
 . For more samples, click again, as many times as you want.
-
-*To pull data by relationship:*
-
-. Open the *_Project > Relationship_* subpanel.
-. Click one of the *_Relationship_* items to select it.
-+
-image::/v3/02_03_09_PullTOBANK.png[,520,280,role=text-left]
-+
-. Click *_Pull_* to pull 25 edges associated with that relationship and the connected nodes.
-+
-image::/v3/02_03_08_PullEdgesDone.png[,520,280,role=text-left]
-+
-. For more samples, click again, as many times as you want.
+. Optionally, click the *_Database Schema_* toggle to hide the *_Pull_* icons. 
 
 
 == Query using Cypher or GQL
 
-Even though no-code visual query through the *_Query_* bar and *_Expand_* tool is fast and effective in many cases, you may want to specify more complex graph patterns that Cypher, and ISO-standard Graph Query Language (GQL) support. 
+Even though no-code visual query through the *_Query_* bar and *_Expand_* tool is fast and effective, you may want to specify more complex graph patterns supported in Cypher and ISO-standard Graph Query Language (GQL). 
 
 In the project's *_Query_* panel, you can:    
 
-* Enter a Cypher or GQL query and click its _Run_ icon to run it.
-* Save and name a query by clicking its *+* (plus) icon. The saved query appears on the dropdown *_Collection List_*.
-* Run a saved query by selecting it in the *_Collection List_* , which transfers it to the query window where you can _Run_ it.
-+
-image::/v3/02_03_10_CypherQuery.png[,320,180,role=text-left]
+* Enter a Cypher or GQL query and click *_Run_* to run it.
+* Save and name a query by clicking its *+* (plus) icon. The saved query appears on the dropdown *_Saved_* menu.
+* Run a query by selecting it in the *_Saved_* or *_History_* menus, transferring it to the query window.
+
+image::/v3/02_03_09_40_CypherQuery.png[,520,340,role=text-left]
 
 All *Kineviz* projects include a basic Cypher query that pulls 100 connected nodes from the database. This query will *MATCH* any pattern of nodes *n* and *m* connected by any relationship *r*, and *RETURN* the first *100* found. A *LIMIT* is set because this query will likely return a large amount of data.
 
@@ -151,13 +144,57 @@ NOTE: See https://neo4j.com/developer/cypher/[For Beginners - Cypher Query langu
 
 *To run and save a Cypher query:*
 
-. Open the *_Query_* panel and *_Cypher_* subpanel.
-. Enter a Cypher query in the query text box (or click the *_Collection List_* dropdown arrow to select a saved query).
+. Open the *_Query_* panel and *_Query_* subpanel.
+. Enter a Cypher query in the query text box (or click the *_Saved_* dropdown menu to select a saved query).
 . Click the *_Load Inner Relationship_* checkbox to include the relationships between the nodes pulled by a query.
-. Click the _Run Cypher_ icon to query the connected database.
+. Click *_Run_*  to query the connected database.
 +
 The nodes and connecting edges matching the query pattern are returned to the project canvas.
 +
-image::/v3/02_03_11_CypherQueryRun.png[,720,280,role=text-left]
+image::/v3/02_03_10_40_CypherQueryRun.png[,720,280,role=text-left]
++
 
-. Click the *+* (plus) icon to save the query. In the *_Alias Name_* dialog, enter a name for the query, and click *_Confirm_*.
++
+Queries you run are added to the *_History_* dropdown menu. Select a query to display it in the query window, optionally edit it, and run it. 
++
+
+. Optionally, click the *+* (plus) icon to save the query with a descriptive name.
+. In the *_Alias Name_* dialog, enter a name for the query, and click *_Confirm_*.
+
++
+The query is added to the *_Saved_* dropdown menu. 
+ 
+
+== Query JSON files
+
+In the *_Query_* panel and *_JSON_* tab, you can import JSON graphs directly, without mapping. These include:
+
+* Kineviz node/edge JSON
+* i2-compatible Nodes/Edges
+* D3/NetworkX node-link
+* Cytoscape.js
+* Graphology/Sigma.js
+* vis-network
+* JGF single graphs (v1/v2 nodes and edges)
+* Neo4j Browser query table exports (nodes, relationships, and paths). Nested node and edge properties are preserved. 
+
+Other JSON objects, arrays, and JSON Lines use hierarchical import.
+
+*To import a JSON graph:*
+
+. Open the *_Query_* panel and *_JSON_* subpanel.
+. Click *_Load JSON_*.
+. Navigate to the file on your system, and click to select and load it.
+
++
+image::/v3/02_03_11_40_QueryJSON.png[,720,380,role=text-left]
++
+
++
+The JSON graph replaces the data on the canvas (if any).
++ 
+
+. On the *View menu, choose *_Save_* or *_Save As_* to save the graph view. 
+
+
+
