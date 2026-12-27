@@ -162,7 +162,8 @@ image::/v3/01_05_07_40_PeekToggles.png[,420,380,role=text-left]
 . Choose *_Canvas picture-in-picture_*.
 
 +
-image::/v3/01_05_08_40_CanvasPicture.png[,420,380,role=text-left]
+// TODO(docs): screenshot stale -- the "Show canvas" button in this image is now labelled "Peek"
+image::/v3/01_05_08_CanvasPicture.png[,420,380,role=text-left]
 +
 
 +

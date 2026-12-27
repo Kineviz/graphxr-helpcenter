@@ -73,7 +73,7 @@
 ** xref:kineviz-agent.adoc[*Kineviz AI Agent*]
 
 ** xref:graphxr-extensions/intro-extensions.adoc[*Kineviz Extensions*]
-*** xref:graphxr-extensions/notebook.adoc[*Kineviz Notebook*]
+*** xref:graphxr-extensions/grove.adoc[*Kineviz Notebook*]
 *** xref:graphxr-extensions/file-manager.adoc[*Files*]
 *** xref:graphxr-extensions/text-editor.adoc[*Text Editor*]
 

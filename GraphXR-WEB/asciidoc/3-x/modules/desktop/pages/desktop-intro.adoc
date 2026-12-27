@@ -34,7 +34,7 @@ image::/v3/20_01_01_KD_HomeCards.png[,540,420,role=text-left]
 
 | xref:desktop:desktop-projects-home.adoc[2. *Create or Open a Project*]
 
-| xref:g-user:graphxr-agent.adoc[2. *Import data with Kineviz Agent*]
+| xref:g-user:kineviz-agent.adoc[2. *Import data with Kineviz Agent*]
 
 | xref:g-user:data-manage-datastore.adoc[3. *Save to Internal Datastore*]
 
@@ -48,7 +48,7 @@ image::/v3/20_01_01_KD_HomeCards.png[,540,420,role=text-left]
 
 | xref:g-user:nav-select/select-paths.adoc[8. *Discover Connected Paths*]
 
-| xref:g-user:data-save.adoc[9. *Save, Import, or Export Views or Projects*]
+| xref:g-user:data-save/data-save.adoc[9. *Save, Import, or Export Views or Projects*]
   
 |===
 

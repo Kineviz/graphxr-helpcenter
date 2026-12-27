@@ -8,38 +8,27 @@ At any time you can
 
 == Rename a category, relationship, or property
 
-In the *_Enhanced Table_*, you can edit most of the elements of your graph data, including the labels for categories, relationships, and properties. You may want to do this, for example, if existing labels are too similar or not descriptive enough. 
-
-NOTE: *Kineviz Desktop* includes data editing features in its basic table, not in an enhanced table.
+In the *_Table_* panel, you can rename categories, relationships, and properties. You may want to do this, for example, if existing labels are too similar or not descriptive enough. 
 
 WARNING: Renaming takes immediate effect. Before editing, save a *_View_* or take a *_Snapshot_* so that you can revert the changes if necessary.  
  
 
 *To rename a category or relationship:*
 
-. Double click in an empty are of the graph to deselect all the data. 
-. Open the *_Table_* panel, and click any category bubble to open its table.
-. Scroll to the bottom of the table and click *_Enhanced Table_*.
+. Open the *_Table_* panel, and on the category or relationship bubble, click the pencil icon.
 +
-The enhanced table displays with its *_Category_* tab open.
+image::/v3/04_06_08_TableRenameCat.png[,320,180,role=text-left]
 +
-. Either:
-+
-* Double-click a category label (e.g. _Location_).
-* Click the *_Relationship_* tab and double-click a relationship label.
-+
-. Enter a new category (or relationship) name and hit return. 
-+
-image::/v3/04_06_03h_EnTableRenameCat.png[,720,340,role=text-left]
+. Enter the new name and press _return_.
 
 *To rename a property:*
 
-. Open the *_Enhanced Table_*
-. Click the category or relationship bubble to display its table.
-. Click the settings icon next to a property's column heading (its current name) and select *_Rename_*.
-. Enter a new name and click *_Save_*.
+. Open the *_Table_* panel, and click the category or relationship bubble to display its table.
+. Click the settings icon in the property's column heading, and select *_Rename_*.
 +
-image::/v3/04_06_03i_EnTablePropRename.png[,420,280,role=text-left]
+image::/v3/04_06_10_TableRenameProp.png[,320,180,role=text-left]
++
+. Enter the new name in the column heading and press _return_.
 
 == Change the category of selected nodes
 

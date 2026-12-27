@@ -2,7 +2,7 @@
 
 *_Dashboard_* opens the panel to create, present, and manage one or more live Kineviz dashboards that summarize the graph on the project canvas. 
 
-image::/v3/01_04_13_DashboardPanel.png[,520,420,role=text-left]
+image::/v3/01_04_13_40_DashboardPanel.png[,520,420,role=text-left]
 
 NOTE: *Kineviz* Dashboard is in beta release. Features and behavior may change as the feature evolves.
 
