@@ -7,6 +7,7 @@
 ** xref:graphxr-start/project-ui.adoc[*The Project Workspace*]
 
 ** xref:graphxr-start/project-ui-config.adoc[*Configure UI & Workspaces*]
+*** xref:graphxr-start/project-mods.adoc[Project Mods, Layouts & Themes]
 
 ** xref:data-import/data-import-intro.adoc[*Import Data*]
 *** xref:data-import/import-by-drag-and-drop.adoc[Drag and Drop]
@@ -76,5 +77,6 @@
 *** xref:graphxr-extensions/notebook.adoc[*Kineviz Notebook*]
 *** xref:graphxr-extensions/file-manager.adoc[*Files*]
 *** xref:graphxr-extensions/text-editor.adoc[*Text Editor*]
+*** xref:graphxr-extensions/kits.adoc[*Procurement and Financial Kits*]
 
 ** xref:nav-select/ref-shortcut-keys.adoc[*Shortcut Keys Reference*]

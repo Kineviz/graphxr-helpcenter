@@ -1,0 +1,77 @@
+= Project Mods, Layouts & Themes
+
+A project can carry its own user interface as files in its *_Files_* panel. Nothing needs to be installed or built: when the project opens, *Kineviz* reads three folders at the root of the project files.
+
+* *_mods/_* holds *mods*. Each mod is a folder (for example _mods/hello/_) of JavaScript that can add panels, header items, and *Agent* tools to the project.
+* *_layouts/_* holds *layouts*, one _.json_ file each. A layout is a named workspace: which panels are open and where, and what is hidden.
+* *_themes/_* holds *themes*, one _.json_ file each, with the project's own colors.
+
+The xref:g-user:graphxr-extensions/kits.adoc[*Procurement Kit* and *Financial Kit*] are built this way.
+
+// TODO(docs): confirm — should this page link to a developer reference for writing a mod (mod.json, the activate function and the gxr API), or is that out of scope for the user guide?
+
+IMPORTANT: A mod is code. It runs for everyone who opens the project, with that person's access, including visitors who open a shared link. Turn mods on only if you trust everyone who can edit the project's files.
+
+== Turn Mods On or Off
+
+One switch covers the project's mods, layouts, and themes. It is off by default, and only a project editor can change it.
+
+*To turn on a project's mods:*
+
+. Go to the *_Project > Settings_* panel.
+. Click the *_Mods_* section.
+
++
+The section lists the project's *_Mods_*, *_Layouts_*, and *_Themes_*, or shows _No mods, layouts or themes in this project's files yet._
++
+
+. Turn on *_Use this project's mods, layouts and themes_*.
+
++
+// TODO(docs): screenshot needed — Project > Settings > Mods with the switch on, the Procurement Kit mod listed as Running, and its two layouts and theme below
++
+
+Each mod in the list also has its own *_Use_* switch, so you can turn off one mod and keep the others running.
+
+NOTE: A project you import from a _.gxrproject_ file arrives with its mods off, even if they were on in the project that was exported. Its mod files are imported with it; an editor must turn them on. A project you clone keeps the setting of the original. A project you create from a sandbox keeps the sandbox's setting.
+
+The mods setting belongs to the project, not to a view: saving a view does not change it.
+
+== Check What Runs
+
+In the *_Mods_* section, each mod shows its title, its version, and a status:
+
+* *_Running_*. The mod started.
+* *_Loading_*. The mod is starting.
+* *_Old version running_*. A changed version could not start, so the earlier version keeps running.
+* *_Failed_*. The mod could not start.
+* *_Off_*. The mod, or the whole switch, is off.
+
+When a mod, layout, or theme has a problem, its error is shown under its name in the list.
+
+* Click the *reload* icon beside a mod to start it again.
+* Click *_Read the files again_* (the reload icon beside the main switch) to pick up files written by the *Agent*, over MCP, or in another browser tab. Saving a mod file in the *Text Editor* reloads the mods that changed without this step.
+
+NOTE: To open a project without any of its mods, layouts, or themes, for example when a mod stops the project from working, add _?mods=off_ to the project's address. The *_Mods_* section then shows _This page was opened with mods off (?mods=off)._
+
+NOTE: A server administrator can turn mods off for the whole server. On a server with a strict content security policy, mods never run, and the *_Mods_* section says so.
+
+// TODO(docs): confirm — should the admin guide name the FEATURES_PROJECT_MODS server setting?
+
+== Layouts
+
+When mods are on, each layout file appears in the *_Saved Workspaces_* menu by its name, beside the workspaces you saved yourself. For information on workspaces, see xref:g-user:graphxr-start/project-ui-config.adoc[*Configure UI & Workspaces*].
+
+A layout belongs to the project's files, so you cannot save over, rename, or delete it from the menu. Use *_Save As_* to keep a copy you can change. You can set a layout as the project default with *_Set as Project Default_*, or in *_Project > Settings_* with *_Open Workspace on Load_*.
+
+A layout can hide parts of the user interface, including the *_Saved Workspaces_* menu itself, and lock its panels in place. A mod that does this usually adds its own switcher to the header; for example, each kit adds an *_Import_* / *_Analyze_* switcher.
+
+// TODO(docs): confirm — is there a supported way back to the full workspace from a layout that hides the Workspaces menu, other than the mod's own switcher or ?mods=off?
+
+If a layout names a theme, that theme is shown while the layout is open. It is not saved to the project. Choosing another theme in *_Project > Settings_* wins until you open the layout again.
+
+== Themes
+
+When mods are on, each theme file is added to the themes you can choose for the project.
+
+// TODO(docs): confirm — where a project-file theme shows in the theme picker, and whether it is labelled differently from built-in and custom themes

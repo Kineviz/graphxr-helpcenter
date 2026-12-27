@@ -8,6 +8,8 @@ Kineviz includes the following extensions by default:
 * xref:./file-manager.adoc[*_Files_*] for visibility into *Agent* system prompt and skills files, *Grove* notebooks, and internal KoreDB database files.
 * xref:./text-editor.adoc[*_Text Editor_*] to edit markdown and other files managed within a *Kineviz* project. For convenience, the *_Text Editor_* can be opened directly within the *_Files_* manager panel.  
 
+The xref:./kits.adoc[*Procurement Kit* and *Financial Kit*] are sandbox projects that guide you from a data file to a checked graph and a dashboard. A project can also carry its own panels, workspaces, and colors in its files; see xref:g-user:graphxr-start/project-mods.adoc[*Project Mods, Layouts & Themes*].
+
 For Enterprise subscriptions, additional extensions are available, including:
 
 * *SeekerXR*, a one-stop platform for rapid, cost-effective crime and risk investigation. It is designed by investigators and for investigators, in partnership with Harod Associates. 
