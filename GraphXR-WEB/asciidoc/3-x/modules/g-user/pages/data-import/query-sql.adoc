@@ -31,17 +31,9 @@ A message indicates that the connection has been established, or indicates a pro
 NOTE: As long as the SQL query panel remains open, multiple queries can be run without re-entering connection details or re-testing the connection.
 +
 
-. Once the database connection is established, enter a query and click the *_Run_* arrow. For example, you can enter _SHOW TABLES_ to see a list of the tables in the database. 
-
-+
-image::/v3/02_03_12_SQLShowTable.png[,520,380,role=text-left]
-+
+. Once the database connection is established, enter a query and click *_Run_*. For example, you can enter _show tables_ to see a list of the tables in the database. 
 
 . Enter a suitable query. In the example below, we'll simply return all the values in one of the database tables. The results appears below the query window.
-
-+
-image::/v3/02_03_13_SQLResults.png[,520,380,role=text-left]
-+
 
 . Optionally, click the *_+_* icon to save the query.  
 
@@ -51,7 +43,7 @@ image::/v3/02_03_13_SQLResults.png[,520,380,role=text-left]
 ** Click *_Load Without Mapping_*. This creates a single category (e.g. _employees_), with a node for each row of the table and properties created from the column headings.
 ** Select a *_Mapping_* from the dropdown menu and click *_Apply_*. A mapping is essentially a graph schema that defines columns in a table as categories, properties, and key values, and defines connecting relationships. When applied, nodes and edges in the specified graph pattern, and with the specified properties are created and loaded to the project.
 +
-image::/v3/02_03_14_SQLResultsLoaded.png[,720,480,role=text-left]
+image::/v3/02_03_12_40_SQLResultsLoaded.png[,540,480,role=text-left]
 +
 
 +

@@ -4,7 +4,7 @@ A labeled property graph expresses information as *_patterns_* built from labele
 
 == Property Graph Elements
 
-image:/v3/01_01_01_PropertyGraphExample.png[,540,320,role=text-left]
+image:/v3/01_01_01_40_PropertyGraphExample.png[,540,320,role=text-left]
 
 In Kineviz, a property graph consists of
 
@@ -17,7 +17,7 @@ NOTE: Unconnected (floating) nodes can exist; unconnected edges cannot.
 * *Properties* are key-value pairs consisting of a _Property Name_ and its _Property Value_, associated with a specific category or relationship and a specific node or edge. For example, the  selected node of the *Book* category shown below includes _author_, _published_, _series_, and _title_  properties, each with its property value.
 
 +
-image:/v3/01_01_02_PropertyGraph.png[,420,260,role=text-left]
+image:/v3/01_01_02_40_PropertyGraph.png[,420,260,role=text-left]
 +
 
 Property values are not initially shown on nodes or edges. You can select properties whose values are displayed as captions. You can also review and work with properties and their values in an information panel, tables or the Kineviz legend list.
@@ -28,7 +28,7 @@ Property values can be defined in Kineviz as numbers, text, geospatial coordinat
 
 The categories, relationships, and properties in a property graph define its current  data model, or *_schema_*.  
  
-image:/v3/01_01_03_PropGraphSchema.png[,540,320,role=text-left]
+image:/v3/01_01_03_40_PropGraphSchema.png[,540,320,role=text-left]
 
 A property graph schema is flexible. You can easily extend and modify it, which lets you explore data from different perspectives. At any time you can:
 
@@ -54,7 +54,7 @@ A property graph data model is both flexible and extensible, a powerful advantag
 
 * The Kineviz xref:g-user:data-import/import-via-mapping.adoc[*Mapping Editor*] lets you construct graph patterns from the columns in one or more flat CSV files or relational database tables, and apply the model during import. Your mapping is saved and can be re-used and edited. It can even be applied to other tabular files that have the same column headings.
 +
-image:/v3/01_01_04_SourceCSVMapping.png[,420,540,role=text-left]
+image:/v3/01_01_04_40_SourceCSVMapping.png[,420,540,role=text-left]
 +
 * Once a property graph  is created in a project, you can
 

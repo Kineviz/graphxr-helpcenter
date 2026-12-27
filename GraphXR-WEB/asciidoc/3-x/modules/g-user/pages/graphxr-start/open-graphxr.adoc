@@ -17,7 +17,7 @@ NOTE: For *Kineviz _Enterprise_*, contact your system administrator for login cr
 . In your _Chrome_ browser, visit the https://graphxr.kineviz.com/login[*Kineviz* Login] page and click *_SIGN UP_*.
 . In the sign-up form, enter the information required to create your user account.
 +
-image::/v3/01_02_01_ServerCreateAccount.png[signin,420,480,role=text-left]
+image::/v3/01_02_01_40_ServerCreateAccount.png[signin,420,480,role=text-left]
 +
 • Your *_Email_*. You'll use this to log in. +
 • A *_Password_*. +
@@ -39,11 +39,11 @@ Once registered as a user, you can log in.
 . In your _Chrome_ browser, visit the https://graphxr.kineviz.com/login[GraphXR Login] page.
 . Enter your user name (i.e. the *_Email_* used to create the account) and your *_Password_* and click *_LOGIN_*.
 +
-image::/v3/01_02_02_ServerLogin.png[signin,420,480,role=text-left]
+image::/v3/01_02_02_40_ServerLogin.png[signin,420,480,role=text-left]
 +
 Upon successful login, the Kineviz *_Projects_* page displays.
 +
-image::/v3/01_02_03_Login_ProjectsHome.png[,720,540,role=text-left]
+image::/v3/01_02_03_40_Login_ProjectsHome.png[,720,540,role=text-left]
 +
 . Click the user icon at the bottom left of the *_Projects_* page for the menu of options to manage user settings, quickly change the language and display mode, and log out of *Kineviz*. 
 +
@@ -55,34 +55,34 @@ To display and edit your account settings, choose *_Settings_* from the account 
 
 * In *_Profile_*, update your user profile, change your password, or delete your account.
 +
-image::/v3/01_02_04_AccountSettingsProfile.png[,420,320,role=text-left]  
+image::/v3/01_02_04_40_AccountSettingsProfile.png[,420,320,role=text-left]  
 +  
 
 * In *_Sessions_*, review and if desired, log out of browser sessions.  
 +
-image::/v3/01_02_05_AccountSettingsSessions.png[,420,320,role=text-left]  
+image::/v3/01_02_05_40_AccountSettingsSessions.png[,420,320,role=text-left]  
 +
 
 * In *_AI Tools_* review AI tools available to your account, connection details, and steps to establish connection.  
 +
-image::/v3/01_02_06_AccountSettingsAITools.png[,420,320,role=text-left]  
+image::/v3/01_02_06_40_AccountSettingsAITools.png[,420,320,role=text-left]  
 +
 
 * In *_Secrets_*, store named secrets (API keys, tokens, and passwords) encrypted at rest. Values are masked in lists and revealed only on request.  
 +
-image::/v3/01_02_07_AccountSettingsSecrets.png[,420,320,role=text-left]  
+image::/v3/01_02_07_40_AccountSettingsSecrets.png[,420,320,role=text-left]  
 +
 
 * In *_Connectors_* you can add your own API keys for AI connectors. 
 
 +
-image::/v3/01_02_08_AccountSettingsConnectors.png[,420,320,role=text-left]  
+image::/v3/01_02_08_40_AccountSettingsConnectors.png[,420,320,role=text-left]  
 +
 
 * In *_Memory_* you can add short notes an AI agent carries into every new conversation.
 
 +
-image::/v3/01_02_09_AccountSettingsMemory.png[,420,320,role=text-left]
+image::/v3/01_02_09_40_AccountSettingsMemory.png[,420,320,role=text-left]
 +
 
 +  
@@ -92,13 +92,13 @@ NOTE: Click the *Kineviz* logo at the upper left of the browser to close the *_S
   
 From the user account menu, choose *English*, *Chinese*, or *Spanish* to switch the language of the user interface text.
 
-image::/v3/01_02_10_AccountLanguageSpanish.png[,240,240,role=text-left]
+image::/v3/01_02_10_40_AccountLanguageSpanish.png[,240,240,role=text-left]
 
 ==  Toggle the Light/Dark Theme 
   
 From the user account menu, select *_Switch to light mode_* or *_Switch to dark mode_* (or, in an open project, select *_Toggle Theme_*).
 
-image::/v3/01_02_11_ThemeToggle.png[,320,240,role=text-left]
+image::/v3/01_02_11_40_ThemeToggle.png[,320,240,role=text-left]
 
 
 == Access Kineviz Documentation
@@ -109,7 +109,7 @@ Click links at the bottom of the browser window to open user guides and release 
 * The version number at the bottom of the browser window opens the release notes for the current *Kineviz* version.
 
 +
-image::/v3/01_02_12_VersionHelpCenterLink.png[,720,240,role=text-left]
+image::/v3/01_02_12_40_VersionHelpCenterLink.png[,720,240,role=text-left]
 
 == User Community 
 
@@ -124,5 +124,5 @@ Click links at the bottom of the browser window for:
 * In the *_Projects_* home page or in any open project, select *_Logout_* from the user account menu at the bottom left.
 
 +
-image::/v3/01_02_13_AccountLogout.png[,240,420,role=text-left]
+image::/v3/01_02_13_40_AccountLogout.png[,240,420,role=text-left]
  

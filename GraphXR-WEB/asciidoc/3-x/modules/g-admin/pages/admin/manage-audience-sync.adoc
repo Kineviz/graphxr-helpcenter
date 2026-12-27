@@ -1,0 +1,43 @@
+= Manage Audience Sync
+
+*_Audience Sync_* pushes what the deployment knows about its users (contacts, consent and usage totals) to the marketing or CRM system that owns the audience. You can set who this deployment says it is, what leaves it, and where that goes.  
+ 
+image::/v3/30_17_01_39_AudienceSync.png[,720,680,role=text-left]
+ 
+Configuration details to be considered are organized in the following sections:
+
+* *_This deployment_*: This section applies to every Audience Sync row: who this deployment says it is, how often usage totals are swept, and whether the receiving system may pull to reconcile. The audit row is not affected by them.
+
++
+image::/v3/30_17_02_39_ThisDeployment.png[,720,480,role=text-left]
++
+
++
+Details include:
+
+** *_Endpoints on this server_*: The receiving system asks for one base URL and derives the rest. Copy it from here rather than from the address bar; the two full addresses below are what it will call, and their paths are the protocol's, not configurable. 
+** *_Producer ID_*: Identifies this deployment to the receiving system. It travels in the X-ASP-Producer header and is how the receiver tells staging apart from production.
+** *_Push Enabled_* button: The master switch for *_Audience Sync_*. While it is off nothing is queued and nothing is delivered, whatever the individual webhooks say.
+** *_Usage sweep frequency_*: How often project and agent usage totals are recomputed and pushed. Contact events are pushed as they happen; usage totals are swept on this schedule.
+** *_Opt existing users in as well_*: This switch affects users who are already here, and it runs once. That is, turning this on also opts in, once, every existing user who has never declined. The sweep runs a single time: turning this back off does not unsubscribe anyone, and turning it on again does not run it a second time. New accounts are subscribed by default whenever the feature is on in config.js. The registration form does not ask. 
+** *_Unsubscribe address_*: Shown wherever consent is offered, so there is always a visible way out. An https:// or mailto: address, or http:// on localhost for a local install. Leave it empty to point people at their own email preferences in GraphXR instead.
+
+* *_Push Destinations_*: A list of webhooks where a row is one receiving system, with its own URL, credential, events and field selection. Nothing is shared between rows. You can also *_Add a Webhook_* to this list without having to go to the *_Webhooks_* panel.
++
+
++
+image::/v3/30_17_03_39_PushDestinations.png[,720,480,role=text-left]
++
+
++
+* *_Reconciliation pull endpoint_*: A push can be lost, for example when a receiver is down for an hour, or a webhook uses up its attempts. The pull endpoint lets the receiving system re-read a paginated page of the same whitelisted fields and repair the gap.
++
+
++
+image::/v3/30_17_04_39_ReconPullEndpoints.png[,720,480,role=text-left]
++
+
++
+The endpoint is off by default and it uses its own token: never a GraphXR API key. The list includes one row per receiving system, each with its own token, IP allowlist and rate limit. Revoking one consumer leaves every other one reading. You can *_Add a Pull Consumer_* to this list if desired.
+
+ 
