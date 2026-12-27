@@ -42,7 +42,7 @@ xref:attachment$quickstart-guide-spanner.pdf[*Kineviz Explorer for Spanner: User
 
 | xref:g-user:nav-select/select-paths.adoc[6. *Discover Connected Paths*]
 
-| xref:g-user:data-share-views.adoc[7. *Save and Share Views*]
+| xref:g-user:data-save/data-share-views.adoc[7. *Save and Share Views*]
   
 | xref:g-user:graphxr-start/project-ui-config.adoc[8. *Add Features to Explorer*]
 

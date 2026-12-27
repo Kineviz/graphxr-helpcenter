@@ -7,8 +7,8 @@ You can connect any GraphXR project to the following external relational or grap
 * Memgraph
 * Kuzu
 * Oracle
-* xref:explorer:spanner-intro.adoc[*Spanner*]. Use GraphXR Explorer on the GCP Marketplace to connect to a Spanner Graph or Spanner database, build and run graph queries, and explore a visual graph.
+* xref:databases:explorer/spanner-intro.adoc[*Spanner*]. Use GraphXR Explorer on the GCP Marketplace to connect to a Spanner Graph or Spanner database, build and run graph queries, and explore a visual graph.
   
-* xref:explorer:bigquery-intro.adoc[*BigQuery*]. Use GraphXR Explorer on the GCP Marketplace to connect to BigQuery data sources, model a graph directly in GraphXR, and explore a visual graph.
+* xref:databases:explorer/bigquery-intro.adoc[*BigQuery*]. Use GraphXR Explorer on the GCP Marketplace to connect to BigQuery data sources, model a graph directly in GraphXR, and explore a visual graph.
 
 
