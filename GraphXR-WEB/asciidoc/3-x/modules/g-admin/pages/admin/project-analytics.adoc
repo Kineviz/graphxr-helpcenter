@@ -1,0 +1,13 @@
+= Track Project Analytics
+
+The *_Project Analytics_* panel shows detailed project and user information for your Kineviz installation. 
+
+image::/v3/30_04_01_39_ProjectAnalytics.png[,720,420,role=text-left] 
+
+You can:
+
+* Review the total number of users, projects, and views . 
+* Review the number of projects and views created by each user.
+* Enter a user email to see project usage by that user.
+
+ 

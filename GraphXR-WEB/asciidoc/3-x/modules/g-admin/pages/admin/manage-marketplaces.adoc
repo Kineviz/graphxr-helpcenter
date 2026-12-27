@@ -1,0 +1,61 @@
+= Manage Marketplaces and Themes 
+
+Marketplaces publish extensions and sandbox projects to this deployment. The Extensions tab pulls from every enabled marketplace, and Create from Sandbox lists its sandboxes. 
+
+Themes available on marketplaces are listed separately for easy review. Themes install for the whole server and join the theme picker for every user. An installed theme keeps working if its marketplace is later disabled or removed.
+
+image::/v3/30_12_01_39_MarketplacesThemes.png[,720,480,role=text-left]
+
+Marketplace details displayed on the list include:
+
+* *_Name_*
+* *_Marketplace URL_*: The marketplace's base URL, starting with http:// or https://
+* *_Type_*
+* *_Status_*: OK or not, number of extensions, sandboxes, skills, and themes. Rollover to see the timestamp of the most recent status check.
+* *_Enabled_* button, to enable or disable the marketplace
+* *_Actions_*: *_Check_* connection, *_Edit_* marketplace connection details, or *_Delete_* a marketplace.
+
+
+== Add a marketplace 
+
+You add a marketplace by entering its URL and an API key. The name and type are read from the catalog. 
+
+*To add a marketplace:*
+
+. Open the *_Marketplaces_* tab, and click *_Add Marketplace_*.
+
++
+image::/v3/30_12_01_39_AddMarketplace.png[,420,480,role=text-left]
++
+
+. Enter marketplace details as follows:
+
++
+* *_Marketplace URL_*: The marketplace's base URL, starting with http:// or https://
+* *_API Key_*: Leave the pre-entered masked value to keep the stored key, or paste a new one. Clear the text field to remove the key.
+* *_Display Name_* (optional): Enter a name, or accept the default name the marketplace publishes.
++
+. Optionally, click *_Test Connection_* to see that the configuration details are valid.  
+. Click *_Submit_*.
+
+
+== Edit marketplace details 
+
+*To edit a marketplace:*
+
+. Open the *_Marketplaces_* tab, and click a marketplace's *_Edit_* button.
+. Enter a new URL, API Key, and/or display Name. 
+. Optionally, click *_Test Connection_* to see that the configuration details are valid.  
+. Click *_Submit_*.
+
+== Delete a marketplace 
+
+You can delete a marketplace at any time. When deleted, extensions already installed from it stay installed. 
+ 
+*To delete a marketplace:*
+
+. Open the *_Marketplaces_* tab, and click a marketplace's *_Delete_* button.
+. Click *_Delete_* to confirm.
+ 
+ 
+

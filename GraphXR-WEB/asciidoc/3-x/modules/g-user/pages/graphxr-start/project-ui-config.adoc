@@ -7,13 +7,13 @@ For specific workflows or users, you may want to limit the available tools and f
 * Edit the project *_UI Configuration_* to show or hide panels, tools, menu options, and Kineviz extensions on a project-by-project basis.
 
 +
-image::/v3/01_05_01_SettingsUIConfig.png[,520,320,role=text-left]
+image::/v3/01_05_01_40_SettingsUIConfig.png[,520,320,role=text-left]
 +
 
 * Configure and save one or more project workspaces separately (including a user-defined default workspace) that can be selected within an open project.
 
 +
-image::/v3/01_05_02_ProjectSavedWorkspaces.png[,420,380,role=text-left]
+image::/v3/01_05_02_40_ProjectSavedWorkspaces.png[,420,380,role=text-left]
 
 == UI Configuration
 
@@ -38,7 +38,7 @@ NOTE: Enter a search term to quickly locate UI elements.
 
 . Click the icon next to an element to configure the project UI. 
 +
-image::/v3/01_05_03_ProjectUIConfiguration.png[,540,480,role=text-left]
+image::/v3/01_05_03_40_ProjectUIConfiguration.png[,540,480,role=text-left]
 +
 
 +
@@ -59,7 +59,7 @@ To configure a workspace, you can:
 * Hide project UI elements in a workspace, to help the user focus on specific workspace tasks. 
 
 +
-image::/v3/01_05_04_WorkspaceHideUIMenu.png[,540,380,role=text-left]
+image::/v3/01_05_04_40_WorkspaceHideUIMenu.png[,540,380,role=text-left]
 +
 
 * *Click + drag* to rearrange the order in which menu icons appear on the left, right, or bottom panel menus.
@@ -67,7 +67,7 @@ image::/v3/01_05_04_WorkspaceHideUIMenu.png[,540,380,role=text-left]
 * Set the floating or docked status for the open panels in the workspace:
 
 +
-image::/v3/01_05_05_WorkspacePanelPosition.png[,420,340,role=text-left]
+image::/v3/01_05_05_40_WorkspacePanelPosition.png[,420,340,role=text-left]
 +
 
 ** Float panels (and some tools) on the canvas, optionally selecting its initial relative size and initial position in the browser window. Right-click and choose *_Float_*, or click a panel's *float* icon. Then click the floating panel's menu and select *Size and Position_* to move the floating panel to the desired position in the browser window.
@@ -88,7 +88,7 @@ NOTE: An *_Open in Split_* setting is saved in a named workspace. However, openi
 
 You can apply and edit your collection of project workspaces at any time. 
 
-image::/v3/01_05_06_ProjectManageWorkspaces.png[,720,420,role=text-left]
+image::/v3/01_05_06_40_ProjectManageWorkspaces.png[,720,420,role=text-left]
 
 You can:  
  
@@ -147,7 +147,7 @@ In a workspace, the panels you need might cover most of the canvas, making it ha
 * In the workspaces bar at the top right of the browser window:
 
 +
-image::/v3/01_05_07_PeekToggles.png[,420,380,role=text-left]
+image::/v3/01_05_07_40_PeekToggles.png[,420,380,role=text-left]
 +
 
 ** Click a _peek_ toggle icon to dismiss or reopen panels docked to the left, right, center, or bottom of the browser window.
@@ -160,7 +160,7 @@ image::/v3/01_05_07_PeekToggles.png[,420,380,role=text-left]
 . Choose *_Canvas picture-in-picture_*.
 
 +
-image::/v3/01_05_08_CanvasPicture.png[,420,380,role=text-left]
+image::/v3/01_05_08_40_CanvasPicture.png[,420,380,role=text-left]
 +
 
 +

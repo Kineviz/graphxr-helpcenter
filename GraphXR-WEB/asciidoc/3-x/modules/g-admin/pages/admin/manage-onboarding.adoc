@@ -1,0 +1,49 @@
+= Set Up Onboarding Options
+
+New-user onboarding lets you specify what the user sees the first time they sign in after signing up. The options are: 
+
+* *_Off_*: New users land on a default Projects home page with its kickoff card.
+* *_Start new users in a Sandbox_*: New users land in a specific sandbox, and can access other sandboxes you specify.
+
++
+image::/v3/30_13_01_39_OnboardingSandbox.png[,720,480,role=text-left]
+
+== Configure Onboarding with Sandboxes
+
+When you start new users in a sandbox, each new user gets their own copy. 
+
+You can choose the starting sandbox, and also offer the option to switch to other local sandboxes on the project start page.
+
+NOTE: Offered sandboxes must include a view that loads at least one node. Sandboxes without saved views are not offered.
+
+*To configure onboarding with sandboxes:*
+
+. In the *_Onboarding_* panel, click the *_Start new users in a Sandbox_* button.
+. Select a  *_Sandbox_* and *_View_* from their dropdown menus. 
+. Configure the *_Getting-started card_* shown once the starting view finishes loading. Click the checkboxes to enable:
+
++
+* *_Work with your own data_*: Enables creating a new empty project.
+* *_Explore other sample data_*: Enables switching to another sandbox from the *_Offered_* list of local sandboxes and marketplace items.
+* *_Start a project from a prompt_*: Enables the kickoff prompt composer on the projects page.
++
+
+. Optionally, enter a time (in seconds) within which to show the getting started card after the project view loads.
+. Click *_Save Changes_*. 
+
+
+== Add Offered Sandboxes
+
+You can add local sandboxes and marketplace items to the *_Offered_* list which then are displayed in the *_Explore other sample data_* list on the project onboarding card. The order on the *_Onboarding_* panel's *_Offered_* list determines the order on the card.
+
+image::/v3/30_13_02_39_OfferedSandboxes.png[,720,480,role=text-left]
+
+*To add a sandbox to the Offered list:*
+
+. Click *_Add Sandbox_*, and select a sandbox from the dropdown menu.
+. In the *_Offered_* list, choose the *_Starting View_* you want from its dropdown menu.
+. Optionally, enter a card tag. 
+. Click *_Save Changes_*.
+
++
+NOTE: You can delete a sandbox from the *_Offered_* list at any time. Simply click its delete (trash can) icon.

@@ -1,0 +1,13 @@
+= Track Application Analytics
+
+The *_App Analytics_* panel shows Kineviz usage over time in terms of views and number of users.
+
+image::/v3/30_03_01_39_Analytics.png[,720,420,role=text-left]
+
+You can:
+
+* Filter analytics by time period.
+* Display usage on line or bar graphs or in a lists.
+* Export analytic details as CSV or PNG files.
+
+ 

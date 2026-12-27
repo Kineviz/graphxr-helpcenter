@@ -1,8 +1,8 @@
 = Kineviz User Guide
 
-*Kineviz Server* is a browser-based visual analytics platform for exploring the  connections in data modeled as labeled property graphs. Its multi-user virtual 2D or 3D project workspaces are designed to accelerate exploration and foster collaborative investigation. 
+*Kineviz* is a browser-based visual analytics platform for exploring the connections in data modeled as labeled property graphs. Its multi-user virtual 2D or 3D project workspaces are designed to accelerate exploration and foster collaborative investigation. 
 
-image::/v3/01_00_01_UserGuideIntro.png[,720,380,role=text-center] 
+image::/v3/01_00_01_40_UserGuideIntro.png[,720,380,role=text-center] 
 
 NOTE: xref:desktop:desktop-intro.adoc[*Kineviz Desktop*] is available as a single-user application for download to your system. It does not support project sharing; otherwise its features and UI elements are nearly identical to *Kineviz Server*.     
 
@@ -27,6 +27,8 @@ In the *Kineviz* platform, you create and manage persistent projects that can be
 * *Save, share, and export* a *Kineviz* project, its data views and internal *KoreDB* datastore.
 
 * *Securely collaborate* via managed users, permissions, and data sources.
+
+NOTE: The *Kineviz Agent* supports agentic workflows directly within the platform.
  
 == Supported Environments
 
