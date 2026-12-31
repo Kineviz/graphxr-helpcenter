@@ -1,13 +1,13 @@
 = Extract from a Source Category
 
-The *_Extract_* transform provides a one-step process to
+The *_Extract_* transform provides a one-step process to:
 
 * use one or more properties of an existing category to define a new category with a defined relationship to the source category, and
 * extract the nodes and edges for the new category and relationship. 
 
 To illustrate, we'll extract a new _Author_ category and its nodes from a CSV table of bestselling books of 2025, available at Kaggle. Import by drag and drop gives us a single _bestselling_Books_2025_ category with a node created for each row in the table.
 
-image::/v3/06_02_02_ExtractSource.png[,520,380,role=text-left]
+image::/v3/06_02_01_40_ExtractSource.png[,520,380,role=text-left]
 
 From the source _bestselling_books_2025_, we'll use *_Extract_* to define an _Author_ category with the author's name as a property, connected to the source through a new _WRITTEN_BY_ relationship, and extract all the nodes and edges from the source.
 
@@ -35,12 +35,12 @@ The selected property name appears in the *_New Property Name_* text box. You ca
 +
 
 +
-image::/v3/06_02_03_ExtractSetup.png[,720,520,role=text-left]
+image::/v3/06_02_02_40_ExtractSetup.png[,520,620,role=text-left]
 +
 
 . Click the property to be used as the *_Key_* such that each unique value of the property creates a new node. 
 .. Click _Author_, to create a separate node for each unique author.
-.. Click *_Split_*, because some bestsellers have more than one author, listed in the CSV Author column separated by commas.
+.. Click *_Split_*, because some bestsellers have more than one author, which are listed in the CSV Author column separated by commas.
 
 +
 NOTE: With *_Split_* selected, comma-separated values are extracted as separate nodes. Otherwise, a single node is created with only the first value in the list. Also,if the separator for multiple property values is not a comma, you can enter it in the text box.
@@ -58,4 +58,4 @@ NOTE: With *_Split_* selected, comma-separated values are extracted as separate 
 * Extracted _AUTHOR_ nodes appear on the canvas, connected to their source _bestselling_books_2025_ nodes by the new _WRITTEN_BY_ edges.
 
 +
-image::/v3/06_02_04_ExtractCompleteLegend.png[,520,520,role=text-left]
+image::/v3/06_02_03_40_ExtractCompleteAuthor.png[,520,520,role=text-left]

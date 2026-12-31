@@ -1,6 +1,11 @@
 = Shortcut Keys for Navigation and Selection
 
-Desktop keyboard and mouse shortcuts are provided for navigation controls, most items in the context menu, and a few other controls.
+Desktop keyboard and mouse shortcuts are provided for navigation controls, most items in the toolbar menu, and a few other controls.
+
+To access shortcut reference within a project, click the Kineviz icon at the lower left of the browser window and select *_Shortcut_* from the menu.
+
+image::/v3/04_08_01_40_KVLogoMenu.png[Shortcut,180,220,role=text-left]
+
 
 [cols="3,4,6,2"]
 |===
@@ -75,6 +80,11 @@ _left mouse double click_
 | Open / Close Panel
 | *_Cmd_*+*_B_*
 | Toggle to close or reopen a panel docked to the left menu.
+| Navigate
+
+| Open Query Bar
+| *_Cmd_*+*_K_*
+| Opens the *_Query_* dropdown menu and also shows the *_Configure Search Index_* icon.
 | Navigate
 
 | Peek
@@ -183,7 +193,4 @@ _left mouse double click_
 
 |===
 
-NOTE: To access shortcut reference within a project, click the Kineviz icon at the lower left of the browser window and select *_Shortcut_* from the menu.
-
-image::/v3/04_08_01_KVLogoMenu.png[Shortcut,180,220,role=text-left]
 

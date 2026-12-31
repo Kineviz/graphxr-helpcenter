@@ -29,6 +29,7 @@
 *** xref:transform-data/tr-merge.adoc[Merge]
 *** xref:transform-data/tr-link.adoc[Link]
 *** xref:transform-data/tr-shortcut.adoc[Shortcut]
+*** xref:transform-data/tr-classify.adoc[Classify]
 *** xref:transform-data/tr-connector.adoc[Use the Connector]
 
 ** xref:data-crud/graph-analytics.adoc[*Run Graph Algorithms*]
@@ -39,7 +40,7 @@
 *** xref:nav-select/select.adoc[Select Nodes and Edges]
 *** xref:nav-select/filter.adoc[Filter Nodes and Edges]
 *** xref:nav-select/select-paths.adoc[Select Paths and Connections]
-*** xref:nav-select/timeline.adoc[Select Using the Timeline]
+*** xref:nav-select/timeline.adoc[Select with the Timeline]
 
 ** xref:nav-select/hide-show.adoc[*Hide Graph Data*]
 

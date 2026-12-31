@@ -1,4 +1,4 @@
-= Select Using a Timeline  
+= Select with the Timeline  
 
 The *_Timeline_* panel arranges the visible nodes on the canvas by a *_Time_* property and an optional *_Row_* property. You can: 
 
@@ -21,13 +21,13 @@ A timeline also includes information about the number of nodes with and without 
 . Click to select a date-time property from the available options (or choose from the *_Time_* dropdown menu). For each available timestamp property, the number of nodes is listed.
 
 +
-image::/v3/04_07_01_TimelineStartTime.png[,540,280,role=text-left]
+image::/v3/04_07_01_40_TimelineStartTime.png[,540,280,role=text-left]
 +
 
 . In the *_Rows_* dropdown, optionally choose a property for separate timeline rows.
 
 +
-image::/v3/04_07_02_TimelineStartRows.png[,540,280,role=text-left]
+image::/v3/04_07_02_40_TimelineStartRows.png[,540,280,role=text-left]
 +
 
 . Choose the node display. Click either:
@@ -39,7 +39,7 @@ image::/v3/04_07_02_TimelineStartRows.png[,540,280,role=text-left]
 +
 
 +
-image::/v3/04_07_03_NodeDisplay.png[,720,280,role=text-left]
+image::/v3/04_07_03_40_NodeDisplay.png[,720,280,role=text-left]
    
 == Set Timeline Range
 
@@ -49,12 +49,12 @@ To focus on dates or time ranges of interest, you can:
 * Click the preset previous 1 month, 3 month, or 1 year range buttons.
 
 +
-image::/v3/04_07_04_TimelinePresets.png[,540,280,role=text-left]
+image::/v3/04_07_04_40_TimelinePresets.png[,540,280,role=text-left]
 +
 
 * Use the controls at the bottom of the timeline (or click the *_Overview_* button for similar controls at the top of the timeline) to set a time range (for example a day or a week). Once set, click and drag to move the interval along the timeline. 
 +
-image::/v3/04_07_05_TimelineOverviewHandles.png[,540,280,role=text-left]
+image::/v3/04_07_05_40_TimelineOverviewHandles.png[,540,280,role=text-left]
 
 == Select Nodes Using the Timeline 
 
@@ -73,13 +73,13 @@ NOTE: Selecting nodes on the canvas using any selection method also selects them
 . Use the mouse scroll to zoom to the section of the timeline and the nodes of interest.
 . Click and drag to select the nodes.
 +
-image::/v3/04_07_06_TimelineDragSelect.png[,540,280,role=text-left]
+image::/v3/04_07_06_40_TimelineDragSelect.png[,540,280,role=text-left]
 +
 
 +
 The nodes are selected on the timeline and the canvas, and the number selected is noted below the timeline.
 +
-image::/v3/04_07_07_TimelineSelected.png[,540,280,role=text-left]
+image::/v3/04_07_07_40_TimelineSelected.png[,540,280,role=text-left]
 
 
 === Filter by Timeline Range
@@ -91,13 +91,13 @@ You can filter nodes on the canvas by a range set in the *_Overview_* controls.
 . Click the *_Overview_* button at the top of the timeline, and use the handle controls to  set a time range (for example a day or a week). All nodes are still visible on the canvas.
 
 +
-image::/v3/04_07_08_TimelineOverviewRange.png[,540,280,role=text-left]
+image::/v3/04_07_08_40_TimelineOverviewRange.png[,540,280,role=text-left]
 +
 
 . Click the *_Filter Canvas to Range_* button.
 
 +
-image::/v3/04_07_09_TimelineFilterButton.png[,340,120,role=text-left]
+image::/v3/04_07_09_40_TimelineFilterButton.png[,340,120,role=text-left]
 +
 
 +
@@ -105,7 +105,7 @@ Only nodes in the range are shown on the canvas. The number of nodes outside the
 + 
 
 +
-image::/v3/04_07_10_TimelineFiltered.png[,540,280,role=text-left]
+image::/v3/04_07_10_40_TimelineFiltered.png[,540,280,role=text-left]
 +
  
 . Click and drag to move the *_Overview_* range along the timeline.

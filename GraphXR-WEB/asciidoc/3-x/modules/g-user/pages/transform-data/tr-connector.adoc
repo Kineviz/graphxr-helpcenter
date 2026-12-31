@@ -12,7 +12,7 @@ The following connectors are available by default:
 
 Additional connectors can be installed for specific enterprise needs such as keyword assignment, data reformatting, virus protection, and more. 
 
-image::/v3/06_07_01_ConnectorAddress.png[,720,480,role=text-left]
+image::/v3/06_07_01_40_ConnectorPlaceName.png[,720,480,role=text-left]
 
 *To run an application in the Connector:*
 
@@ -25,3 +25,6 @@ image::/v3/06_07_01_ConnectorAddress.png[,720,480,role=text-left]
 . Click the *_Create New Node_* checkbox if you want a new node category to be created. In that case, you must also enter a *_New Node Prefix_* and a *_New Rel Prefix_* (for the new relationship that will be created). You can use the default entries, or enter your own prefixes.
 . Click the *_Skip Finished Data_* checkbox to update only recently added data, not replace already processed data.
 . Click *_Run_*, or click *_Stop_* to stop an already running process.
++
+image::/v3/06_07_02_40_ConnectorGeoNodesAdded.png[,720,480,role=text-left]
++

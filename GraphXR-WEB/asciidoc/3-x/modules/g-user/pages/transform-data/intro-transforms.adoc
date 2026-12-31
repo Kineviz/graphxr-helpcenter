@@ -1,16 +1,16 @@
 = Transform Data
 
-The *_Transform_* panel organizes a suite of graph-based data operators to transform data on the fly, bringing immediate visual intuition to data modeling. 
+The *_Transform_* panel organizes graph-based data operators to transform data on the fly, bringing immediate visual intuition to data modeling. 
 
 Within a project, *Kineviz* delivers functionality traditionally performed in Excel (Pivot Table, Formula), relational databases (Join, Where, Group By, Formula), or big data environments such as MapReduce or Spark (Map, Reduce, Filter, Group By, Function).  
 
-image::/v3/06_00_01_TransformPanel.png[,720,320,role=text-center]
+image::/v3/06_00_01_40_SourceTransformExtract.png[,720,320,role=text-center]
 
 The operators in the *_Transform_* panel are:
 
 * *_f(x)_* (i.e. _function_), to calculate values based on one or more existing properties and write the results back to the source nodes or edges.
 * *_Extract_*, to extract nodes and edges belonging to new or existing categories and relationships, based on one or more source properties.
-* *_Aggregate_*, to gather properties from a node's neighboring nodes or edges, optionally perform a function on those values, and write the result back to the origin node.
+* *_Aggregate_*, to gather properties from a node's neighboring nodes or edges, optionally perform a function on those values, and write the result to the origin node.
 * *_Merge_*, to merge nodes sharing matched properties into a single node.
 * *_Link_*, to connect nodes that share matched property values.
 * *_Shortcut_*, to create a new relationship between nodes that share a common neighbor.

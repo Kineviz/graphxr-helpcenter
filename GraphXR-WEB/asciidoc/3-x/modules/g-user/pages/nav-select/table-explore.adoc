@@ -1,8 +1,8 @@
-= Work with Tables
+= Work with View Tables
 
 The *_Table_* panel displays live searchable tables of the nodes and edges visible on the canvas for each *_Category_* or *_Relationship_*. 
 
-image::/v3/04_06_00_TablePanelCat.png[,720,380,role=text-left]
+image::/v3/04_06_00_40_TablePanelCat.png[,720,380,role=text-left]
 
 In a table you can:
 
@@ -47,13 +47,13 @@ You can now:
 ** Click *_Next_* or *_Previous_* page controls.
 ** Change the number of rows displayed per page.  
 +
-image::/v3/04_06_01_TableViews.png[,520,480,,role=text-left]
+image::/v3/04_06_01_40_TableViews.png[,520,480,,role=text-left]
 +
 ** Use horizontal scroll bars to see all the properties in the table columns.   
 ** Sort column property values in ascending or descending order.
 
 +
-image::/v3/04_06_02_TableColumnSort.png[,420,240,role=text-left]
+image::/v3/04_06_02_40_TableColumnSort.png[,420,240,role=text-left]
 
 === Search Property Values in a Table.
 
@@ -70,7 +70,7 @@ Both searches operate on whatever is already displayed. You can start with one, 
 +
 
 +
-image::/v3/04_06_03_TableFullSearch.png[,520,380,role=text-left]
+image::/v3/04_06_03_40_TableFullSearch.png[,520,380,role=text-left]
 +
 
 +
@@ -80,7 +80,7 @@ The search term is highlighted in yellow wherever it is found in the table rows.
 * For a *column* search, click a column's gray search icon, enter a search term, and click *_Filter Rows_*. 
 
 +
-image::/v3/04_06_04_TableColumnSearchMenu.png[,520,240,role=text-left]
+image::/v3/04_06_04_40_TableColumnSearchMenu.png[,520,240,role=text-left]
 +
 
 +
@@ -88,13 +88,13 @@ A column search term is not highlighted in the table. Instead, when a column sea
 + 
 
 +
-image::/v3/04_06_05_TableColumnSearchApplied.png[,520,180,role=text-left]
+image::/v3/04_06_05_40_TableColumnSearchApplied.png[,520,180,role=text-left]
 +
 
 . The table displays only the rows matching the search. Optionally, click the *_Select_* checkbox in the column heading to keep the table rows selected after you clear search terms. 
 
 +
-image::/v3/04_06_06_TableSearchSelectAll.png[,320,180,role=text-left]
+image::/v3/04_06_06_40_TableSearchSelectAll.png[,320,180,role=text-left]
 +
 
 . To display the entire table again clear the *_Full Search_* bar and/or click the blue icon on column and click *_Reset_*.
@@ -114,7 +114,7 @@ The *_Columns_* pop-up lets you to re-order or hide table columns at any time. T
 . In an open table, click *_Columns_* for the list of available property names. 
 
 +
-image::/v3/04_06_07_TableColumnsPopUp.png[,720,340,role=text-left]
+image::/v3/04_06_07_40_TableColumnsPopUp.png[,720,340,role=text-left]
 +
  
 +
@@ -149,7 +149,7 @@ Renaming a category or relationship in a table immediately changes the label for
 . Open the *_Table_* panel, and on the category or relationship bubble, click the pencil icon. 
 
 +
-image::/v3/04_06_08_TableRenameCat.png[,320,180,role=text-left]
+image::/v3/04_06_08_40_TableRenameCat.png[,320,180,role=text-left]
 +
 
 . Enter the new name, and press _return_.
@@ -158,7 +158,7 @@ image::/v3/04_06_08_TableRenameCat.png[,320,180,role=text-left]
 The new name appears immediately in the *_Table_* panel, legend, and in the *_Project > Category_* or *_Project > Relationship_* tabs. 
 
 +
-image::/v3/04_06_09_TableRenameDone.png[,720,120,role=text-left]
+image::/v3/04_06_09_40_TableRenameDone.png[,720,120,role=text-left]
  
 
 === Rename a Property
@@ -173,7 +173,7 @@ NOTE: The property name is unchanged for data of that category or relationship c
 . Locate the property name, click the settings icon in its column, and select *_Rename_*.
 . Enter the new name in the column heading, and press _return_.
 +
-image::/v3/04_06_10_TableRenameProp.png[,320,180,role=text-left]
+image::/v3/04_06_10_40_TableRenameProp.png[,320,180,role=text-left]
 
 
 === Edit Property Values in a Table
@@ -188,7 +188,7 @@ NOTE: You can also open an *_Information_* window for a single node or edge to a
 . Optionally, search the table, or select a node or edge on the canvas.
 . In the table, click in the appropriate table row and property value cell.
 +
-image::/v3/04_06_11_TableEditPropValue.png[,720,180,role=text-left]
+image::/v3/04_06_11_40_TableEditPropValue.png[,720,180,role=text-left]
 +
 . Enter a new value and press _return_.
 
@@ -206,7 +206,7 @@ NOTE: To add or delete properties from specific nodes or edges, you can also sel
 . Click the column settings icon, and select *_Delete_* from the menu.
 
 +
-image::/v3/04_06_12_TableDelProperty.png[,320,220,role=text-left]
+image::/v3/04_06_12_40_TableDelProperty.png[,320,220,role=text-left]
 +
 
 +
@@ -230,7 +230,7 @@ For a workflow where you need to clear out specific subsets of data temporarily,
 . Open the *_More Actions_* menu and choose *_Delete Selected from Graph_*.
  
 +
-image::/v3/04_06_13_TableDelSelected.png[,720,380,role=text-left]
+image::/v3/04_06_13_40_TableDelSelected.png[,720,380,role=text-left]
 +
 
 +
@@ -262,7 +262,7 @@ In the *_Table_* panel you can combine search and selection options to:
 . Open the *_More Actions_* menu and choose *_Mark Selected in Graph_*.
  
 +
-image::/v3/04_06_14_TableMarkSelected.png[,720,380,role=text-left]
+image::/v3/04_06_14_40_TableMarkSelected.png[,720,380,role=text-left]
 +
 
 +
@@ -297,4 +297,4 @@ NOTE: Hidden data, any properties not currently displayed in the table, and prop
 +
 
 +
-image::/v3/04_06_15_TableCSVExcelExport.png[,520,380,role=text-left]
+image::/v3/04_06_15_40_TableCSVExcelExport.png[,520,380,role=text-left]

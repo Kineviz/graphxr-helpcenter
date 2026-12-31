@@ -2,62 +2,67 @@
 
 The *_Algorithm_* panel provides a library of algorithms widely used to analyze patterns of graph connection. 
 
-image::/v3/07_00_01_AlgorithmPanel.png[,720,380,role=text-left]
+image::/v3/07_01_01_40_AlgorithmPanel.png[,720,380,role=text-left]
 
 For a graph visible on the canvas the options are:
 
 * *_Path Finding_* traces the path between a set of selected start and end nodes,  optionally weighted based on a relationship property. Once traced, you can spotlight the path to tag or save it.
 
-* *_Centrality_*, *_Community_*, and *_SNA_* (Social Network Analysis) algorithms calculate a property and value for each node that measure various aspects of its connectedness or grouping within the graph.  
-
-* In addition to property values an algorithm adds to each node, rapid summaries of results are displayed for the graph as a whole.
+* *_Centrality_*, *_Community_*, and *_SNA_* (Social Network Analysis) algorithms calculate a property and value for each node that measure various aspects of its connectedness or grouping within the graph. In addition to property values an algorithm adds to each node, rapid summaries of results are displayed for the graph as a whole.
 
 NOTE: For an e-book introduction to graph algorithms, how they are calculated, and their uses, see 
 https://neo4j.com/lp/book-graph-algorithms-ms/?utm_source=bing&utm_medium=ppc&utm_campaign=*NA%20-%20Search%20-%20Graph%20Algorithms&utm_adgroup=*NA%20-%20Search%20-%20Graph%20Algorithms%20-%20Graph%20Algorithm&utm_term=graph%20algorithms&msclkid=b90c0620812219ca24845b97d8af0b68%5BGraph[Graph Algorithms: Practical Examples in Apache Spark and Neo4j].
 
 == Path Finding
 
-*_Path Finding_* traces the shortest path between selected start and end nodes. 
-Once a path is traced, you can click *_Spotlight Path_* to display only its nodes and edges.
+With *_Path Finding_* you can trace either the shortest path between selected start and end nodes, or the top 3 shortest paths. Once traced, you can click *_Spotlight Path_* to display only the nodes and edges on the path (or paths).
 
 *To find a path between connected nodes:*
 
 . Open the *_Algorithm_* panel and *_Path Finding_* tab.
-
-. Select one or more starting nodes in the graph, and click *_Add to Start_*.  
-. Now select ending nodes in the graph, and click *_Add to End_*.
-
-+ 
-The selected nodes are listed in *_Start Nodes_* and *_End Nodes_*, respectively.
-+
+. Click either *_Shortest Path_* to return one path, or *_Top 3 Paths_* to return the three shortest paths.
+. Select one or more starting nodes in the graph, and in the *_From_* section, click *_Add  selected_*.  
+. Select ending nodes in the graph, and in the *_To_* section, click *_Add selected_*.
 
 +
 NOTE: With more than ten pairs of nodes selected, an error message advises you to choose fewer nodes. You can click *_Remove Start Node_* or *_Remove End Node_* to delete your current selection and choose other nodes. 
 +
 
-. Optionally, in the *_Weight Property_* menu, choose a property of one of the relationships as a path weighting value. The default is *_Ignore Weight Property_*. Often, the relationships have no properties, so that *_Ignore Weight Property_* is the only choice.
-. Click *_Trace Path_* to display and select the nodes and edges for the shortest path(s) between the start and end nodes.
+. Optionally, further specify the path or paths to be traced as follows:
 
 +
-image::/v3/07_01_01_AlgorithmPath.png[,520,380,role=text-left]
+* In the *_Edge Weight_* menu, choose a property of one of the relationships as a path weighting value. The default is *_None_*.
+* Turn on *_Follow edge direction_* to restrict paths to edges directed away from the *_From_* nodes.
+* In the *_Relationships_* menu, select one or more relationships to be included in the returned paths. The default is _All relationships_. 
++
+
+. Click *_Trace Path_* to display and select the nodes and edges on the path (or paths).
+
++
+image::/v3/07_01_02_40_AlgorithmPath.png[,720,380,role=text-left]
 +
 
 
-. Click *_Spotlight Path_* to display only the nodes and edges in the path. The button  changes to *_Un-spotlight Path_*.
+. If you selected *_Top 3 Paths_*, you can either click to select one of the returned paths, or click *_Select All_*.
 
 +
-image::/v3/07_01_02_AlgorithmPathSpotlight.png[,520,420,role=text-left]
+image::/v3/07_01_03_40_Algorithm3Paths.png[,420,280,role=text-left]
 +
 
-. Click *_Un-spotlight Path_* to deselect the path and return the all the data to the graph. The start and end nodes persist in the *_Path Finding_* tab until you remove them, so you can click *_Trace Path_* again.
 
-NOTE: You can use the canvas right-click menu to find a path with a single start and end node. Select the two nodes, then right-click and select *_Find Path_*. To isolate (i.e. spotlight) the resulting path, you must select *_Inverse_*, then *_Hide Selection_*, after which you can tag the nodes in the path and/or save the view.  
+. Click *_Spotlight_* to display only the nodes and edges in the path or paths. The button  changes to *_Exit spotlight_*.
+
++
+image::/v3/07_01_04_40_AlgorithmPathSpotlight.png[,720,380,role=text-left]
++
+
+. Click *_Exit spotlight_* to return all the data to the graph, with the paths still selected. The start and end nodes persist in the *_Path Finding_* tab until you remove them.
+
+NOTE: You can use the canvas right-click menu to find a path with a single start and end node. Select the two nodes, then right-click and select *_Find Path_*. To isolate (i.e. spotlight) this path, you must select *_Inverse_*, then *_Hide Selection_*, after which you can tag the nodes in the path and/or save the view.  
 
 == Centrality, Community Detection, and SNA Algorithms
 
 *Kineviz* includes a library of commonly used algorithms which calculate measures of connectedness or clustering (both with respect to distance and strength of connection) in multi-dimensional data. There are many such algorithms, and each has its own characteristic behavior and uses.
-
-image::/v3/07_01_03_AlgorithmsCommunity.png[,720,380,role=text-left]
 
 When you run an algorithm:
 
@@ -68,18 +73,20 @@ When you run an algorithm:
 *To run an algorithm:*
 
 . In the *_Algorithm_* panel, click to open the *_Centrality_*, *_Community Detection_*, or *_SNA_* tab.
-. Click the button for the algorithm you want to run, e.g. *_Louvain_*.
+. Select the algorithm you want to run, e.g. *_Louvain_*, and click the *_Run.._* button.
 
 +
-image::/v3/07_01_04_Louvain.png[,720,380,role=text-left]
+image::/v3/07_01_05_40_Louvain.png[,720,380,role=text-left]
 +
 
 +
 A message and summary displays when the calculation is finished. The property and calculated value is added to each node in the graph.
-. Optionally, click to add a color scale to the node property values.
++
+
+. Optionally, click *_Color nodes by result_* or *_Color by community_* to color nodes by the calculated property values.
 
 +
-NOTE: You can also review the property values in a table or information window. 
+NOTE: You can review algorithm property values in a table or information window. 
 
 
 === Algorithms and the Properties Added to Nodes
@@ -173,19 +180,19 @@ Summaries for the visible graph as a whole are displayed at the bottom of the al
 * *_Centrality_* summaries list the top property values for that algorithm.
 
 +
-image::/v3/07_01_05_CentralitySummary.png[,520,380,role=text-left]
+image::/v3/07_01_06_40_CentralitySummary.png[,720,380,role=text-left]
 +
 
 * *_Community_* summaries list of the number of communities found, and the number of nodes in each.
 
 +
-image::/v3/07_01_06_CommunitySummary.png[,520,380,role=text-left]
+image::/v3/07_01_07_40_CommunitySummary.png[,720,380,role=text-left]
 +
 
 * *_SNA_* summaries vary for the different available algorithms. Most also add or update one or more properties on individual nodes. 
 
 +
-image::/v3/07_01_07_SNASummaryAnalyzeNetwork.png[,520,380,role=text-left]
+image::/v3/07_01_08_40_SNASummaryAnalyzeNetwork.png[,340,480,role=text-left]
 
 
 The following table lists the available *_SNA_* summaries and the properties used. 

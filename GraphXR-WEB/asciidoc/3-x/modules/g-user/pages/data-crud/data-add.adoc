@@ -1,118 +1,137 @@
-= Add and Edit Graph Data
+= Add and Edit Nodes and Edges
 
 At any time you can:
 
-* Manually add nodes and edges to the canvas, specifying a new or existing category (or relationship), and new or existing properties. 
+* Add nodes and edges to the canvas, assigning a new or existing category (or relationship) and adding properties and property values. 
 
-image::/v3/05_01_01_AddIcons.png[,720,220,role=text-left]
++
+image::/v3/05_01_01_40_AddIcons.png[,720,220,role=text-left]
++
 
-* Add or edit property values, and delete properties from a node or edge.
- 
+* Edit a node or edge's property values.
 
-image::/v3/05_01_02_AddProperties.png[,420,380,role=text-left]
++ 
+image::/v3/05_01_02_40_AddProperties.png[,420,380,role=text-left]
++
 
-NOTE: Editing properties and their values one node or edge at a time is impractical for large amounts of data. It can be useful for modeling and testing very small amounts of data, or for adding a small number of missing properties and their values. To change existing property names and edit property values for all entities of a category or relationship, you can use an xref:nav-select/table-explore.adoc[*_Enhanced Table_*].   
+* Delete properties from a node or edge.
 
-== Add a node and its properties
+NOTE: Editing property values one node or edge at a time is impractical for large amounts of data. It can be useful for modeling and testing very small amounts of data, or for adding a few missing properties and their values. To change existing property names and edit property values for all entities of a category or relationship, you can use a xref:nav-select/table-explore.adoc[*_Table_*].   
 
-The *_Add Node_* dialog lets you add a new node and its properties directly to the project canvas, one at a time. 
+== Add a Node and its Properties
+
+The *_Add Node_* dialog lets you add a single new node and its properties directly to the project canvas, one at a time. 
 
 NOTE: A node can be added without any properties, to match a situation allowed in Neo4j.
  
 *To add a node and its properties:*
 
-. In the context toolbar, click the *_Add Node_* icon, or right-click and choose  *_Actions > Add Node_*.
+. Click the *_Add Node_* icon in the vertical selection toolbar and click on the canvas where you want to place the node. 
 
-. In the *_Add Node_* dialog, use the dropdown menu to select an existing category for the node, or enter a new category name (e.g. _Pets_).
 +
-image::/v3/05_01_03_AddCategory.png[,420,360,role=text-left]
+NOTE: You can also click the *_Add Node_* icon in the toolbar, or right-click and choose *_Actions > Add Node_*.
+
+. In the *_Add Node_* dialog, use the dropdown menu to either select an existing category for the node, or enter a new category name (e.g. _Pets_).
++
+image::/v3/05_01_03_40_AddCategory.png[,420,360,role=text-left]
 +
 . For a new category, enter each property's key-value pair: a *_Property Name_* (e.g. _petName, etc._), and  its corresponding *_Property Value_* (e.g. _Harry_). To enter multiple values for a property (e.g.more than one _color_ ), enter the first value, press *return* and enter the next one.
 
 +
-image::/v3/05_01_04_AddNodeDialog.png[,380,420,role=text-left]
+image::/v3/05_01_04_40_AddNodeDialog.png[,380,420,role=text-left]
 +
 
 *OR*
  
 +
-For an existing category, optionally enter a *_Property Value_* for each *_Property Name_*, and enter any additional property names and their values. Click the *-* icon next to a property to create a node that includes only the properties you want.
-+
-
-NOTE: The other nodes of an existing category will be updated with any new property names but the values will be null. To enter missing or null values, open an *_Information_* window (*_Ctrl*+*I_*) for a single node of the same category, or an *_Enhanced Table_* for the category.
-
-. Click *_Create_* to create the node.
-
-+
-The new node appears on the canvas. If you created a new category, it appears in the Legend's *_Category_* list. If you used an existing category, the total number of nodes is updated.
+For an existing category, optionally enter a *_Property Value_* for each *_Property Name_*, and enter any additional property names and their values. Click the *trash can* icon next to a property to create a node that does not include that property.
 +
 
 +
-image::/v3/05_01_05_AddedPetNode.png[,420,340,role=text-left]
+NOTE: The other nodes of a category will be updated with the new property names, but the  values will be null. To enter missing property values for numerous nodes (or edges), you can click in the legend, and then open and edit a *_Table_* of the selected entities.
++
+
+. Click *_Create node_* (or *_cmd + return_* to create the node.
+
++
+The new node appears on the canvas. A new category you create appears in the Legend's *_Category_* list. For an existing category, the total number of nodes is updated.
++
+
++
+image::/v3/05_01_05_40_AddedPetNode.png[,420,340,role=text-left]
 
 
-== Add edges and their properties
+== Add Edges and their Properties
 
 In the *_Add Edge_* dialog you can create one or more new edges that connect selected nodes via a new or existing directed relationship. You can add a property and a value to all the edges you create.
 
 *To add directed edges to nodes:*
 
-. Select one or more nodes to be connected to other nodes via a directed relationship.
+. Select one or more nodes to be the source of directed edges to other nodes.
 
-. In the context toolbar, click the *_Add Edge_* icon, or right-click and choose  *_Actions > Add Edge_*.
+. Click the *_Add Edge_* icon in the vertical selection toolkit or context toolbar, or right-click and choose *_Actions > Add Edge_*. 
 
-. In the *_Add Edge_* dialog, either enter the name of a new relationship for to the new edges (e.g. _OWNED_BY_) and press return, or select an existing relationship from the dropdown menu.
-
-+
-image::/v3/05_01_06_AddEdgeNewRel.png[,420,360,role=text-left]
-+
-
-. Click *_as Source_* to list the nodes that will be sources for new edges.
-. Now select one or more target nodes for the edges and click *_as Target_*.
+. In the *_Add Edge_* dialog, either enter the name of a new relationship (e.g. _OWNED_BY_) and press return, or select an existing relationship from the dropdown menu.
 
 +
-If you've set the source and target backwards, click the *_Switch_* button to reverse the two.
+image::/v3/05_01_06_40_AddEdgeNewRel.png[,420,360,role=text-left]
 +
 
 +
-image::/v3/05_01_07_AddEdgeSourceTargetSet.png[,420,360,role=text-left]
+The current selection is listed under *_FROM_* as the source nodes for new edges.
++
+
+. On the canvas, select one or more target nodes for the edges and under *_TO_*, click *_Use selection_*.
+
++
+If you've set the source and target backwards, click the *_Switch From and To_* icon to reverse the two.
++
+
++
+image::/v3/05_01_07_40_AddEdgeSourceTargetSet.png[,420,360,role=text-left]
 +
 
 . Optionally, enter one or more property names and their values. 
-. Click *_Create_*.
+. Click *_Add Edges_*. The button indicates how many edges will be created.
 
 +
-image::/v3/05_01_08_CreateEdges.png[,420,360,role=text-left]
+The new edges appear on the canvas. The legend's *_Relationship_* list is updated.
 +
 
 +
-The new edges appear on the canvas. A new relationship appears in the Legend's *_Relationship_* list. For an existing relationship, the total number of its edges is updated.
-
+image::/v3/05_01_08_40_EdgesCreated.png[,420,360,role=text-left]
++
+ 
 + 
-TIP: If you are creating one or more edges connecting to a single node, you can use an _Easy Edge_ shortcut to open the *_Add Edge_* dialog with the source nodes and target node already set. Select one or more nodes and *_Cmd-drag_* to select a single target node.  Dashed lines appear between the source nodes and the target. The *_Add Edge_* dialog is displayed, and you then finish creating the edges as outlined above. 
+TIP: An *_easy edge_* shortcut lets you select one or more nodes and create the edges connecting to a *single* new or existing node in one step. Select one or more nodes and *_Cmd + drag_* to either select an existing target node (or drop on an empty area of the canvas to create a new node as the target). Dashed lines appear between the source nodes and the target. When creating a new node, the *_Add Node_* dialog appears and you create the new node. The *_Add Edge_* dialog then displays, and you create the edges as outlined above. 
 +
 
 +
-image::/v3/05_01_09_EasyEdge.png[,720,340,role=text-left]
+image::/v3/05_01_09_40_EasyEdge.png[,720,340,role=text-left]
 
-== Edit Properties for a Single Node or Edge  
+== Edit Properties of a Single Node or Edge  
 
-In the information window for a single node or edge, you can: 
+In the information window for nodes or edges, you can: 
 
-* Add one or more new properties using the *_Add Property_* button. 
-* Update a property value 
-* Delete a property and its value using the *_Delete Property_* button.
+* Add one or more new properties to a node or edge using the *_Add Property_* button. 
+* Edit a property value. 
+* Delete a property and its value.
 
-Changes take effect as soon as they are saved, and apply only to a single or edge.
+Changes take effect when saved.
 
-NOTE: You can use an Enhanced Table to xref:./data-delete.adoc[*Delete*] a property and its values from all nodes (or edges) of a category (or relationship).
-
+NOTE: You can use a Table to xref:./data-delete.adoc[*Delete*] a property and its values from all the nodes (or edges) of a category (or relationship) in one step.
 
 === Add Properties to a Node or Edge 
  
 *To add a new property and property value:*
 
-. Select a single node or edge and double click to display its information window.
+. Select one or more nodes or edges, right click and select *_Information_* to display the information window.
+
++
+The *_Information_* window includes each selected node and edge that you can inspect and edit one at a time.    
++
+
+. Click the navigation arrows at the top right of the information window to display the node (or edge) to be edited.
 
 . Click the *_Add Property_* button, and enter a *_Property Name_* (e.g. _alias_) and one or more *_Property Values_* in the provided text fields.
 +
@@ -120,44 +139,67 @@ NOTE: For captions, multiple values separated by a space or comma appear on a si
 +
    
 +
-image::/v3/05_01_10_AddAliases.png[,420,420,role=text-left]
+image::/v3/05_01_10_40_AddAliases.png[,420,420,role=text-left]
 +
 
 . Click *_Save_* to save the new property and property value, or *_Cancel_* to exit without saving.
+
 +
-The information window is updated with the new property and values.
+The information window is updated with the new property and values. Captions displayed on the node are set in the category styling dialog.
 +
-image::/v3/05_01_11_CustomerAliases.png[,420,420,role=text-left]
+
++
+image::/v3/05_01_11_40_CustomerAliasesDone.png[,420,420,role=text-left]
 
 === Edit Property Values of a Node or Edge
 
 *To edit a property value for a node or edge:*
 
-. Select a single node or edge, and double-click to display its information window.
-. Double click a property *_Value_* in the list of properties.
+. Select one or more nodes or edges, right click and select *_Information_* to display the information window.
+
 +
-image::/v3/05_01_12_EditPropertyPet.png[,420,420,role=text-left]
+The *_Information_* window includes each selected node and edge that you can inspect and edit one at a time.    
 +
 
-. Edit the value (or values) in the text field, and either press *return* or click *_Save_* to save and close the information window .
+. Click the navigation arrows at the top right of the information window to display the node (or edge) to be edited.
+. In the list of properties, roll over a property value and click the *_Edit_* (pencil) icon, or simply double click on a property value.
+
++
+image::/v3/05_01_12_40_EditPropertyPet.png[,420,420,role=text-left
++
+
+. Edit the value (or values) in the text field, and either press *return* or click *_Save_* to save and apply the edits.
+
++
+image::/v3/05_01_13_40_EditPropertySave.png[,420,420,role=text-left]
 
 
 === Delete a Property from a Node or Edge
 
 *To delete a property from a node or edge:*
 
-. Select a single node or edge, and double-click to display its information window.
-. Click the *_Delete Property_* button.
+. Select one or more nodes or edges, right click and select *_Information_* to display the information window.
+
+. If you have selected more than one node and/or edge, click the navigation arrows at the top right of the information window to display the node (or edge) to be edited.
+
+. Click the *trash can* icon at the lower right of the information window.
+
 +
-The button turns red, and a red trash can icon appears on every item in the property list. 
+The icon turns red, and a trash can icon appears on every item in the property list. 
 +
-image::/v3/05_01_13_DeletePropertyButton.png[,420,460,role=text-left]
+
 +
-. Click the trash can icon to delete any property from the node or edge.
+image::/v3/05_01_14_40_DeletePropertyActivate.png[,420,460,role=text-left]
 +
-image::/v3/05_01_14_DeletePropertyIcon.png[,420,460,role=text-left]
+
+. Click a property's trash can icon to delete it from the node or edge.
+
 +
-. When you are done, click the  red *_Delete Property_* button to return it to its inactive (gray) status. 
+image::/v3/05_01_15_40_DeletePropertyIcon.png[,420,460,role=text-left]
++
+
+. When you are done, click the red *trash can* icon to return deletion to inactive status. 
 . Double click on empty space to close the information window.
+
 +
 NOTE: You can use *ctrl + Z* to restore deleted properties, even after you close the information window. 

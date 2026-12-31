@@ -1,0 +1,13 @@
+= Classify Graph Data
+
+The *_Classify_* transform provides access to https://jev-ai.org/use-cases/data-matching[TypeSafe *Jev AI*] data matching through its API.
+
+*_Classify_* is useful for AI-enabled evaluation of duplicates and merge candidates as well as many other data screening processes.
+
+image::/v3/06_07_01_40_Classify.png[,520,380,role=text-left]
+
+
+To use *_Classify_*, either:
+
+* An admin can add a *TypeSafe Jev* API key in *_Admin > Connectors_*.
+* You can add your own in *_Settings > Connectors_*.  

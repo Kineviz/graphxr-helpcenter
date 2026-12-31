@@ -1,8 +1,44 @@
-= Aggregate Property values
+= Aggregate Property Values
 
-*_Aggregate_* lets you gather properties from a node's neighboring nodes or edges, optionally perform a function on those values, and write the result back to the origin node. The *_Aggregate_* transform starts from a node, collects neighbors connected by a specific relationship, calculates aggregate property values, and writes them back to the original node as a new property. You can aggregate along a property of neighbor nodes or a property of connecting edges.
+The *_Aggregate_* transform starts from a node, collects neighbors connected by a specific relationship, calculates aggregate property values, and writes them back to the original node as a new property. You can aggregate along a property of neighbor nodes or a property of connecting edges. This enables you to use property values as a measure of how the graph is connected. For example, in a telephone call log, you can aggregate the number of incoming and outgoing calls for a given caller, and write that aggregate value as a property on each caller node.
 
-Use *_Aggregate_* to generate quantitative data relating to how the graph is connected. For example, in a telephone call log, you can aggregate the number of incoming and outgoing calls for a given caller, and write that aggregate value as a property on each caller node.
+== Aggregate connections between nodes
+
+In the following example, we use *_Aggregate_* to add up total transaction amounts for selected online banking accounts.
+
+*To aggregate property values from connected nodes:*
+
+. Select the data on the canvas (or deselect all the data to operate on all nodes of a given category.).
+. Click the *_Transform_* menu and *_Aggregate_* tab.
+. In *_Aggregate To Category_*, select the category of nodes to receive the aggregated values (e.g. _Account_).
+. In *_Aggregate Along_* select the relationship to aggregate along (e.g. _PURCHASED BY_).
+. Choose an appropriate *_Edge direction_* (e.g. _Incoming_, _Outgoing_*, or _Both Directions_).  
+. In *_Property Source_*, select *_Neighbor nodes_* or *_Connected Edges_*, and select the property to be aggregated (e.g _Amount_).
+. In *_Formula_*, choose a preset from the dropdown menu (e.g. _Sum_ , which up the property values for nodes connected through the specified relationship.
+. In the *_New Property_* textbox, enter a descriptive name for the aggregated property value (e.g. _totalAmount_). A preview result is displayed below the new property name.  
+
++
+image::/v3/06_03_01_40_AggregateSetup.png[,720,480,role=text-left]
++
+
++
+A message shows the number of nodes that will receive aggregated values.
++
+
+. Click the *_Run ... _* button. 
+
++
+*_Log_* Error and completion messages appear below the *_Run_* button.
++
+
++
+A new property value is added to the nodes, but the graph on the canvas does not visually change.
++
+
+. To inspect the results, you can open a *_Table_* for the node category and display the new property (e.g. _totalAmount_).
++
+image::/v3/06_03_02_40_AggregateTable.png[,420,480,role=text-left]
+
 
 == Preset formulas for an Aggregate property
 
@@ -11,15 +47,7 @@ Preset formulas for often-used calculations are shown in the following table. Yo
 [cols="1,2,4"]
 |===
 | *Preset* | *Function* | *Format*
-
-| _custom_
-| Editable format
-|
-
-| _take first_
-| Copies the first value of another property.
-| (neighborPropValues) \=> _.size(neighborPropValues) > 0 ? neighborPropValues[0] : null
-
+ 
 | _count_
 | Calculates a value based on number of connections.
 | (neighborPropValues) \=> _.size(neighborPropValues)
@@ -32,49 +60,29 @@ Preset formulas for often-used calculations are shown in the following table. Yo
 | Averages the values of the selected property.
 | (neighborPropValues) \=> _.sumBy(neighborPropValues,d \=> Number(d) \| 0)/(_.size(neighborPropValues) > 0 ? _.size(neighborPropValues) : 1)
 
-| _range_
-| Finds the lowest and highest value of the selected property.
-| (neighborPropValues) \=> `+${_.minBy(neighborPropValues, d => Number(d) \\| 0)} - ${_.maxBy(neighborPropValues, d => Number(d) \\| 0)}+`
+| _min_
+| Finds the minimum value of the selected property.
+| (neighborPropValues) \=> _.minBy(neighborPropValues, d \=> Number(d) \| 0)
 
 | _max_
 | Finds the maximum value of the selected property.
 | `+(neighborPropValues) => _.maxBy(neighborPropValues, d => Number(d) \\| 0)+`
 
-| _min_
-| Finds the minimum value of the selected property.
-| (neighborPropValues) \=> _.minBy(neighborPropValues, d \=> Number(d) \| 0)
+| _range_
+| Finds the lowest and highest value of the selected property.
+| (neighborPropValues) \=> `+${_.minBy(neighborPropValues, d => Number(d) \\| 0)} - ${_.maxBy(neighborPropValues, d => Number(d) \\| 0)}+`
+
+| _take first_
+| Copies the first value of the selected property.
+| (neighborPropValues) \=> _.size(neighborPropValues) > 0 ? neighborPropValues[0] : null
+
+| _concatenate_
+| Adds all values of the selected property, separated by commas.
+|  
+
+| _custom_
+| Editable format
+|
+
 |===
 
-== Aggregate connections between nodes
-
-We can use *_Aggregate_* to add the total number of lines spoken on each Game of Thrones episode to the graph.
-
-NOTE: Examples use the open-source dataset for the HBO Game of Thrones series. A _Lines.csv_ file includes data about the dialog in the show, and an _Episodes.csv_ file includes details about each season and episode. 
-
-We first transform the imported data as follows:
-
-* Use an xref:./tr-fx.adoc[*_f(x)_* transform] to format _seasonEpisode_ property values for the _Episodes_ category, so that they match the _seasonEpisode_ property in _the Lines_ category.
-* Use the xref:./tr-link.adoc[*_Link_* transform] to link lines to their respective episodes through a new _SPOKEN_ON_ relationship.
-
-*To aggregate connections between nodes:*
-
-. Deselect the data on the canvas.
-. Open the *_Transform_* panel and *_Aggregate_* subpanel.
-
-. In *_Aggregate To Category_*, select _Episodes_. +
-. In *_Aggregate Along_* select the _SPOKEN_ON_ relationship. +
-. In *_Property Source_*, we'll click  *_Property from neighbor nodes_* and select the _lineCount_ property.
-. In *_Formula_*, choose the *_Sum_* preset from the dropdown menu.
-. In the *_New Property_* textbox, enter _totalLines_. This is the new aggregate property that will contain the total number of lines of dialog in an episode. A sample result is displayed below the property name.  
-
-+
-image::/v3/06_03_01_AggregateSetup.png[,720,480,role=text-left]
-
-. Click the *_Run_* button, which also shows the number of nodes involved. *_Log_* Error and completion messages appear below the *_Run_* button.
-+
-Since we are just adding a new property to nodes, the graph on the canvas does not visually change.
-+
-
-. To review the new _totalLines_ property, open the *_Table_* panel, click the *Category* subpanel, and select _Episodes_.
-+
-image::/v3/06_03_02_AggregateTable.png[,420,480,role=text-left]

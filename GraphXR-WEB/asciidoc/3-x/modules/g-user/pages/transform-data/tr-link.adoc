@@ -1,4 +1,4 @@
-= Combine data with Link
+= Connect Data with Link
 
 The *_Link_* transform connects nodes with equivalent property values through edges of a new or existing relationship. Properties can be linked even if the property names differ, especially useful for combining data from different sources. *_Link_* can also be used to explicitly draw a connection among nodes within a data set.
 
@@ -33,20 +33,33 @@ NOTE: For easier visualization, the data for each category are arranged using li
 . In *_Choose relationship direction_*, click one of the options: undirected, source to target, or target to source.
 
 +
-image::/v3/06_05_01_LinkSetup.png[,720,420,role=text-left]
+image::/v3/06_05_01_40_LinkSetup.png[,720,420,role=text-left]
 +
 
 . In *_Options_*, select a *_Matching Recipe_*. The default is *_Exact_*.
+
 +
-image::/v3/06_05_02_LinkMatching.png[,380,180,role=text-left]
+image::/v3/06_05_02_40_LinkMatching.png[,380,180,role=text-left]
++
+
 +
 More flexible matching options are *_Case Insensitive_* and *_Custom_*.
 +
 
-. Click the *_Run_* button, which also shows how many nodes are involved. *_Log_* error and completion messages appear below the *_Run_* button.
+. Check the message above the *_Run..._* button to see that the number of nodes being linked is what you expect. 
+. Click the *_Run_* button.
+
++
+NOTE: The *_Run_* button also includes a 3-dot _More Actions_ menu, enabling you to *_Reset_* (i.e. clear) current link options to default values, copy current link options to the clipboard and import options on the clipboard to the panel after the current options have been reset or the panel has been closed and reopened.
++
+
++
+image::/v3/06_05_03_40_LinkMoreActions.png[,380,180,role=text-left]
++
+
 +
 The new SPOKE relationship appears in the legend, and _Characters_ nodes now have new directional SPOKE edges connected to their respective _Lines_ nodes.
 +
 
 +
-image::/v3/06_05_03_LinkLinesDone.png[,720,420,role=text-left]
+image::/v3/06_05_04_40_LinkLinesDone.png[,720,420,role=text-left]

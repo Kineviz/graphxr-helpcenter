@@ -2,13 +2,12 @@
 
 When you open the *_Map_* panel, nodes on the canvas that have latitude and longitude property values automatically drop onto the surface of a 2D world map, rendered within the 3D canvas. 
 
-image::/v3/09_01_01_MapView.png[,720,480,role=text-left]
+image::/v3/09_01_01_40_MapView.png[,720,480,role=text-left]
 
 Nodes with no latitude and longitude coordinates, but connected to those on the map, are displayed above the map. Force-directed layout is the default; geometric layouts are preserved if they have already been applied.
 
-image::/v3/09_01_02_PhotoMap.png[,720,380,role=text-left]
+image::/v3/09_01_02_40_PhotoMap.png[,720,380,role=text-left]
 
-NOTE: When nodes are displayed on a map, the *_Map_* left menu icon is highlighted in green, even if the *_Map_* panel is not open.
 
 == Format for Latitude and Longitude coordinates
 
@@ -33,77 +32,60 @@ TIP: For lat-long data encoded as strings, you can open the *_Transform > f(x)_*
 
 The .KML and .KMZ (https://en.wikipedia.org/wiki/Keyhole_Markup_Language[Keyhole Markup Language/Keyhole Markup Zip]) files used by mapping applications such as Google Earth contain properly encoded coordinates, and you can map these files directly in *Kineviz*.
 
-image::/v3/09_01_03_LatLongKMZ.png[,720,380,role=text-left]
+image::/v3/09_01_03_40_LatLongKMZ.png[,720,380,role=text-left]
 
-== Using the Map Panel
+== Show the Map
 
-The *_Map_* panel includes:
+Opening the *_Map_* panel automatically displays a world map, drops geo-located nodes onto it, and displays connected nodes that do not include lat-long properties above the map.
 
-* *_Show Map_* to re-set the map (for example, after you have zoomed in to selected data, or flown away to a search location).
-* *_Hide Map_* to dismiss the map. The map disappears, but the nodes remain pinned until you release them.
-* *_Search Location_* bar to enter a place name and fly to that location.
+* Click the *_Map_* panel icon to dismiss the panel, but display the map. When nodes are displayed on a map, the *_Map_* left menu icon is highlighted in green, even if the *_Map_* panel is not open.
+
++
+image::/v3/09_01_04_40_MapNoPanel.png[,720,340,role=text-left]
++
+
+* Click the *_Show Map_* button to switch between showing or hiding the initial map. When you turn off *_Show Map_*, the map disappears, but the mapped nodes remain pinned until you release them.
+
++
+image::/v3/09_01_05_40_ShowMapOFF.png[,720,340,role=text-left]
++
+
++
+NOTE: To return a map layout to a force layout, open  *_Map_* panel, turn off *_Show Map_*. Then click *_Un-Pin_* in the toolbar or right-click  and select *_Actions > Release_*.
+
+
+== Adjust Boundaries and Display
+
+To adjust map boundaries and display options, the *_Map_* panel includes:
+
 * *_Map Control_* to reposition the map and adjust its boundaries.
-* *_Setting_* to select a map server, install custom map servers, and set *_Wall_* or *_Floor_* mode and *_Auto Fitting_* options.
+* *_Display_* *_Mode_* selector (*_Wall_* or *_Floor_*).   
+* *_Auto-Fit_* button  
+* *_Map Server_* dropdown menu to select installed map servers. The default options are *_MapBox_*, *_Google_*, and *_Open Street_*. Use server *_Settings_* to add a custom map server and review installed servers.      
 +
-image::/v3/09_01_04_MapPanel.png[,720,340,role=text-left]
-
-=== Show Map and Hide Map
-
-Opening the *_Map_* panel automatically displays a world map, drops geo-located nodes onto its surface, and displays the rest of the connected graph above the map.
-
-* Click *_Hide Map_* to hide the map.
-* Click *_Show Map_* to:
- ** Show the initial map again after using *_Hide Map_*.
- ** Reset the map to its initial position after using *_Search Location_* or *_Map Control_*.
-
-You can click the *_Map_* panel icon to dismiss the panel. This only removes the panel, not the map.  When you are done working with a map, click *_Map_* to open the panel, then click *_Hide Map_*. To return the graph to a force layout, you must then *_Release_* the pinned nodes after hiding the map.
-
-=== Fly to a Search Location
-
-You can fly to any named world location or region on the map by entering its name in the *_Search Location_* bar. There does not need to be any mapped data for that location.
-
-*To fly to a named location:*
-
-. Open the *_Map_* panel.
-. In the *_Search Location_* bar, enter the name of a location (e.g. _United Kingdom_) and click it on the search list.
-+
-The map centers on the named location.
-+
-image::/v3/09_01_05_SearchMap.png[,720,380,role=text-left]
-
-. To reset the map, clear the search by clicking the *_X_* icon in the search bar, then click *_Show Map_*.
+image::/v3/09_01_06_40_MapPanel.png[,420,340,role=text-left]
 
 === Set Map Boundaries
 
-Adjust map boundaries and other settings using the *_Map_* panel's *_Settings_* and *_Map Control_* functions. 
+The initial map displays the entire world unless *_Auto Fit_* is turned on. 
 
-==== Set Map Settings and Servers
+* With *_Auto Fit_* on, map boundaries are automatically based on the lat-long values in the data. However, a larger or a more specific area than the data covers is often desirable.     
 
-In the *_Map_* panel, click *_Setting_* to open the *_Map Setting_* dialog:
-
-* Select or de-select *_Auto Fitting_*, which sets map boundaries according to the lat-long values in the data. This is desirable at first, but de-select it if you want a margin maintained around the data. 
-* Select an installed map server (e.g. MapBox, Google or OpenStreetMap)
-* Add or delete custom map servers.
-* Set *_Wall_* or *_Floor_* mode. *_Wall_* is the default.
-
-+
-image::/v3/09_01_06_MapSetting.png[,420,340,role=text-left]
-
-==== Adjust Boundaries with Map Control
-
-Use *_Map Control_* mode to adjust the map boundary temporarily.
-
-A map initially takes either the entire world, or the locations in the graph data as its boundaries. Wider boundaries than the data provide are often desirable, to display margins or additional areas for which there is no data. 
-
-NOTE: When you click *_Map Control_*, 3D navigation is de-activated.
+* In *_Map Control_* mode, you can set map boundaries independently of the data, and adjust a map boundary at any time.  
 
 *To adjust map boundaries:*
 
-. Open the *_Map_* panel and click *_Map Control_*.
+. Open the *_Map_* panel. 
+. Turn off the *_Auto Fit_* button if it is turned on, to ensure that adjustments you make in map control mode will be retained.
+. Click the *_Map Control_* button to enter map control mode.
+
 +
-The button turns blue, indicating you are in map control mode.
+image::/v3/09_01_07_40_MapControl.png[,420,280,role=text-left]
 +
-image::/v3/09_01_07_MapControl.png[,520,280,role=text-left]
+
++
+NOTE: When you click *_Map Control_*, 3D navigation is de-activated.
++
 
 . Set the map boundaries with the following mouse controls or their equivalent keyboard shortcuts:
 +
@@ -111,47 +93,55 @@ image::/v3/09_01_07_MapControl.png[,520,280,role=text-left]
 * Zoom (*_mouse scroll_* or *_2_*+*_left mouse click_* *drag*)
 +
 
-. Click *_Map Control_* to exit and resume 3D navigation with the adjusted map.
+. Click the *_Map Control_* button to exit and resume 3D navigation with the adjusted map.
 
 +
-TIP: Whenever you click *_Show Map_*, map boundaries are reset to the initial area bounded by the locations in the data. To retain adjusted boundaries you set in *_Map Control_*, re-open the *_Setting_* dialog and de-select *_AutoFitting_*.
+image::/v3/09_01_08_40_MapControlOFF.png[,420,280,role=text-left]
++
 
-== Navigate and Select Data on a Map
++
+TIP: Be sure that *_Auto-Fit_* is off. If it is left on, whenever you click *_Show Map_* map boundaries will be reset to the area bounded by the locations in the data.
+
+
+=== Select a Map Server
+
+*To select an installed map server:*
+
+* In the *_Map_* panel, use the *_Map Server_* dropdown menu to select an installed map server (e.g. *MapBox*, *Google* or *OpenStreetMap*). 
+
++
+image::/v3/09_01_08_40_MapServerMenu.png[,420,340,role=text-left]
+ 
+
+*To install or review map servers:*
+
+. Click the *_Map Server_* settings icon.
+
++
+image::/v3/09_01_09_40_MapSetting.png[,420,340,role=text-left]
++
+
+. In the *_Map Setting_* dialog:
+
++
+* Review currently installed map servers.
+* Click *_Custom Server_* to add a map server. 
++
+
+. Click *_Save_* or *_Cancel_* to return to the *_Map_ panel. 
+
+== Work with a Map Layout
 
 Once nodes are dropped on the map and you have adjusted the boundaries and other settings you can dismiss the *_Map_* panel.
 
-image::/v3/09_01_08_MapCentered.png[,720,280,role=text-left]
+image::/v3/09_01_10_40_MapCentered.png[,720,280,role=text-left]
 
-NOTE: The map persists until you open the *_Map_* panel, and click *_Hide Map_*, and then release its pinned nodes. 
+NOTE: The map persists until you open the *_Map_* panel, and turn off *_Show Map_*. 
 
 You can:
 
-* Use Rotate and Pan to change the 3-dimensional orientation of the map and its data on the canvas. 
+* Use _Rotate_ and _Pan_ to change the 3-dimensional orientation of the map and its data on the canvas. 
 * Use *_Center To_* to center on a single node or selection of nodes, and *_Fly Out_* to view all the mapped data.
-* Select nodes using any selection method, and perform any of the data transformations, editing, and tagging available in the project.
-* Use geometric layouts to organize nodes that are not on the map. Ring and Tree layouts can be especially effective.  
+* Select nodes using any selection method, and perform any data transformations, editing, and/or tagging.
+* Use geometric layouts to organize nodes that are not on the map. *Ring* and *Tree* layouts can be especially effective.  
 * Save mapped data in data views or snapshots.
-
-For example, we want to quickly group locations by region, but the data doesn't include a _region_ property. We'll take a few minutes to attach region tags to our data. 
-
-. Select the nodes for a region, and click *_Tag_* to open the *_Manager Tags_* dialog. 
-. Enter a region name for the tag, and click *_Add Tag_*.
-. Repeat, adding all the region tags needed.
-
-+
-image::/v3/09_01_09_TaggedMapTagMGR.png[,540,320,role=text-left]
-+
-
-. Click *_Save Tags as Property_* to save the tags as a  _graphxrtags_ property, then use the *_Property_* list in the legend to set persistent colors for each value. 
-
-+
-NOTE: You can also set a color and icon in the legend's *_Tags_* lis. If tags aren't saved as a property, they appear as white bubbles in *_Tags_*, but do not appear on the *_Property_* list. 
-+
-
-Here tags have been created to assign regions to groups of nodes. 
-
-+
-image::/v3/09_01_10_TaggedMapTagProps.png[,720,380,role=text-left]
-+
-
-You can use a tag (or its property value) to select nodes by region then click the *_Center To_* icon to zoom in to the center point of your selection on the map.

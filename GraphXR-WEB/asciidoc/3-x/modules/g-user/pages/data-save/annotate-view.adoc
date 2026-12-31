@@ -2,17 +2,17 @@
 
 The *_Annotate_* tool lets you draw directly on the canvas. You can add text comments and questions to a view, and highlight graph elements with colored arrows, circles, node callouts, and process diagrams. 
 
-image::/v3/02_12_00_AnnotateIntro.png[,720,580,role=text-left]
+image::/v3/02_12_00_40_AnnotateIntro.png[,720,580,role=text-left]
 
 Annotations are saved with the view and can be shared with a colleague as a live view or static _.png_ image.
 
 By default, *_Annotate_* opens as an expanded floating toolbar.
 
-image::/v3/02_12_01_AnnotateFloatingPanel.png[,420,480,role=text-left]
+image::/v3/02_12_01_40_AnnotateFloatingPanel.png[,320,480,role=text-left]
 
 NOTE: You can click the minus (-) icon at the top right to collapse the floating toolbar when it is not in use.
 
-image::/v3/02_12_02_AnnotatePanelCollapsed.png[,420,180,role=text-left]
+image::/v3/02_12_02_40_AnnotatePanelCollapsed.png[,320,180,role=text-left]
 
 
 == Set Up an Annotation Workspace
@@ -27,7 +27,7 @@ Optionally, you can save your preferred docked position in a named workspace tha
 . In the *_Annotate_* pane, click the dock icon at the top right, and choose a *_Dock To_* position (e.g *_Right Panel_*)
 
 +
-image::/v3/02_12_03_AnnotateDockMenu.png[,720,680,role=text-left]
+image::/v3/02_12_03_40_AnnotateDockMenu.png[,720,680,role=text-left]
 +
 
 +
@@ -35,7 +35,7 @@ When docked to the right or left, an *_Annotate_* icon is added to the right rai
 +
 
 +
-image::/v3/02_12_04_AnnotateDockedRight.png[,720,680,role=text-left]
+image::/v3/02_12_04_40_AnnotateDockedRight.png[,720,680,role=text-left]
 +
 
 . Click the *_Workspace_* icon above the legend, and select *_Save Workspace As..._*.
@@ -54,7 +54,7 @@ The *_Annotate_* pane toggles between two modes, controlled by the pencil icon a
 
 Annotation toolkit icons are displayed at the top of the pane, along with their keyboard shortcuts and usage tips.
 
-image::/v3/02_12_05_AnnotateToolkit.png[,420,280,role=text-left]
+image::/v3/02_12_05_40_AnnotateToolkit.png[,320,280,role=text-left]
 
 Annotation tools include:
 
@@ -98,13 +98,13 @@ The *_Annotate_* pane opens in *editing* mode.
 . Click and drag to place the annotation on the canvas.
 
 +
-image::/v3/02_12_06_AddShape.png[,720,580,role=text-left]
+image::/v3/02_12_06_40_AddShape.png[,720,580,role=text-left]
 +
  
 . For a text, shape, board, node callout, or title annotation, enter text and then click outside the annotation when you are done. 
 
 +
-image::/v3/02_12_07_AddText.png[,720,280,role=text-left]
+image::/v3/02_12_07_40_AddText.png[,720,280,role=text-left]
 +
 
 . Optionally, duplicate, arrange, or delete annotations as needed:
@@ -116,7 +116,7 @@ image::/v3/02_12_07_AddText.png[,720,280,role=text-left]
 +
 
 +
-image::/v3/02_12_08_AnnotateDuplicateAlign.png[,720,680,role=text-left]
+image::/v3/02_12_08_40_AnnotateDuplicateAlign.png[,720,680,role=text-left]
 +
 
 +
@@ -133,7 +133,7 @@ NOTE: A *_Title_* is in a fixed position, centered under the canvas project/view
 +
 
 +
-image::/v3/02_12_09_AnnotateDisplayScale.png[,720,480,role=text-left]
+image::/v3/02_12_09_40_AnnotateDisplayScale.png[,720,480,role=text-left]
 +
 
 +
@@ -162,7 +162,7 @@ Styling is applied whenever you create an annotation. You can change the styling
 +
 
 +
-image::/v3/02_12_10_AnnotateStyleEdit.png[,520,680,role=text-left]
+image::/v3/02_12_10_40_AnnotateStyleEdit.png[,520,680,role=text-left]
 +
 
 + 
@@ -186,7 +186,7 @@ It can be convenient to see or export the view on the canvas without its annotat
 * In the *_Annotate_* pane, click to deselect *_Show annotations_*.   
 
 + 
-image::/v3/02_12_11_AnnotateShowHide.png[,720,280,role=text-left]
+image::/v3/02_12_11_40_AnnotateShowHide.png[,720,280,role=text-left]
  
 == Export an Annotated View
 
@@ -200,7 +200,7 @@ NOTE: Any view can also be exported from the canvas *_Export_* menu as a _.graph
 . Optionally, click *_Zoom to annotations_* in the *View* section to align annotations and the title on the canvas.
 
 +
-image::/v3/02_12_12_AnnotateExportPNG.png[,320,180,role=text-left]
+image::/v3/02_12_12_40_AnnotateExportPNG.png[,320,180,role=text-left]
 +
 
 . Click either:

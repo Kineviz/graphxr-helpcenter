@@ -1,9 +1,93 @@
 = Reformat with fx 
 
-With graph-based _f(x)_ _functions_ you can calculate values based on existing properties and write the results back to new or existing properties of the source nodes or edges. This capability is similar to _formulas_ in Excel and SQL, and _functions_ in a MapReduce framework.
+With  _f(x)_ transforms you can reformat property values, or calculate values based on existing ones. You can either write the results to a new property or overwrite the original property values. This capability is similar to _formulas_ in Excel and SQL, and _functions_ in a MapReduce framework. 
 
-An _f(x)_ javascript formula is run on the data of a single category or relationship.
-To apply a pre-defined or custom formula, you select existing categories or relationships and their properties, specify the formula, and either write the results to a new property  or overwrite the original property value.
+Use an _f(x)_ preset to change the format of dates or lat-long coordinates, convert strings to numerical values (and vice versa), and more. 
+
+== Run a preset f(x) formula
+
+Formulas apply to one category or relationship at a time. You can run more than one formula at a time on a selection of data.
+
+*To run an f(x) formula:*
+
+. Open the *_Transform_* panel and *_f(x)_* tab.
+. Under *_Select Target_*, choose a _Category_ or _Relationship_ from the dropdown menu.  
+
++
+NOTE: If you select nodes or edges on the canvas, a transform operates only on that data. With no data selected, all the data for the chosen category or relationship will be transformed. 
++
+
+. Under *_Select Properties_* choose the property value to transform (e.g. _LastName_), or click the *_+_* icon in the table of properties below the dropdown to select it. A preview shows existing values and their data formats.
+. Choose a preset formula from the dropdown menu, in this case, *_toUpperCase_* to convert the text in the _LastName_ property to all upper case.
++
+image::/v3/06_01_01_40_FxPresetStart.png[,520,680,role=text-left]
++
+
+. Under *_New Property Name_*, enter a descriptive name for the new property (e.g. _lastNameUC_). If you don't enter a name, the default transform simply adds the preset name (or for a _*Custom_* formula, _new_) to the existing property name. 
+
++
+NOTE: It is usually best to create a new property for transformed data. However, you can enter the selected property name to overwrite its existing property values if desired.
++
+
+. Check the preview values for the formula (displayed beneath the *_Selected Property_* and *_New Property Name_*, respectively) to see that the formula returns the values you expect. If the input property value is invalid for a selected formula, a brief description of the problem is displayed.
+
++
+At this point you could:
++
+
++
+*  Add more formulas (for example to transform other property values in the selected Category or Relationship). 
+* Delete a formula by clicking its *Trash can* icon.
++
+
+. Scroll to the bottom of the panel to run the transform. In the message above the run button, check that the number of nodes (or edges) is what you expect.
+. Click the *_Run..._* button to create the new property and calculate its values.    
+
++
+The new property name is added to the category or relationship. The property name and its value is added to each node (or edge) that supplies valid input. *_Log_* status messages appear below the run button.
++
+
+. To inspect the new property and its values, open the *_Table_* panel and under *_Category_* or *_Relationship_*, click to show the table. Or, select the transformed nodes (or edges), and open an *_Information_* window.
+
+== Run a Custom f(x) formula
+
+Custom formulas enable you to enter javascript functions to combine multiple properties into a single property, and handle many other complex data conversions.
+
+Supported libraries are https://lodash.com/docs[_Lodash.js_] and https://momentjs.com/docs/[_Moment.js_].
+
+*To run a custom formula to create a new property:*
+
+. Open the *_Transform_* panel and *_f(x)_* tab.
++ 
+In this example, we use a custom formula on the nodes of a _Customer_ category to combine  _FirstName_ and _LastName_ property values to create a new _fullName_ property.
++
+
+. In the *_Select Target_* section, click *_Category_* and select _Customer_ from the dropdown menu.
+
+. In *_Select Properties_* choose a property (e.g. _FirstName_) from the dropdown menu, or click its name in the preview list. This copies it to the *_Configure Transformations_* section.  
+. In *_Configure Transformations_*, open the *_Input formula_* menu, select *_Custom_* , and enter the following javascript formula:
++
+----
+(propVal, props) => !props['FirstName'] ? propVal : `${props['FirstName']} ${props['LastName']}`
+----
++
+
++
+If there is a problem with the formula or the source data, a brief message appears under the property name (for example, "Invalid input").
++
+
+. In the *_New Property Name_* textbox, enter the new property name (e.g. _fullName_).
+
++ 
+image::/v3/06_01_02_40_CustomFxSetup.png[,720,480,role=text-left]
++
+
+. Scroll to the bottom of the panel to run the transform. Click  the run button to create the new custom property values.    
++
+The new property is added to the selected category and the name and calculated value will be added to each node that includes valid input, and *_Log_* status messages appear below the run button.
++
+
+. To inspect the new property and its values, open the *_Table_* panel and under *_Category_* or *_Relationship_*, click to show the table. Or, select the transformed nodes (or edges), and open an *_Information_* window.
 
 == f(x) Preset formulas
 
@@ -43,100 +127,14 @@ a weekday (e.g. _Monday_)
 | Custom date format _DD/MM/YYYY_ \=> a _YYYY-MM-DD HH:mm:ss_ timestamp
 | (propVal,props) \=> moment(propVal, "MM/DD/YYYY").format('YYYY-MM-DD HH:mm:ss')
 
+| _toUpperCase_
+| Text String \=> upper case text string
+| 
+
+| _toLowerCase_
+| Text String \=> lower case text string
+| 
+
+
 |===
 
-
-== Run a preset f(x) formula
-
-Formulas apply to one category or relationship at a time. You can run more than one formula at a time on a selection of data. In the following example we'll use the *_toString_* preset to transform data from numerical values to a string.
-
-*To run a preset formula:*
-
-. Open the *_Transform_* panel and *_f(x)_* tab.
-. Under *_Select Target_*, choose a _Category_ or _Relationship_ from the dropdown menu.  
-
-+
-NOTE: All the data for the chosen category or relationship will be transformed unless you explicitly select data to be transformed. If you select nodes or edges on the canvas, the transform operates only on that data. You might do this to test your transform with a subset of the data for the selected category or relationship. 
-+
-
-. Under *_Select Properties_* choose the property value to transform (e.g. _Score_), or click the *_+_* icon in the table of properties below the dropdown to select it. A preview shows existing values and their data formats.
-. Choose a preset formula from the dropdown menu, in this case, *_toString_* to convert the numerical values in the _Score_ property to text strings.
-+
-image::/v3/06_01_01_FxPresetStart.png[,520,680,role=text-left]
-+
-
-. Enter a descriptive name for the new property (e.g. _scoreString_). If you don't enter a name, the default transform simply adds _new_ to the existing *_Selected Property_* name. 
-
-+
-image::/v3/06_01_02_FxPresetToString.png[,520,680,role=text-left]
-+
-
-+
-NOTE: You can enter the source property name to overwrite the existing property values, and this may be useful in some cases. However, it is usually best to create a new property. 
-+
-
-. Check the sample  output property values for the formula (displayed beneath the *_Selected Property_* and *_New Property Name_*, respectively) to see that the formula returns values you expect.
-+
-
-+
-NOTE: If the input property value is invalid for a selected formula, a brief description of the problem is displayed.
-+
-
-+
-* In this example, we'll run just one formula. At this point we could:
-**  Add more formulas (for example to transform other property values in the selected Category or Relationship). 
-** Delete a formula by clicking its *Trash can* icon.
-+
-
-. Scroll to the bottom of the panel to run the transform. On the run button, check that the number of nodes (or edges) is what you expect. Then click the button to create the new property and calculate its values.    
-+
-The new property is added to the category or relationship. The property name and calculated value is added to each node (or edge) that supplies valid input. *_Log_* status messages appear below the run button.
-+
-
-+
-image::/v3/06_01_03_FxPresetToStringDone.png[,720,720,role=text-left]
-+
-
-. To inspect the new property and its values, open the *_Table_* panel and under *_Category_* or *_Relationship_*, click to show the table. You can also review the new property in an information panel for a node or edge.
-
-== Run a Custom f(x) formula
-
-Custom formulas enable you to enter javascript functions to combine multiple properties into a single property, and handle many other complex data conversions.
-
-Supported libraries are https://lodash.com/docs[_Lodash.js_] and https://momentjs.com/docs/[_Moment.js_].
-
-*To run a custom formula to create a new property:*
-
-. Open the *_Transform_* panel and *_f(x)_* tab.
-+ 
-In this example, we use a custom formula on the nodes of an _Officer_ category to combine first _name_  and  _surname_ property values to create a new _fullName_ property.
-+
-
-. In the *_Select Target_* section, we click *_Category_* and select _Officer_ from the dropdown menu.
-
-. In *_Select Properties_* choose a property (e.g. _name_) from the dropdown menu, or click its name in the preview list. This copies it to the *_Configure Transformations_* section.  
-. In *_Configure Transformations_* we open the *_Input formula_* menu, select *_Custom_* , and enter the following javascript formula:
-+
-----
-(propVal, props) => !props['name'] ? propVal : `${props['name']} ${props['surname']}`
-----
-+
-
-+
-If there is a problem with the formula or the source data, a brief message appears under the property name (for example, "Invalid input").
-+
-
-. In the *_New Property Name_* textbox, enter the new property name (e.g. _fullName_).
-
-+ 
-image::/v3/06_01_04_CustomFxSetup.png[,720,480,role=text-left]
-+
-
-. Scroll to the bottom of the panel to run the transform. Click  the run button to create the new custom property values.    
-+
-The new property is added to the selected category and the name and calculated value will be added to each node that includes valid input, and *_Log_* status messages appear below the run button.
-+
-image::/v3/06_01_05_CustomFxDone.png[,720,720,role=text-left]
-+
-
-. To inspect the new property and its values, open the *_Table_* panel and select the category (or relationship). You can also see the new property in a node's information panel.

@@ -1,8 +1,8 @@
-= Simplify patterns with Shortcut
+= Simplify Patterns with Shortcut
 
 The _Shortcut_ transform connects two nodes that share a common neighbor with a new edge, and in the process creates a new relationship. The source pattern remains, but it can be hidden or deleted. This enables you to simplify a graph without merging nodes.
 
-image::/v3/06_06_00_ShortcutSubpanelPattern.png[,420,720,role=text-left]
+image::/v3/06_06_01_40_ShortcutPattern.png[,420,720,role=text-left]
 
 For a pattern:
 
@@ -18,12 +18,92 @@ a new shortcut pattern is created:
 
 Optionally, you can add properties to the new shortcut relationship to include key information from the original pattern:
 
-image::/v3/06_06_01_ShortcutPropertyOptions.png[,420,280,role=text-left]
+image::/v3/06_06_02_40_ShortcutPropertyOptions.png[,420,280,role=text-left]
 
 * *_Count paths and store count on relationship_* adds a new property showing how many edges were shortcut.
-* *_Add a center node property to the new relationship_* lets you create a new property and select a preset or custom formula to compute its values, based on a property available on the center category (*_B_*) nodes.  
+* *_Add a center node property to the new relationship_* lets you create a new property and select a preset or custom formula to compute its values, based on a property available on the center category (*_B_*) nodes. 
 
-== Formulas for properties added to a Shortcut relationship
++
+NOTE: Presets use the current selections for center node and property, and a standard preset calculation. You can edit the selected formula if you want the result calculated differently (for example, to exclude outliers or to be returned in a different format). Editing a preset automatically turns it into a _custom_ formula.    
+ 
+
+== Create a Shortcut
+
+Using the graph pattern for photo assets illustrated above as an example, we can   shortcut the _Photos_ category to connect _Authors_  directly to the _Locations_ where they took an image through a new _WORKED_AT_ relationship.
+
+*To create a shortcut:*
+
+. Open the *_Transform_* panel and *_Shortcut_* subpanel.
+
++
+The graphic at the top shows a starting pattern which is updated as you enter the required shortcut details.
++
+
+. In *_Match_*, select the details for the shortcut pattern from the dropdown menus: 
+* *_R1_* (Relationship 1): select _TAKEN_BY_ and its relationship direction. 
+* *_(B)_* (Center Category): select _Photos_. 
+* *_R2_* (Relationship 2): select _TAKEN_AT_ and its relationship direction. 
+
+. In *_Create_*, enter the name for the new shortcut relationship *_R3_*: enter _WORKED_AT_.
+
+. Under *_Options_*:  
++
+* Click *_Count paths and store count on relationship_* to add a new property showing how many edges were shortcut. The default _pathCount_ property on the new (_WORKED_AT)_ edges counts how many _Photos_ were taken by an _Author_ at a particular _Location_. Optionally, you can edit the default property name. 
+* Click *_Add a center node property to the new relationship_*, then:
+** Select one or more properties from the dropdown menu and optionally, edit the property name for the new computed property.
+** Select the preset or custom formula used to compute the value of the new property.
++ 
+
++
+We'll add an average rating for _Photos_ taken at each _Location_ to each _WORKED_AT_ edge, select the _Rating_ property from the dropdown menu, select the _average_ preset from the dropdown menu, and leave the default property name as _averageRating_. 
++
+
++
+image::/v3/06_06_03_40_ShortcutSetupDone.png[,420,620,role=text-left]
++
+
+. Check the message above the *_Run..._* button to see that the number of nodes in the shortcut is as expected. 
+. Click the *_Run_* button. *_Logs_* below the *_Run_* button show progress and error messages.
+
++
+image::/v3/06_06_04_40_ShortcutRun.png[,420,380,role=text-left]
++ 
+
++
+NOTE: The *_Run_* button also includes a 3-dot _More Actions_ menu, enabling you to *_Reset_* (i.e. clear) current options to default values, copy current options to the clipboard and import options on the clipboard to the panel after the current ones have been reset or the panel is closed and reopened.
++
+
++ 
+The new shortcut edges are added to the graph on the canvas. The source pattern is still present (in this example, the _Photos_ nodes and their _TAKEN_AT_ and _TAKEN_BY_ edges).
++
+
++
+image::/v3/06_06_05_40_ShortcutNewEdges.png[,720,420,role=text-left]
++ 
+
+. To see only new *_Author > WORKED_AT > Location_* pattern, go to the legend and the central category (e.g. _Photos_) and click its *_Hide_* icon. 
+
++
+image::/v3/06_06_06_40_ShortcutHidePhotos.png[,420,420,role=text-left]
++
+
++
+_Photos_ nodes and their TAKEN_AT and TAKEN_BY relationships are hidden and grayed out in the legend.
++
+   
++
+image::/v3/06_06_07_40_ShortcutNewPatternOnly.png[,520,420,role=text-left]
++
+
++
+NOTE: If the shortcut pattern is what you want to keep, you can select and delete the central nodes and their relationships. 
++
+
+. To see the properties added to the new edges, display an info panel or open a table of the edges for the new relationship (e.g. _WORKED_AT_).
++
+image::/v3/06_06_08_40_ShortcutPropsInfo.png[,520,420,role=text-left]
+
+== Formulas for Properties added to a Shortcut Relationship
 
 [cols="1,2,4"]
 |===
@@ -61,75 +141,3 @@ image::/v3/06_06_01_ShortcutPropertyOptions.png[,420,280,role=text-left]
 | Finds the minimum value of the selected property.
 | (centerNodePropValues) \=> _.minBy(centerNodePropValues, d \=> Number(d) \| 0)
 |===
-
-== Create a Shortcut
-
-Using the graph pattern for photo assets illustrated above as an example, we can   shortcut the _Photos_ category to connect _Authors_  directly to the _Locations_ where they took an image through a new _WORKED_AT_ relationship.
-
-*To create a shortcut:*
-
-. Open the *_Transform_* panel and *_Shortcut_* subpanel.
-
-+
-The graphic at the top shows a starting pattern which is updated as you enter the required shortcut details.
-+
-
-. In *_Match_*, select the details for the shortcut pattern from the dropdown menus: 
-* *_R1_* (Relationship 1): select _TAKEN_BY_ and its relationship direction. 
-* *_(B)_* (Center Category): select _Photos_. 
-* *_R2_* (Relationship 2): select _TAKEN_AT_ and its relationship direction. 
-
-. In *_Create_*, enter the name for the new shortcut relationship *_R3_*: enter _WORKED_AT_.
-
-+
-image::/v3/06_06_02_ShortcutMatchCreate.png[,420,520,role=text-left]
-+
-
-. In *_Options_* you can:  
-+
-* Click *_Count paths and store count on relationship_* to add a new property showing how many edges were shortcut. Here, the default _pathCount_ property on the new (_WORKED_AT)_ edges indicates how many _Photos_ were taken by an _Author_ at a particular _Location_. Optionally, you can edit the default property name to make it more descriptive. 
-
-* Click *_Add a center node property to the new relationship_*, then:
-** Select one or more properties from the dropdown menu and optionally, edit the property name for the new computed property.
-** Select the preset or custom formula used to compute the value of the new property.
-+ 
-
-+
-NOTE: Presets use the current selections for center node and property, and a standard preset calculation. You can click *_Edit formula_* to open a text box to edit the selected formula, but you don't need to unless you want the result calculated differently (for example, to exclude outliers) or returned in a different format. Editing a preset automatically turns it into a _custom_ formula.    
-+
-
-+
-For example, to add an average rating for _Photos_ taken at each _Location_ to each _WORKED_AT_ edge, we select the _Rating_ property from the dropdown menu, select the _average_ preset from the dropdown menu, and leave the default property name as _averageRating_. 
-+ 
-
-+
-image::/v3/06_06_03_ShortcutOptionsRun.png[,420,520,role=text-left]
-+
-
-. Click the *_Run_* button at the bottom of the subpanel. It shows the number of nodes involved. *_Logs_* below the *_Run_* button show progress and error messages.
-
-+ 
-The new shortcut edges are added to the graph on the canvas. The source pattern is still present (in this example, the _Photos_ nodes and their _TAKEN_AT_ and _TAKEN_BY_ edges).
-+
-
-+
-image::/v3/06_06_04_ShortcutNewEdges.png[,720,420,role=text-left]
-+ 
-
-. Click the central category (e.g. _Photos_) on the legend to select and hide (right-click *_Actions>Hide_* or *_Hide Selected_* on the toolbar) or delete the nodes (right-click  *_Delete_*, *_Delete_* on the toolbar, or *_del_* or *_backspace_* key). 
-
-+
-image::/v3/06_06_05_ShortcutHidePhotos.png[,420,380,role=text-left]
-+
-
-+
-The source pattern (nodes and the connected edges) is now hidden (or deleted). 
-+
-
-+
-image::/v3/06_06_06_ShortcutOnly.png[,420,420,role=text-left]
-+
-
-. To see the properties added to the new edges, display an info panel or quick info rollover for an edge, or open a table of the edges for the new relationship (e.g. _WORKED_AT_).
-+
-image::/v3/06_06_07_ShortcutRelPropsInfo.png[,420,420,role=text-left]

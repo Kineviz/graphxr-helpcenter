@@ -1,75 +1,61 @@
-= Merge graph data
+= Merge Graph Data
 
-The *_Merge_* transform lets you combine
-
-* nodes of a single category, or 
-* edges of a single relationship 
-
-based on one or more of its properties. This is useful for simplifying a graph quickly.  
+The *_Merge_* transform lets you combine nodes of a single category, or edges of a single relationship based on one or more of its properties. This is useful for simplifying a graph quickly.  
 
 You can also perform a quick merge on any selection of nodes via the right-click *_Actions > Merge_* menu.
 
-IMPORTANT: You can immediately *_Undo_* (*ctrl + Z_*) a *_Merge_* transform. For merging modes of the same category, using the transform is a safer option than the right-click quick merge.   
+IMPORTANT: You can immediately *_Undo_* (*ctrl + Z_*) a *_Merge_* transform. For merging modes of the same category, using the transform is a safer option than right-click *_Merge_*.   
 
-== Use the Merge transform
+== Merge Nodes or Edges
 
-The *_Merge_* transform can be used to combine duplicated nodes of the same category. 
+With the *_Merge_* transform, you can to combine nodes or edges of the same category or relationship, based on one or more unique property values.  
 
-*To merge selected nodes of a single category:*
+*To merge selected nodes or edges:*
 
-. Select nodes of a single category that you want to merge.
+. Save a view of the starting graph if you may want to return to it later. 
+. Select nodes or edges of a single category or relationship that you want to merge, or deselect all nodes and edges to merge all entities of a selected category or relationship.
 . Open the *_Transform_* panel and *_Merge_* subpanel.
-. In *_Choose Merge Type_*, click *_Category_* or *_Relationship_*. 
-. Select the Category or Relationship to merge from the dropdown menu. 
+. In *_Choose merge type_*, click *_Category_* or *_Relationship_*. 
+. Select a Category (or Relationship) from the dropdown menu. 
 . In *_Select Property_*, select one or more key properties for the merge.
 . In *_Options_*, select the *_Clear Unselected Property_* checkbox.
-
 +
-image::/v3/06_04_01_MergeCatSetup.png[,520,540,role=text-left]
-+
-
-+
-NOTE: A merged node will preserve only one of the values for each property from its source nodes. This preserved property _value_ is usually meaningless and should be cleared.
-+
-
-. In the *_Run _* button, see that the number of nodes is what you expect, then click to run the merge.
-
-
-+
-If you didn't select any properties, a *_Warning_* displays, alerting you that all the selected nodes will be merged into one.
+NOTE: A merged node will preserve only one of the values for each property from its source nodes. These preserved property values are usually meaningless and should be cleared.
 +
 
 +
-image::/v3/05_02_07_MergeNodesWarning.png[,340,180,role=text-left]
+image::/v3/06_04_01_40_MergeCatSetup.png[,520,540,role=text-left]
 +
 
-. Click *_Proceed_* to merge the nodes, or *_Cancel_* to exit without merging.
+. In the message above the *_Run_* button, see that the number of nodes is what you expect.
+. Click to  *_Run..._* to run the merge. The *_Log_* beneath the *_Run_* button displays  status and any error messages.
 
++
+NOTE: If you didn't select any properties, a *_Warning_* alerts you that all the selected nodes will be merged into one. Click *_Proceed_* to merge the nodes, or *_Cancel_* to exit without merging.
 +
 
 +
-The *_Log_* beneath the *_Run_* button displays error and status messages.
- 
+The example merges _Book_ nodes into one of the print _forms_ in the bestseller list.  
++
 
-== Use Quick Merge 
++
+image::/v3/06_04_02_40_MergeBookFormatDone.png[,520,540,role=text-left]
 
-The quick merge option is designed to either 
+== Quick Merge Nodes
+
+The quick merge option is designed to either: 
 
 * combine duplicated nodes, or 
 * collect property information that's in two separate nodes onto a single node.
  
 Often this involves merging two nodes, but any number of nodes you select (*of any category*) will be merged into one. 
 
-WARNING: Quick merge available in *_Actions > Merge_* cannot be undone. Also, any selection of nodes (of any category) will be merged into one node. If you select nodes by mistake, the properties of the merged node may not be what you expect. Before using quick merge, either save a data *_View_* or *_Export_* a .graphxr file to your loacal system so that you can undo a mistaken merge.
+WARNING: Quick merge available in *_Actions > Merge_* cannot be undone. Also, any selection of nodes (of any category) will be merged into one node. If you select nodes by mistake, the properties of the merged node may not be what you expect. Before using quick merge, either save a data *_View_* or *_Export_* a _.graphxr_ file to your local system so that you can undo a mistaken merge.
   
 *To quick-merge selected nodes:*
 
 . Select nodes using any selection method.
 . Right-click and choose *_Actions > Merge_*. 
-
-+
-image::/v3/05_02_05_ActionsQuickMerge.png[,420,540,role=text-left]
-+
 
 +
 The selected nodes are merged into a single node.  

@@ -5,7 +5,7 @@ You can delete data at any time:
 * Delete selected nodes and edges from the canvas.
 * Delete a property and its values from the nodes (or edges) of a category (or relationship).
 * Clear all data from the project, including any hidden data.
-* Clean unused category and relationship labels from the *_Project_* panel's *_Category_* and *_Relationship_* subpanels.
+* Clean unused category and relationship labels from the *_Project_* panel's *_Category_* and *_Relationship_* subpanels and legend lists.
 
 Data is deleted from the project canvas, not from saved views or the connected internal or external database. 
 
@@ -13,10 +13,11 @@ Data is deleted from the project canvas, not from saved views or the connected i
 
 *To delete a data selection:*
 
-. Select data using any method.
-. Select *_Delete_* (trash can icon) on the toolbar or the right-click menu (or press *_del_* or *_backspace_*).
+. Select nodes and/or edges on the canvas using any method.
+. In the toolbar *_Remove_* section, click the *_Delete_* (trash can icon), or  right-click and select *_Delete_*, or press *_del_* or *_backspace_*.
+
 +
-image::/v3/05_20_01_ToolbarDeleteIcon.png[,720,340,role=text-left]
+image::/v3/05_04_01_40_ToolbarDeleteIcon.png[,720,340,role=text-left]
 
 TIP: Use *_Ctrl_*+*_Z_* to immediately undo a *_Delete_* or *_Clear_* action.
 
@@ -24,74 +25,63 @@ TIP: Use *_Ctrl_*+*_Z_* to immediately undo a *_Delete_* or *_Clear_* action.
 
 *To clear all data from a project:*
 
-* Click the *_Clear_* toolbar icon (*_Ctrl_* + *_Shift_* + *_C_*).
+. Double-click in an empty are of the canvas to deselect all data.
+. In the toolbar *_Remove_* section, click the *_Clear_* icon (*_Ctrl_* + *_Shift_* + *_C_*).
 +
-image::/v3/05_20_02_ToolbarClearIcon.png[,720,340,role=text-left]
+image::/v3/05_04_01_40_ToolbarDeleteIcon.png[,720,340,role=text-left]
 
 TIP: Use *_Ctrl_*+*_Z_* to immediately undo a *_Delete_* or *_Clear_* action.
 
 == Delete a Property
 
-In an Enhanced Table you can delete any property and its values from all the nodes (or edges) of a category (or relationship).
+You can open a *_Table_* to delete any property and its values from all the nodes (or edges) of a category (or relationship).
 
 *To delete a property:*
 
 . Deselect all the data on the canvas.
-. Open the *_Table_* panel, and  the *_Category_* or *_Relationship_* subpanel.
-. Click to select the category (or relationship) that includes the property you want to delete.
+. Open the *_Table_* panel, and the *_Category_* or *_Relationship_* subpanel.
+. Click to select the category (or relationship) with the property you want to delete.
 
 +
-image::/v3/05_19_01_PropDeleteTable.png[,520,340,role=text-left]
+image::/v3/05_04_02_40_PropDeleteTable.png[,520,340,role=text-left]
 +
 
-. Click *_Enhanced Table_* to open the editable table.
 . Click the settings icon next to the property name, and select *_Delete_*.
 
 +
-image::/v3/05_19_02_PropDeleteEnhanced.png[,520,340,role=text-left]
-+
-
-+
-The property column is removed.
-+
-
-+
-image::/v3/05_19_03_PropDeleted.png[,520,340,role=text-left]
-+
-
-. Click the *X* in the upper right corner to close the *_Enhanced Table_*.
-
-+ 
-The property and its values are now deleted from the basic table, and no longer appear in information panels, style setting dialogs, or the property lists in the *_Projects_* panel.
-
-+
-image::/v3/05_19_04_PropDeletedBasicTable.png[,520,340,role=text-left]
+The property column and its values are deleted from the table and the property no longer appears in the information window, style setting dialog, or property lists in the *_Projects_* panel.
 
 
 == Clean Unused Labels
 
-When you delete data or clear the graph, the data model and its metadata persists. This means that the *_Categories_* and *_Relationships_* subpanels in the *_Project_* panel retain category and relationship labels even when no entities of that type remain in the project.
+When you delete data or clear the canvas, the data model and its metadata persists. This means that the *_Categories_* and *_Relationships_* subpanels in the *_Project_* panel retain category and relationship labels even when no entities of that type remain. 
 
 To clean out unused labels you can: 
  
 * Use the *_Clean_* button that appears when a category or relationship is unused, or
-* Use the *_Clean Unused Config for Categories/Relationships_* button in the *_Settings_* panel to remove all unused labels in one step. 
+* Use the *_Clean Unused Config_* button in the *_Categories_* or *_Relationships_* panels, or in the *_Settings > Maintenance_* panel, to remove unused labels in one step. 
+
++
+NOTE: If data for a category or relationship is saved to the internal KoreDB database, the *_Clean_* button does not appear, and *_Clean Unused Config_* does not remove the category or relationship, even if no nodes or edges of that type are currently on the canvas. 
+
 
 === Clean an unused label
 
 *To remove a single unused entity label:*
 
 . Open the *_Project_* panel and *_Category_* or *_Relationship_* subpanel, and click an unused label.
+
 +
-image::/v3/05_20_03_CleanSingle.png[,520,220,role=text-left]
+image::/v3/05_04_03_40_CleanSingle.png[,520,220,role=text-left]
 +
 . Click its *_Clean_* button.
 
 +
 A *_Warning_* message asks you to confirm removal of the metadata for the entity.
++
 
 +
-image::/v3/05_20_04_CleanWarning.png[,520,220,role=text-left]
+image::/v3/05_04_04_40_CleanWarning.png[,420,220,role=text-left]
 +
 . Click *_OK_* to confirm. 
 +
@@ -101,17 +91,26 @@ The unused label disappears from the *_Category_* or *_Relationship_* subpanel.
 
 *To clean all unused entity labels:*
 
-. Open the *_Project_* panel and *_Settings_* subpanel, and click the *_Advanced Settings_* dropdown arrow.
-. Scroll to the bottom of the panel, and click *_Clean Unused Config for Categories/Relationships_*.
+. Open the *_Project_* panel and *_Settings_* subpanel.
+. Select *_Maintenance_* and click *_Clean UnusedConfig_*. 
+
 +
-image::/v3/05_20_05_CleanAllUnused.png[,520,220,role=text-left]
+image::/v3/05_04_05_40_CleanAllUnused.png[,520,220,role=text-left]
 +
 
 +
-A message indicates successful removal of the unused labels.
+A message indicates successful removal of the unused labels. Unused categories and relationships are removed from the *_Project > Category_* and *_Relationship_* subpanels, unless data with those labels has been saved to the internal KoreDB database.
 +
 
-. Re-open the *_Category_* and *_Relationship_* panels to see that the only remaining labels are for nodes and edges currently on the canvas. 
+. Re-open the *_Category_* and *_Relationship_* panels to see that the only remaining labels are for nodes and edges currently on the canvas or in the internal KoreDB database. 
+
++
+image::/v3/05_04_06_40_CleanAllUnusedDone.png[,520,220,role=text-left]
++
+
++
+NOTE: *_Clean Unused Config_* is also available in *_Category_* and *_Relationship_* subpanels, meaning that you can apply it separately to categories or relationships.  
+
 
 == Empty or delete a project's internal database
 
@@ -119,6 +118,6 @@ In some situations, you may want to empty a project's internal database, for exa
 
 You can also delete a project's connected internal database – a more extreme action. You might do this for a project where you want the saved views to persist, but not the data in the internal database.   
 
-NOTE: For details, see xref:data-manage-datastore.adoc[*_Manage the Data Store_*]. Also note that access to the *_Project > Data Store_* subpanel is controlled through the project's  xref:graphxr-start/project-ui-config.adoc[*_UI Configuration_*].   
+NOTE: See xref:data-manage-datastore.adoc[*_Manage the Data Store_*]. Access to the *_Project > Data Store_* subpanel is controlled through the project's  xref:graphxr-start/project-ui-config.adoc[*_UI Configuration_*].   
  
  
