@@ -528,6 +528,15 @@ Tools include:
 * *_Add Node_* opens the *_Add Node_* dialog to add a single node to the graph. 
 * *_Add Edge_* adds an edge when you click and drag from one node to another, or adds a new node and an edge when you click on a node and drag to empty space. 
 
+*_Pointer_* is the normal mode. Each other tool stays on until you press *Esc* or pick another tool. You can also press a letter key to pick a tool: *V* (Pointer), *H* (Hand), *Z* (Zoom), *M* (Marquee Select), *L* (Lasso Select), *P* (Shortest Path), *N* (Add Node), or *E* (Add Edge).
+
+*To move or hide the palette:*
+
+* Drag the dotted grip at the top to move the palette anywhere on the canvas. Double-click the grip to put it back on the left edge.
+* Click the chevron at the bottom (*_Hide tools_*) to show only the active tool. Click it again (*_Show all tools_*) to bring back the rest. The letter keys still work while the tools are hidden.
+
+NOTE: *Kineviz* remembers the palette's position, and whether it is hidden, in your browser. These settings are not saved with the project, so they don't affect other users.
+
 == Project Status Bar
 
 The *status bar* at the bottom of the project browser window includes status information and icons to open relevant panels or the *_Query_* bar:

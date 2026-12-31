@@ -44,6 +44,8 @@ image::/v3/01_05_03_40_ProjectUIConfiguration.png[,540,480,role=text-left]
 +
 The changed configuration is applied immediately.
 
+NOTE: Set *_Tips_* to *_Off_* to remove the *_Tips_* panel (lightbulb icon) from the project. It no longer appears in the panel menu or in a panel's *_Open in Split_* list.
+
 == User-defined Workspaces 
 
 Different workflows or use cases may require heavy use of a limited set of Kineviz panels and tools. For example, when importing and remodeling data, switching between Query, Transform, Table, and DataStore panels can become tedious and confusing. 
@@ -151,7 +153,7 @@ image::/v3/01_05_07_40_PeekToggles.png[,420,380,role=text-left]
 +
 
 ** Click a _peek_ toggle icon to dismiss or reopen panels docked to the left, right, center, or bottom of the browser window.
-** Click *_Show canvas_* (*Shift + Z*) to dismiss (or reopen) all open panels. When all panels are dismissed, *_Show canvas_* changes to *_Show panels_* .  
+** Click *_Peek_* (eye icon, or *Shift + Z*) to dismiss (or reopen) all open panels. When all panels are dismissed, *_Peek_* changes to *_Show panels_*.
 
 
 *To add a Canvas picture-in-picture panel to a workspace:* 
