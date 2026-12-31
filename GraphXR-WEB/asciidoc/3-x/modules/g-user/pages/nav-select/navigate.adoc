@@ -11,9 +11,9 @@ To navigate the graph on the project canvas you can use:
 Two toolbars, one horizontal and the other vertical are positioned at the left edge of the canvas. 
 
 * The horizontal *_Navigator_* toolbar located at the bottom left of the canvas includes a set of easy one-click navigation tools.
-
-image::/v3/04_01_01_40_NavigatorTools.png[,240,240,role=text-left]
-
++
+image::/v3/04_01_01_40_NavigatorTools.png[,320,240,role=text-left]
++
 ** *_Fly Out_*, to fit the entire graph on the visible canvas. 
 ** *_Center To_*, to center on a selection.
 ** *_Rotate Left_*, to rotate the graph around its center (or around a selection )in the x-plane 10 degrees to the left.  
@@ -23,17 +23,11 @@ image::/v3/04_01_01_40_NavigatorTools.png[,240,240,role=text-left]
 +
 image::/v3/04_01_02_40_Navigator.png[,420,240,role=text-left]
 +
-
 * The vertical toolbar includes tools for navigation, selection, and for adding nodes and edges.
-
 +
-image::/v3/04_01_03_40_VerticalNavTools.png[,420,240,role=text-left]
+image::/v3/04_01_03_40_VerticalNavTools.png[,240,380,role=text-left]
 + 
-
-+
 The navigation tools are:
-+
-
 +
 ** *_Pointer_*, for a normal navigation mode where _left click + drag_ moves a selection, and pans the graph if nothing is selected.
 ** *_Hand_*, where _left click + drag_ pans the graph even with a selection. Click *_Esc_* to revert to the *_Pointer_* tool.
@@ -41,7 +35,7 @@ The navigation tools are:
 +
 
 +
-image::/v3/04_01_04_40_ZoomToBoxTool.png[,420,240,role=text-left]
+image::/v3/04_01_04_40_ZoomToBoxTool.png[,520,340,role=text-left]
 
 
 == Navigate with keyword search

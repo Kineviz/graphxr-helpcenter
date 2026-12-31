@@ -2,7 +2,7 @@
 
 The _Shortcut_ transform connects two nodes that share a common neighbor with a new edge, and in the process creates a new relationship. The source pattern remains, but it can be hidden or deleted. This enables you to simplify a graph without merging nodes.
 
-image::/v3/06_06_01_40_ShortcutPattern.png[,420,720,role=text-left]
+image::/v3/06_06_01_40_ShortcutPattern.png[,720,420,role=text-left]
 
 For a pattern:
 

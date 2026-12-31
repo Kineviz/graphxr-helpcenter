@@ -1,31 +1,113 @@
-= Select Data on the Canvas
+= Select Nodes and Edges on the Canvas
 
-Selecting nodes and edges on the canvas can be done using:
+To select nodes and edges on the canvas, you can use:
 
-* Mouse and keyboard selection controls
-* Toolbar *_Select Visible_*  and *_Inverse_* icons. 
+* Selection tools in the vertical toolbar on the left edge of the canvas, and in the context toolbar.  
 * One-click selection in the Legend by category, property, tag, relationship, or relationship property.
-* xref:./navigate.adoc[*_Search_*] of property values in the graph, and selection of search results.
-* xref:./table-explore.adoc[*_Tables_*] of data by category and relationship, to select, center on, or edit data on the project canvas.  
+* Mouse and keyboard selection shortcuts
+* xref:./navigate.adoc[*_Search_*] for property values and selection of results. 
+ 
+== Selection tools
 
-== Select data with mouse and keyboard controls
+Selection tools are located in the vertical toolbar on the left edge of the canvas and in the *_Select_* section of the context toolbar along the bottom edge of the canvas. 
 
-Use standard mouse and/or keyboard xref:./ref-shortcut-keys.adoc[_Selection Shortcuts_] to select visible data on the project canvas. You can select one or more nodes and/or edges and add to or subtract from your selection. 
+image::/v3/04_02_01_40_SelectionTools.png[,520,280,role=text-left]
 
-Once you have a selection, you can:
+* The vertical toolkit includes:
+** *_Marquee select_*, _left click + drag_ a marquee box to select nodes.
+** *_Lasso select_*, _left click + drag_ an irregular shape to select nodes.
+** *_Shortest path_*, click to select a node and then a second node to highlight the shortest path between the two.
+* The *_Select_* section of the context toolbar includes:
+** *_Select Visible_*
+** *_Inverse_*
+** *_Trace Neighbor_* 
+** *_Information_*, which displays information for a selection of nodes and edges and includes a *_Zoom to Selection_* button. 
 
-* Use *_left mouse click_* *drag* to manually move a selection to another part of the canvas and pin the selection to that location. 
+== Select in the Legend
 
-* Click *_Inverse_* on the toolbar or the right-click *_Select_* menu to deselect currently selected nodes and edges, and select all the other visible data. The badge on the toolbar icon shows the number of currently selected nodes.
+The Legend displays scrollable lists of nodes or edges currently visible in the graph by
+
+* *_Category_*
+* *_Property_* values of Categories
+* *_Tag_*
+* *_Relationship_*
+* *_RelProperty_*, i.e. Property values of Relationships
+ 
+Click on a Legend section to display the lists of the nodes or edges. By default, the legend displays the category list. Click the Relationship section to add the list of relationships below the categories.
+
+image::/v3/04_02_02_40_LegendSelect.png[,520,320,role=text-left]
+
+List items appear in bubbles that include the label, the total number of nodes or edges of that type, and the number currently selected. The list is displayed in descending order of the amount of data: items with the most nodes (or edges) appear at the top of a list. You can:
+
+* Click a list bubble to choose all its nodes (or edges). 
+* *_Ctrl+ left click_* to select more than one list item.
+
+TIP: Use the mouse wheel or scroll gesture to scroll through long lists.
+
+=== Select by Category, Tag, or Relationship
+
+. In the legend, click Category, Tag, or Relationship
+. Click a list item to select: 
 +
-image::/v3/04_02_05_Inverse.png[,720,120,role=text-left]
+All the nodes of a Category or Tag, or all the edges of a Relationship
++
+image::/v3/04_02_03_40_LegendCatRelSelect.png[,420,420,role=text-left]
+
+=== Select by Property Value
+
+. In the Legend, click *_Property_* or *_RelProperty_*
+. Use the dropdown menu to choose the Category (or Relationship) and property name.
+
++
+image::/v3/04_02_04_40_LegendPropNameSelect.png[,320,420,role=text-left]
 +
 
 +
-NOTE: *_Inverse_* is often used along with xref:./hide-show[*_Hide / Unhide Selection_*] to simplify a graph by temporarily removing and then restoring some of its data.
+TIP: You can see a list of all property names, but since they do not have to be unique across all categories and relationships, it's best to select the property name for a specific category (or relationship).
++ 
+
+. Click a list item to select all the nodes (or edges) with that  property value. Use *_ctrl + click_* to choose more than one list item.
+
++
+image::/v3/04_02_05_40_LegendPropValSelect.png[,420,420,role=text-left]
+ 
+== Select using a Table 
+
+*To search and select from a table:*
+
+. Select data in the graph using any method, or double-click in an empty area to de-select all data. 
+. Open the *_Table_* panel, click the *_Category_* or  *_Relationship_* tab, and a category or relationship label to display a table of the nodes (or edges). 
+. In the table's *_Search_* bar, enter a search term to show the rows for items with any property value matching the search term. 
+
+. Click *_Select All_* to select all the data that match your search.
++
+image::/v3/04_02_06_40_TableSearchSelect.png[,720,380,role=text-left]
+
+== Invert a selection
+
+Use the *_Inverse_* tool to select all nodes not currently selected, and deselect your current selection.    
+
+*To invert a selection:*
+
+. Select data in the graph using any method. 
+. Click *_Inverse_* on the *_Select_* toolbar section or the right-click *_Select_* menu. 
++
+image::/v3/04_02_07_40_Inverse.png[,720,380,role=text-left]
++
+This deselects currently selected nodes and edges, and selects all the other visible data. The badge on the toolbar icon shows the number of currently selected nodes.
 +
 
-* xref:data-crud/tag-nodes.adoc[*_Tag_*] and label any selection, which lists it in the Legend's *_Tag_* section. 
++
+NOTE: *_Inverse_* is often used along with xref:./hide-show[*_Hide / Unhide Selection_*] to temporarily remove data that's not of immediate interest.
+ 
+
+== Select data with mouse and keyboard shortcuts
+
+Use mouse and/or keyboard xref:./ref-shortcut-keys.adoc[_Selection Shortcuts_] to select visible data on the canvas. You can select one or more nodes and/or edges and add to or subtract from a selection. Once you have a selection, you can:
+
+* Use *_left mouse click_* *drag* to manually move a selection to another part of the canvas, pinning the selection to that location. 
+
+* xref:data-crud/tag-nodes.adoc[*_Tag_*] any selection, which lists it in the *_Tag_* section of the legend. 
 
 
 [cols="3,4,6,2"]
@@ -106,78 +188,6 @@ NOTE: *_Inverse_* is often used along with xref:./hide-show[*_Hide / Unhide Sele
 | Immediately undo a *_Delete_* or *_Clear_* action.
 | Edit
 |===
-
-NOTE: To access shortcut reference within a project, click the Kineviz icon at the lower left of the browser window and select *_Shortcut_* from the menu.
-
-image::/v3/04_08_01_KVLogoMenu.png[Shortcut,180,220,role=text-left]
-
-
-== Select in the Legend
-
-The Legend displays scrollable lists of nodes or edges currently visible in the graph by
-
-* *_Category_*
-* *_Property_* values of Categories
-* *_Tag_*
-* *_Relationship_*
-* *_RelProperty_* property values of Relationships
- 
-Click on a Legend section to display the lists of the nodes or edges. By default, the legend displays the category list. You can click the Relationship section to display the list of relationships below the categories.
-
-image::/v3/04_02_00_LegendSelect.png[,520,320,role=text-left]
-
-List items appear in bubbles that include the label, the total number of nodes or edges of that type, and the number currently selected. The list is displayed in descending order of the amount of data: items with the most nodes (or edges) appear at the top of a list. You can:
-
-* Click a list bubble to choose all its nodes (or edges). 
-* *_Ctrl+ left click_* to select more than one list item.
-
-TIP: Use the mouse wheel or scroll gesture to scroll through long lists.
-
-=== Select by Category, Tag, or Relationship
-
-. In the Legend, click Category, Tag, or Relationship
-. Click a list item to select: 
-+
-All the nodes of a Category or Tag, or
-+
-All the edges of a Relationship
-+
-image::/v3/04_02_01_LegendCatRelSelect.png[,420,420,role=text-left]
-
- 
-=== Select by Property Value
-
-. In the Legend, click *_Property_* or *_RelProperty_*
-. Use the dropdown menu to choose the Category (or Relationship) and Property Name.
-
-+
-image::/v3/04_02_02_LegendPropNameSelect.png[,420,420,role=text-left]
-+
-
-+
-TIP: You can see a list of all property names, but since they do not have to be unique across the database, it's best to select the property name for a specific Category.
-+ 
-
-. Click a list item to select all the nodes (or edges) with that specific property value. Use *_Ctrl - click_* to choose more than one list item.
-+
-image::/v3/04_02_03_LegendPropValSelect.png[,420,420,role=text-left]
- 
-
-== Select using a Table 
-
-*To search and select from a table:*
-
-. Select data in the graph using any method, or double-click in an empty area to de-select all data. 
-. Open the *_Table_* panel, click the *_Category_* or  *_Relationship_* tab, and a category or relationship label to display a table of the nodes (or edges). 
-. In the table's *_Search_* bar, enter a search term to show the rows for items with any property value matching the search term. 
-
-. Click *_Select All_* to select all the data that match your search.
-+
-image::/v3/04_02_04_TableSearchSelect.png[,520,380,role=text-left]
-+ 
-
-+
-TIP: A table search followed by *_Select All_* lets you select multiple nodes (or edges) with similar property values, for example _Location_ nodes with the same _postalCode_.    
 
 
 
