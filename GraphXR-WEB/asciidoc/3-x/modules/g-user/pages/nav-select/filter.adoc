@@ -1,6 +1,6 @@
 = Filter by Property Value
 
-The property values for any category or relationship can be used to filter the graph on the project canvas. 
+The property values for any category or relationship can be used to filter the graph that's visible on the project canvas. 
 
 Each filter operates on a single property of either a category or relationship. You can define multiple filters that operate together to filter on more than one property value (for example, _Name_ of account holders,  _Transaction_ amount, _Date_ range, etc.).
 
@@ -8,7 +8,7 @@ NOTE: Filters are applied in alphabetical order by property name.
 
 Filters can accept _continuous_ numerical values (e.g. numbers, date-time, and lat-long coordinates), as well as  _categorical_ values held in text strings (e.g. names of people or places).     
 
-The data that meets filter criteria remains on the canvas, and you can select it using  *_Select Visible Nodes_*, either in the *_Filter_* panel or toolbar. Once selected, you can either keep the filtered data, or remove it from the canvas by hiding (or deleting) it.  
+The data that meets filter criteria remains on the canvas, and you can select it using  *_Select Visible Nodes_* in the bottom toolbar. Once selected, you can either keep the filtered data, or remove it from the canvas by hiding (or deleting) it.  
 
 == Define Multiple Filters
 
@@ -22,10 +22,10 @@ NOTE: To be considered continuous values, date-time values must be formatted as 
 *To create multiple property value filters:*
 
 . Open the *_Filter_* panel.   
-. In the *_Node Property_* menu, choose the _date new_ property.
+. In the node property menu at the top, choose the _date new_ property.
 
 +
-image::/v3/04_03_23_FilterStart.png[,540,280,role=text-left]
+image::/v3/04_05_01_40_FilterStart.png[,540,280,role=text-left]
 +
 
 +
@@ -36,10 +36,10 @@ The filter is displayed below the menu. Since _date new_ has numerical property 
 NOTE: Numerical values can also be treated as  categorical ones by clicking the *_Continuous_* / *_Categorical_* toggle on the filter.
 +
 
-. From the *_Node Property_* menu, choose the second _postcode_ property. Since its property values are text strings, it is a categorical filter. A checkbox list of unique property values is displayed, with all items selected. 
+. From the node property menu, choose the second _postcode_ property. Since its property values are text strings, it is a categorical filter. A checkbox list of unique property values is displayed, with all items selected. 
 
 +
-image::/v3/04_03_24_FilterCategorical.png[,520,380,role=text-left]
+image::/v3/04_05_02_40_FilterCategorical.png[,520,380,role=text-left]
 +
 
 . For a numerical filter set a range of values:
@@ -48,18 +48,18 @@ image::/v3/04_03_24_FilterCategorical.png[,520,380,role=text-left]
 * Set a range of dates using the *_Min_* and *_Max_* selectors under the slider. For filtering by date, you can click the value to display a calendar and select dates.
 * Lock down a range of values, then use the slider or animation playhead to filter using that range (for example, by year, month, or week). Each numerical filter has its own independently set playhead.
 +
-image::/v3/04_03_25_FilterLockRange.png[,520,380,role=text-left]
+image::/v3/04_05_03_40_FilterLockRange.png[,520,380,role=text-left]
 +
  
 . For a categorical filter, select property values you want to keep. You can:
 
 +
 * Click the *_Select All_* checkbox to de-select all the items, then click to select the values you want.
-* Enter a wildcard or Regex search term to select only matching items (for example,  _BL_ for all _postcode_ values containing that text string.) 
+* Enter a wildcard or Regex search term to select only matching items (for example, _BL_ for all _postcode_ values containing that text string.) 
 +
 
 +
-image::/v3/04_03_26_FilterCatSelect.png[,520,380,role=text-left]
+image::/v3/04_05_04_40_FilterCatSelect.png[,520,380,role=text-left]
 +
  
 +
@@ -67,16 +67,11 @@ Only the data that meets filter criteria remain on the canvas. List items in the
 +
 
 +
-image::/v3/04_03_27_FilterDone.png[,720,340,role=text-left]
+image::/v3/04_05_05_40_FilterDone.png[,720,340,role=text-left]
 +
 
 +
-You can:
-+
-
-+
-* Click *_Select Visible Nodes_*, either in the *_Filter_* panel or toolbar to select all data on the canvas. Once selected, you can either keep the filtered data, or remove it from the canvas by hiding (or deleting) it.
-* Dismiss the *_Filter_* panel and continue working with the filtered data on the canvas.
+Optionally, you can dismiss the *_Filter_* panel and continue working with the filtered data on the canvas. The filters persist until you exit the project.
 +
 
 +
@@ -86,45 +81,42 @@ IMPORTANT: The data that's filtered out is hidden, not deleted. To restore data 
 
 To restore data hidden by a filter, delete that filter. To see all your data again, clear (i.e., delete) all your existing filters.
 
-* Click the *_Delete_* button above the filter's slider, or click the property name in the *_Node Properties_* menu.
+* Click the *_Delete_* button above the filter's slider, or click the *X* in the property name in the node properties menu.
 +
-image::/v3/04_03_28_FilterDelete.png[,420,340,role=text-left]
+image::/v3/04_05_06_40_FilterDelete.png[,420,340,role=text-left]
 
 NOTE: Filters do not persist when you exit the project. However, when you load a saved  *_View_* or *_Snapshot_* of a filtered graph, the filters are restored and the data that was filtered out is hidden.
 
 == Keep or remove filtered nodes
 
-Filters do not delete data; if you want to delete (or hide) filtered data, you must explicitly select and delete or hide it. You can remove either the visible data, or the data that has been filtered out.
+Filters do not delete data; you must explicitly select and delete (or hide) filtered data. You can remove either the visible nodes, or those that have been filtered out.
 
 NOTE: Click *_Hide Selection_* in the toolbar or right-click *_Actions_* menu to hide data temporarily, rather than delete it.
 
 *To remove visible data:*
 
-. Click *_Select Visible Nodes_* and press *_del_* or *_backspace_* to delete, or *_Hide Selected_* to hide.
+. In the bottom context toolbar, click *_Select Visible Nodes_* (the data you want to remove).
 
 +
-image::/v3/04_03_29_FilterSelectVisible.png[,420,340,role=text-left]
+image::/v3/04_05_07_40_FilterSelectVisible.png[,420,340,role=text-left]
++
+
+. In the *_Filter_* panel, click *_Clear All_* to clear all your filters, restoring the data that was filtered out (the data you want to keep).
 
 +
-The visible nodes and any connected edges are deleted. The project canvas appears empty. 
+image::/v3/04_05_08_40_FilterClearAll.png[,420,180,role=text-left]
 +
-. Clear your filters to restore data that was filtered out. Click the *_Del_* button to the right of the filter's slider (or the *_x_* next to the property name in the *_Node Properties_* menu).
+
+. Press *_del_* or *_backspace_* to delete (or click *_Hide Selection_* in the toolbar to hide) the selected data. 
+
 
 *To remove the filtered data:*
 
-. Click *_Select Visible Nodes_* (the nodes you want to keep).
-. Clear your filters to restore data that was filtered out. Click the *_Del_* button to the right of the filter's slider (or the *_x_* next to the property name in the *_Node Properties_* menu).
+. In the bottom context toolbar, click *_Select Visible Nodes_* (the data you want to keep).
+. In the *_Filter_* panel, click *_Clear All_* to clear all your filters, restoring the data that was filtered out(the data you want to remove).
+. In the bottom context toolbar, click *_Inverse_* to invert the selection.
 +
-image::/v3/04_03_30_FilterDelete.png[,420,340,role=text-left]
-+
-
-+
-All the data appears, with the nodes and connecting edges you want still selected.
-+
-. Click *_Inverse_* to invert the selection.
-+
-image::/v3/04_03_31_FiltersDelInverse.png[,520,340,role=text-left]
+image::/v3/04_05_09_40_FilterDelInverse.png[,720,340,role=text-left]
 +
 
-. Press *_del_* or *_backspace_* to delete, or *_Hide Selected_* to hide. 
-+
+. Press *_del_* or *_backspace_* to delete (or click *_Hide Selection_* in the toolbar to hide). 

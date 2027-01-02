@@ -1,36 +1,42 @@
 = Hide Graph Data 
 
-Hiding nodes temporarily can be useful for focusing on subsets of the graph data on the canvas that you want to work with further. You can:
+Hiding data temporarily can be useful for focusing on subsets of the graph data on the canvas, or limiting the data shown in views, information panels, and tables. You can:
 
-* Use *_Hide Selection_* to hide selected nodes temporarily, and *_Show hidden nodes_* to restore hidden nodes.
-* Deselect the *_Visible_* checkbox for a category or relationship to temporarily hide nodes of a category or edges of a relationship.
-* Select the *_Exclude_* checkbox for any property of a category or relationship to temporarily exclude it from views on the canvas.
+* Use *_Hide Selection_* to hide any selection of data temporarily, and *_Show hidden nodes_* to restore hidden data.
+* Use Leaf trimming (*_Ctrl + L_*) to toggle between showing and hiding nodes on the canvas that are either unconnected or connected through only one edge. 
+* Hide all the nodes of a category or edges of a relationship. 
+* Hide any property in information panels and tables, or exclude it from the data loaded to the canvas.
 
 == Use Hide Selection and Show Hidden Nodes
 
-The *_Hide selection_* and *_Show hidden nodes_* icons appear next to each other in the toolbar context menu. *_Hide Selection_* appears only when nodes are selected.  Once you hide nodes, the *_Show hidden nodes_* icon appears. Click it to restore all the hidden nodes and edges to the graph, update the total counts in the legend lists, and de-select the data.
+You can hide any selection of data with the *_Hide Selection_* tool or right-click  *_Actions > Hide_* menu item.
+
+*_Hide Selection_* and *_Show Hidden Nodes_* icons appear next to each other in the bottom toolbar. *_Show Hidden Nodes_* restores all hidden nodes and edges to the canvas, updates the total counts in the legend lists, and de-selects the data.
 
 *To hide nodes:*
 
-. Select nodes using any selection method. The *_Hide Selection_* icon appears when one or more nodes are selected.
+. Select nodes using any selection method.
 +
-image::/v3/04_04_01_HideSelected.png[,520,420,role=text-left]
+image::/v3/04_04_01_40_HideSelected.png[,520,420,role=text-left]
++
 
 . Click the *_Hide Selection_* icon in the toolbar or choose *_Actions > Hide_* in the right-click menu.
 +
 The selected nodes (and any connected edges) are hidden. Hidden nodes and edges are subtracted from the lists in the legend.
 +
 
-. You can keep selecting and hiding nodes, adding to what's already hidden. 
++
+image::/v3/04_04_02_40_HideSelectedDone.png[,520,420,role=text-left]
++
 
-Hidden nodes stay hidden until you restore them. If you expand a node or run a query that returns a hidden node, the node stays hidden, and a message tells you how many returned nodes were left hidden. Adding a node to the graph from search is the exception: it shows that node again, and *_Undo_* hides it again.
+. You can keep selecting and hiding nodes, adding to what's already hidden. 
 
 *To restore hidden nodes:*
 
 * Click the *_Show Hidden Nodes_* icon in the context toolbar, or choose *_Actions > Show Hidden_* in the right-click menu.
 
 +
-image::/v3/04_04_02_HideUnHide.png[,520,420,role=text-left]
+image::/v3/04_04_03_40_HideShowHidden.png[,420,180,role=text-left]
 +
 
 +
@@ -38,56 +44,69 @@ All hidden nodes are restored. The number of restored nodes and associated edges
 
 == Use Leaf Trimming
 
-Leaf trimming (*_Ctrl + L_*) is a keyboard command which temporarily hides (or restores) nodes in a selection which are either unconnected or connected through only one edge. *_Ctrl*+*L_* is a toggle control.
+Leaf trimming (*_Ctrl + L_*)  is a keyboard shortcut that toggles between showing or hiding nodes on the canvas which are either unconnected, or connected through only one edge. 
+
+With these nodes hidden, you can select the remaining nodes, toggle to show all the nodes, invert the selection, and either hide or delete the trimmed nodes. 
 
 *To use leaf trimming:*
 
 . Select nodes using any method. If no selection is made leaf trimming operates on all the data.
 . Press *_Ctrl + L_* once to hide the trimmed nodes.
- +
-The *_Show Hidden Nodes_* icon appears, if no other nodes had already been hidden.
 . Press *_Ctrl + L_* again to restore the trimmed nodes.
-+
-
-NOTE: Use xref:./select-paths.adoc[Collections] to collect and work with nodes connected by a single relationship.
-
+ 
 == Hide data by Category or Relationship
 
-By default, nodes and edges in the graph are visible. The *_Project > Category_* or *_Project > Relationship_* subpanels let you temporarily hide all data for a category or relationship by clicking its *_Visible_* checkbox.
+By default, nodes and edges in the graph are visible. You can temporarily hide all nodes of a category or edges of a relationship in either the legend or the *_Project_* panel.
 
-image::/v3/04_04_03_HideCat1.png[,520,420,role=text-left]
+*To hide all data for a category or relationship:*
 
-* For a _category_, all its nodes as well as the connected edges disappear from the view, and both the category name and the name of its relationships disappear from the list in the legend.
-* For a _relationship_, all its edges disappear from the canvas, and the relationship name disappears from the list in the legend. Nodes connected to the edges remain on the canvas.
+. In the legend, click the *_Hide_* icon for a category or relationship.
 
-*To hide data by Category or Relationship:*
-
-. Open the *_Project > Category_* or *_Project > Relationship_* subpanel.
-. Click a category or relationship label to select it.
-. Un-check the *_Visible_* checkbox.
 +
-The nodes (or edges) for the selected category or relationship disappear from the graph space. To display data for the entity again, simply click its *_Visible_* checkbox.
+image::/v3/04_04_04_40_HideLegend.png[,520,420,role=text-left]
 +
-image::/v3/04_04_04_HideCat2.png[,720,420,role=text-left]
 
-== Hide or Exclude properties
++
+NOTE: You can also go to the *_Project > Category or Relationship_* subpanel, click to display the entity and click to deselect its *_Visible_* button.
++
 
-If properties include information that's not of immediate interest, or is sensitive and must not be exported, you can temporarily hide or exclude the data from views as follows:
++
+The hidden entities are grayed and crossed out in the legend.
+ 
+* Hiding a category also hides its connected relationships.
++
 
-* Hide any property for a category or relationship by clicking its *_Hidden_* checkbox in the *_Project > Category_* or *_Project > Relationship_* subpanel. Hidden properties no longer appear in information panels or tables, but they are exported in CSV or Excel tables.
++
+image::/v3/04_04_05_40_HideCat.png[,520,420,role=text-left]
++
 
-* Exclude any property temporarily by clicking its *_Exclude_* checkbox in the *_Project > Category_* or *_Project > Relationship_* subpanel. Excluded properties no longer appear in information panels or tables, AND they are not exported in CSV or Excel tables.
++
+* Hiding a relationship hides only its edges.
++
 
-*To hide and/or exclude property of a category or relationship:*
++
+image::/v3/04_04_06_40_HideRel.png[,520,420,role=text-left]
++
+. Click the *_Show_* icon to show the hidden category or relationship again.
+
+
+== Hide or Exclude Properties
+
+If properties include information that's not of immediate interest, or is sensitive and must not be exported, you can temporarily:
+
+* *_Hide_* any property of a category or relationship. Hidden properties no longer appear in information panels or tables, but they are exported in CSV or Excel tables.
+
+* *_Exclude_* any property of a category or relationship. Excluded properties no longer appear in information panels or tables AND they are not exported in CSV or Excel tables.
+
+*To hide and/or exclude a property:*
 
 . Open the *_Project_* panel and *_Category_* (or *_Relationship_*) tab.
 . Click a category or relationship label to select it.
-. Locate one or more properties, and
+. Locate the property and click one or both of the following: 
++ 
+* *_Hide_* icon, to hide a property in information panels and tables.
+* *_Exclude_* icon, to hide a property in information panels and tables, and to exclude it from CSV or Excel export.
 +
-image::/v3/04_04_05_HideExcludePropInfo.png[,720,420,role=text-left]
 
 +
-* Click the *_Hidden_* checkbox to hide a property in information panels and tables.
-* Click the *_Exclude_* checkbox to hide a property in information panels and tables, and to exclude it from CSV or Excel export.
-+
-image::/v3/04_04_06_HideExcluded.png[,720,420,role=text-left]
+image::/v3/04_04_07_40_HideExcluded.png[,720,420,role=text-left]

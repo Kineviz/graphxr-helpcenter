@@ -40,6 +40,7 @@
 *** xref:nav-select/select.adoc[Select Nodes and Edges]
 *** xref:nav-select/filter.adoc[Filter Nodes and Edges]
 *** xref:nav-select/select-paths.adoc[Select Paths and Connections]
+*** xref:nav-select/collect-nodes.adoc[Create Collection Nodes]
 *** xref:nav-select/timeline.adoc[Select with the Timeline]
 
 ** xref:nav-select/hide-show.adoc[*Hide Graph Data*]
